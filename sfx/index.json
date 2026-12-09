@@ -1,0 +1,6866 @@
+{
+"version": 1,
+"sr": 44100,
+"items": [
+{
+"file": "camera/camera_001_camera-shutter.mp3",
+"cat": "camera",
+"sub": "",
+"name": "Camera Shutter",
+"dur": 0.704,
+"peak_t": 0.529,
+"rms300_db": -23.6,
+"source": "230 mixed sound effcts/Camera Shutter.mp3"
+},
+{
+"file": "explosion/explosion_001_nuke-bomb.mp3",
+"cat": "explosion",
+"sub": "",
+"name": "nuke-bomb",
+"dur": 5.921,
+"peak_t": 0.805,
+"rms300_db": -5.0,
+"source": "230 mixed sound effcts/nuke-bomb.mp3"
+},
+{
+"file": "misc/misc_001_water-droplet-drip.mp3",
+"cat": "misc",
+"sub": "",
+"name": "water-droplet-drip",
+"dur": 0.32,
+"peak_t": 0.101,
+"rms300_db": -14.6,
+"source": "230 mixed sound effcts/water-droplet-drip.mp3"
+},
+{
+"file": "whoosh/whoosh_001_whoosh.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "whoosh",
+"dur": 0.261,
+"peak_t": 0.075,
+"rms300_db": -26.3,
+"source": "230 mixed sound effcts/whoosh.mp3"
+},
+{
+"file": "ambience/ambience_001_fire-1.mp3",
+"cat": "ambience",
+"sub": "fire",
+"name": "FIRE 1",
+"dur": 2.313,
+"peak_t": 1.133,
+"rms300_db": -24.8,
+"source": "336 SFX/ELEMENT/FIRE/FIRE 1.wav"
+},
+{
+"file": "ambience/ambience_002_fire-2.mp3",
+"cat": "ambience",
+"sub": "fire",
+"name": "FIRE 2",
+"dur": 3.662,
+"peak_t": 1.801,
+"rms300_db": -27.1,
+"source": "336 SFX/ELEMENT/FIRE/FIRE 2.wav"
+},
+{
+"file": "ambience/ambience_003_fire-3.mp3",
+"cat": "ambience",
+"sub": "fire",
+"name": "FIRE 3",
+"dur": 1.791,
+"peak_t": 0.573,
+"rms300_db": -25.4,
+"source": "336 SFX/ELEMENT/FIRE/FIRE 3.wav"
+},
+{
+"file": "ambience/ambience_004_fire-4.mp3",
+"cat": "ambience",
+"sub": "fire",
+"name": "FIRE 4",
+"dur": 6.206,
+"peak_t": 2.125,
+"rms300_db": -26.1,
+"source": "336 SFX/ELEMENT/FIRE/FIRE 4.wav"
+},
+{
+"file": "ambience/ambience_005_fire-5.mp3",
+"cat": "ambience",
+"sub": "fire",
+"name": "FIRE 5",
+"dur": 2.98,
+"peak_t": 2.334,
+"rms300_db": -26.5,
+"source": "336 SFX/ELEMENT/FIRE/FIRE 5.wav"
+},
+{
+"file": "ambience/ambience_006_fire-6.mp3",
+"cat": "ambience",
+"sub": "fire",
+"name": "FIRE 6",
+"dur": 1.267,
+"peak_t": 0.553,
+"rms300_db": -25.5,
+"source": "336 SFX/ELEMENT/FIRE/FIRE 6.wav"
+},
+{
+"file": "ambience/ambience_007_fire-7.mp3",
+"cat": "ambience",
+"sub": "fire",
+"name": "FIRE 7",
+"dur": 2.801,
+"peak_t": 1.263,
+"rms300_db": -25.1,
+"source": "336 SFX/ELEMENT/FIRE/FIRE 7.wav"
+},
+{
+"file": "ambience/ambience_008_fire-8.mp3",
+"cat": "ambience",
+"sub": "fire",
+"name": "FIRE 8",
+"dur": 2.909,
+"peak_t": 0.772,
+"rms300_db": -27.0,
+"source": "336 SFX/ELEMENT/FIRE/FIRE 8.wav"
+},
+{
+"file": "ambience/ambience_009_fire-9.mp3",
+"cat": "ambience",
+"sub": "fire",
+"name": "FIRE 9",
+"dur": 2.744,
+"peak_t": 1.104,
+"rms300_db": -24.7,
+"source": "336 SFX/ELEMENT/FIRE/FIRE 9.wav"
+},
+{
+"file": "ambience/ambience_010_subway-1.mp3",
+"cat": "ambience",
+"sub": "subway",
+"name": "SUBWAY 1",
+"dur": 1.864,
+"peak_t": 0.582,
+"rms300_db": -25.4,
+"source": "336 SFX/ELEMENT/SUBWAY/SUBWAY 1.wav"
+},
+{
+"file": "ambience/ambience_011_subway-2.mp3",
+"cat": "ambience",
+"sub": "subway",
+"name": "SUBWAY 2",
+"dur": 2.62,
+"peak_t": 1.168,
+"rms300_db": -25.1,
+"source": "336 SFX/ELEMENT/SUBWAY/SUBWAY 2.wav"
+},
+{
+"file": "ambience/ambience_012_subway-3.mp3",
+"cat": "ambience",
+"sub": "subway",
+"name": "SUBWAY 3",
+"dur": 2.496,
+"peak_t": 1.192,
+"rms300_db": -27.1,
+"source": "336 SFX/ELEMENT/SUBWAY/SUBWAY 3.wav"
+},
+{
+"file": "ambience/ambience_013_subway-4.mp3",
+"cat": "ambience",
+"sub": "subway",
+"name": "SUBWAY 4",
+"dur": 3.601,
+"peak_t": 1.993,
+"rms300_db": -25.3,
+"source": "336 SFX/ELEMENT/SUBWAY/SUBWAY 4.wav"
+},
+{
+"file": "ambience/ambience_014_subway-5.mp3",
+"cat": "ambience",
+"sub": "subway",
+"name": "SUBWAY 5",
+"dur": 2.494,
+"peak_t": 1.076,
+"rms300_db": -25.2,
+"source": "336 SFX/ELEMENT/SUBWAY/SUBWAY 5.wav"
+},
+{
+"file": "ambience/ambience_015_subway-6.mp3",
+"cat": "ambience",
+"sub": "subway",
+"name": "SUBWAY 6",
+"dur": 1.315,
+"peak_t": 0.599,
+"rms300_db": -26.7,
+"source": "336 SFX/ELEMENT/SUBWAY/SUBWAY 6.wav"
+},
+{
+"file": "ambience/ambience_016_subway-7.mp3",
+"cat": "ambience",
+"sub": "subway",
+"name": "SUBWAY 7",
+"dur": 2.511,
+"peak_t": 1.193,
+"rms300_db": -27.9,
+"source": "336 SFX/ELEMENT/SUBWAY/SUBWAY 7.wav"
+},
+{
+"file": "ambience/ambience_017_train-1.mp3",
+"cat": "ambience",
+"sub": "train",
+"name": "TRAIN 1",
+"dur": 2.852,
+"peak_t": 2.167,
+"rms300_db": -27.0,
+"source": "336 SFX/ELEMENT/TRAIN/TRAIN 1.wav"
+},
+{
+"file": "ambience/ambience_018_train-2.mp3",
+"cat": "ambience",
+"sub": "train",
+"name": "TRAIN 2",
+"dur": 2.483,
+"peak_t": 1.298,
+"rms300_db": -23.8,
+"source": "336 SFX/ELEMENT/TRAIN/TRAIN 2.wav"
+},
+{
+"file": "ambience/ambience_019_train-3.mp3",
+"cat": "ambience",
+"sub": "train",
+"name": "TRAIN 3",
+"dur": 1.145,
+"peak_t": 0.49,
+"rms300_db": -26.1,
+"source": "336 SFX/ELEMENT/TRAIN/TRAIN 3.wav"
+},
+{
+"file": "ambience/ambience_020_train-4.mp3",
+"cat": "ambience",
+"sub": "train",
+"name": "TRAIN 4",
+"dur": 2.295,
+"peak_t": 1.132,
+"rms300_db": -24.5,
+"source": "336 SFX/ELEMENT/TRAIN/TRAIN 4.wav"
+},
+{
+"file": "ambience/ambience_021_train-65.mp3",
+"cat": "ambience",
+"sub": "train",
+"name": "TRAIN 65",
+"dur": 2.881,
+"peak_t": 0.579,
+"rms300_db": -26.1,
+"source": "336 SFX/ELEMENT/TRAIN/TRAIN 65.wav"
+},
+{
+"file": "ambience/ambience_022_water-1.mp3",
+"cat": "ambience",
+"sub": "water",
+"name": "WATER 1",
+"dur": 3.688,
+"peak_t": 2.302,
+"rms300_db": -28.7,
+"source": "336 SFX/ELEMENT/WATER/WATER 1.wav"
+},
+{
+"file": "ambience/ambience_023_water-2.mp3",
+"cat": "ambience",
+"sub": "water",
+"name": "WATER 2",
+"dur": 2.138,
+"peak_t": 1.146,
+"rms300_db": -31.1,
+"source": "336 SFX/ELEMENT/WATER/WATER 2.wav"
+},
+{
+"file": "ambience/ambience_024_water-3.mp3",
+"cat": "ambience",
+"sub": "water",
+"name": "WATER 3",
+"dur": 2.684,
+"peak_t": 1.935,
+"rms300_db": -30.0,
+"source": "336 SFX/ELEMENT/WATER/WATER 3.wav"
+},
+{
+"file": "ambience/ambience_025_water-4.mp3",
+"cat": "ambience",
+"sub": "water",
+"name": "WATER 4",
+"dur": 2.219,
+"peak_t": 1.139,
+"rms300_db": -28.1,
+"source": "336 SFX/ELEMENT/WATER/WATER 4.wav"
+},
+{
+"file": "ambience/ambience_026_water-5.mp3",
+"cat": "ambience",
+"sub": "water",
+"name": "WATER 5",
+"dur": 3.339,
+"peak_t": 2.289,
+"rms300_db": -29.5,
+"source": "336 SFX/ELEMENT/WATER/WATER 5.wav"
+},
+{
+"file": "ambience/ambience_027_water-6.mp3",
+"cat": "ambience",
+"sub": "water",
+"name": "WATER 6",
+"dur": 1.667,
+"peak_t": 0.522,
+"rms300_db": -29.3,
+"source": "336 SFX/ELEMENT/WATER/WATER 6.wav"
+},
+{
+"file": "gun/gun_001_hk21.mp3",
+"cat": "gun",
+"sub": "machinegun",
+"name": "HK21",
+"dur": 2.23,
+"peak_t": 0.383,
+"rms300_db": -14.2,
+"source": "336 SFX/GUN SFX/Machineguns/HK21.mp3"
+},
+{
+"file": "gun/gun_002_rpk.mp3",
+"cat": "gun",
+"sub": "machinegun",
+"name": "RPK",
+"dur": 1.57,
+"peak_t": 0.327,
+"rms300_db": -16.0,
+"source": "336 SFX/GUN SFX/Machineguns/RPK.mp3"
+},
+{
+"file": "gun/gun_003_stoner63.mp3",
+"cat": "gun",
+"sub": "machinegun",
+"name": "Stoner63",
+"dur": 1.701,
+"peak_t": 0.185,
+"rms300_db": -14.5,
+"source": "336 SFX/GUN SFX/Machineguns/Stoner63.mp3"
+},
+{
+"file": "gun/gun_004_weap-30cal-cooldown-1.mp3",
+"cat": "gun",
+"sub": "machinegun",
+"name": "weap_30cal_cooldown_1",
+"dur": 1.703,
+"peak_t": 0.05,
+"rms300_db": -9.9,
+"source": "336 SFX/GUN SFX/Machineguns/weap_30cal_cooldown_1.wav"
+},
+{
+"file": "gun/gun_005_weap-30cal-loop-1.mp3",
+"cat": "gun",
+"sub": "machinegun",
+"name": "weap_30cal_loop_1",
+"dur": 0.891,
+"peak_t": 0.05,
+"rms300_db": -6.2,
+"source": "336 SFX/GUN SFX/Machineguns/weap_30cal_loop_1.wav"
+},
+{
+"file": "gun/gun_006_cz75.mp3",
+"cat": "gun",
+"sub": "pistol",
+"name": "CZ75",
+"dur": 1.414,
+"peak_t": 0.499,
+"rms300_db": -14.5,
+"source": "336 SFX/GUN SFX/Pistols/CZ75.mp3"
+},
+{
+"file": "gun/gun_007_desert-eagle-shot.mp3",
+"cat": "gun",
+"sub": "pistol",
+"name": "Desert Eagle Shot",
+"dur": 0.835,
+"peak_t": 0.067,
+"rms300_db": -8.3,
+"source": "336 SFX/GUN SFX/Pistols/Desert Eagle Shot.wav"
+},
+{
+"file": "gun/gun_008_gun-g18-singleshot.mp3",
+"cat": "gun",
+"sub": "pistol",
+"name": "Gun-G18-SingleShot",
+"dur": 1.24,
+"peak_t": 0.061,
+"rms300_db": -13.3,
+"source": "336 SFX/GUN SFX/Pistols/Gun-G18-SingleShot.mp3"
+},
+{
+"file": "gun/gun_009_m1911.mp3",
+"cat": "gun",
+"sub": "pistol",
+"name": "M1911",
+"dur": 1.44,
+"peak_t": 0.308,
+"rms300_db": -14.5,
+"source": "336 SFX/GUN SFX/Pistols/M1911.mp3"
+},
+{
+"file": "gun/gun_010_python.mp3",
+"cat": "gun",
+"sub": "pistol",
+"name": "Python",
+"dur": 1.074,
+"peak_t": 0.211,
+"rms300_db": -14.1,
+"source": "336 SFX/GUN SFX/Pistols/Python.mp3"
+},
+{
+"file": "gun/gun_011_weap-deserteagle-slmn-2.mp3",
+"cat": "gun",
+"sub": "pistol",
+"name": "weap_deserteagle_slmn_2",
+"dur": 2.564,
+"peak_t": 0.05,
+"rms300_db": -7.4,
+"source": "336 SFX/GUN SFX/Pistols/weap_deserteagle_slmn_2.wav"
+},
+{
+"file": "gun/gun_012_ak47-assault-rifle-soundbible-com-151061.mp3",
+"cat": "gun",
+"sub": "rifle",
+"name": "AK47 Assault Rifle-SoundBible.com-1510616487",
+"dur": 2.724,
+"peak_t": 1.971,
+"rms300_db": -11.6,
+"source": "336 SFX/GUN SFX/Rifles/AK47/AK47 Assault Rifle-SoundBible.com-1510616487.mp3"
+},
+{
+"file": "gun/gun_013_ak47.mp3",
+"cat": "gun",
+"sub": "rifle",
+"name": "AK47",
+"dur": 1.727,
+"peak_t": 0.368,
+"rms300_db": -16.6,
+"source": "336 SFX/GUN SFX/Rifles/AK47/AK47.mp3"
+},
+{
+"file": "gun/gun_014_gun-ak47-singleshot.mp3",
+"cat": "gun",
+"sub": "rifle",
+"name": "Gun-AK47-SingleShot",
+"dur": 2.327,
+"peak_t": 0.063,
+"rms300_db": -13.6,
+"source": "336 SFX/GUN SFX/Rifles/AK47/Gun-AK47-SingleShot.mp3"
+},
+{
+"file": "gun/gun_015_ak47-1.mp3",
+"cat": "gun",
+"sub": "rifle",
+"name": "ak47-1",
+"dur": 0.693,
+"peak_t": 0.052,
+"rms300_db": -10.8,
+"source": "336 SFX/GUN SFX/Rifles/AK47/ak47-1.wav"
+},
+{
+"file": "gun/gun_016_aug.mp3",
+"cat": "gun",
+"sub": "rifle",
+"name": "AUG",
+"dur": 1.675,
+"peak_t": 0.335,
+"rms300_db": -15.9,
+"source": "336 SFX/GUN SFX/Rifles/AUG/AUG.mp3"
+},
+{
+"file": "gun/gun_017_aug-1.mp3",
+"cat": "gun",
+"sub": "rifle",
+"name": "aug-1",
+"dur": 0.738,
+"peak_t": 0.05,
+"rms300_db": -11.1,
+"source": "336 SFX/GUN SFX/Rifles/AUG/aug-1.wav"
+},
+{
+"file": "gun/gun_018_famas.mp3",
+"cat": "gun",
+"sub": "rifle",
+"name": "FAMAS",
+"dur": 1.962,
+"peak_t": 0.265,
+"rms300_db": -16.2,
+"source": "336 SFX/GUN SFX/Rifles/Famas/FAMAS.mp3"
+},
+{
+"file": "gun/gun_019_famas-1.mp3",
+"cat": "gun",
+"sub": "rifle",
+"name": "famas-1",
+"dur": 2.029,
+"peak_t": 0.05,
+"rms300_db": -12.2,
+"source": "336 SFX/GUN SFX/Rifles/Famas/famas-1.wav"
+},
+{
+"file": "gun/gun_020_m14.mp3",
+"cat": "gun",
+"sub": "rifle",
+"name": "M14",
+"dur": 1.335,
+"peak_t": 0.307,
+"rms300_db": -14.9,
+"source": "336 SFX/GUN SFX/Rifles/M14/M14.mp3"
+},
+{
+"file": "gun/gun_021_gun-m16a4-burst.mp3",
+"cat": "gun",
+"sub": "rifle",
+"name": "Gun-M16A4-Burst",
+"dur": 1.474,
+"peak_t": 0.063,
+"rms300_db": -10.9,
+"source": "336 SFX/GUN SFX/Rifles/M16/Gun-M16A4-Burst.mp3"
+},
+{
+"file": "gun/gun_022_m16.mp3",
+"cat": "gun",
+"sub": "rifle",
+"name": "M16",
+"dur": 1.544,
+"peak_t": 0.404,
+"rms300_db": -12.2,
+"source": "336 SFX/GUN SFX/Rifles/M16/M16.mp3"
+},
+{
+"file": "gun/gun_023_p90-1.mp3",
+"cat": "gun",
+"sub": "rifle",
+"name": "p90-1",
+"dur": 0.524,
+"peak_t": 0.052,
+"rms300_db": -7.7,
+"source": "336 SFX/GUN SFX/Rifles/P90/p90-1.wav"
+},
+{
+"file": "gun/gun_024_weap-p90-slmn-1.mp3",
+"cat": "gun",
+"sub": "rifle",
+"name": "weap_p90_slmn_1",
+"dur": 1.136,
+"peak_t": 0.05,
+"rms300_db": -10.8,
+"source": "336 SFX/GUN SFX/Rifles/P90/weap_p90_slmn_1.wav"
+},
+{
+"file": "gun/gun_025_china-lake.mp3",
+"cat": "gun",
+"sub": "rocket",
+"name": "China Lake",
+"dur": 5.56,
+"peak_t": 1.987,
+"rms300_db": -14.7,
+"source": "336 SFX/GUN SFX/Rocket Launchers/China Lake.mp3"
+},
+{
+"file": "gun/gun_026_law.mp3",
+"cat": "gun",
+"sub": "rocket",
+"name": "LAW",
+"dur": 3.148,
+"peak_t": 0.356,
+"rms300_db": -10.4,
+"source": "336 SFX/GUN SFX/Rocket Launchers/LAW.mp3"
+},
+{
+"file": "gun/gun_027_rpg2.mp3",
+"cat": "gun",
+"sub": "rocket",
+"name": "RPG2",
+"dur": 2.667,
+"peak_t": 0.638,
+"rms300_db": -11.9,
+"source": "336 SFX/GUN SFX/Rocket Launchers/RPG2.mp3"
+},
+{
+"file": "gun/gun_028_ingram-shot.mp3",
+"cat": "gun",
+"sub": "smg",
+"name": "Ingram Shot",
+"dur": 0.766,
+"peak_t": 0.05,
+"rms300_db": -9.3,
+"source": "336 SFX/GUN SFX/SMG/Ingram Shot.wav"
+},
+{
+"file": "gun/gun_029_mac11.mp3",
+"cat": "gun",
+"sub": "smg",
+"name": "MAC11",
+"dur": 1.57,
+"peak_t": 0.498,
+"rms300_db": -20.3,
+"source": "336 SFX/GUN SFX/SMG/MAC11.mp3"
+},
+{
+"file": "gun/gun_030_mp5k.mp3",
+"cat": "gun",
+"sub": "smg",
+"name": "MP5K",
+"dur": 1.388,
+"peak_t": 0.31,
+"rms300_db": -17.6,
+"source": "336 SFX/GUN SFX/SMG/MP5K.mp3"
+},
+{
+"file": "gun/gun_031_pm63.mp3",
+"cat": "gun",
+"sub": "smg",
+"name": "PM63",
+"dur": 0.996,
+"peak_t": 0.197,
+"rms300_db": -17.7,
+"source": "336 SFX/GUN SFX/SMG/PM63.mp3"
+},
+{
+"file": "gun/gun_032_mac10-1.mp3",
+"cat": "gun",
+"sub": "smg",
+"name": "mac10-1",
+"dur": 0.973,
+"peak_t": 0.051,
+"rms300_db": -9.5,
+"source": "336 SFX/GUN SFX/SMG/mac10-1.wav"
+},
+{
+"file": "gun/gun_033_weap-skorpion-slmn-1bx.mp3",
+"cat": "gun",
+"sub": "smg",
+"name": "weap_skorpion_slmn_1bx",
+"dur": 0.815,
+"peak_t": 0.05,
+"rms300_db": -14.8,
+"source": "336 SFX/GUN SFX/SMG/weap_skorpion_slmn_1bx.wav"
+},
+{
+"file": "gun/gun_034_gun-spas12-singleshot.mp3",
+"cat": "gun",
+"sub": "shotgun",
+"name": "Gun-SPAS12-SingleShot",
+"dur": 1.12,
+"peak_t": 0.07,
+"rms300_db": -11.3,
+"source": "336 SFX/GUN SFX/Shotguns/Gun-SPAS12-SingleShot.mp3"
+},
+{
+"file": "gun/gun_035_olympia.mp3",
+"cat": "gun",
+"sub": "shotgun",
+"name": "Olympia",
+"dur": 1.335,
+"peak_t": 0.372,
+"rms300_db": -10.3,
+"source": "336 SFX/GUN SFX/Shotguns/Olympia.mp3"
+},
+{
+"file": "gun/gun_036_spas12.mp3",
+"cat": "gun",
+"sub": "shotgun",
+"name": "SPAS12",
+"dur": 1.44,
+"peak_t": 0.316,
+"rms300_db": -12.6,
+"source": "336 SFX/GUN SFX/Shotguns/SPAS12.mp3"
+},
+{
+"file": "gun/gun_037_stakeout.mp3",
+"cat": "gun",
+"sub": "shotgun",
+"name": "Stakeout",
+"dur": 1.727,
+"peak_t": 0.36,
+"rms300_db": -12.1,
+"source": "336 SFX/GUN SFX/Shotguns/Stakeout.mp3"
+},
+{
+"file": "gun/gun_038_shotgun-part-1.mp3",
+"cat": "gun",
+"sub": "shotgun",
+"name": "shotgun - Part_1",
+"dur": 0.557,
+"peak_t": 0.051,
+"rms300_db": -14.1,
+"source": "336 SFX/GUN SFX/Shotguns/shotgun - Part_1.wav"
+},
+{
+"file": "gun/gun_039_shotgun.mp3",
+"cat": "gun",
+"sub": "shotgun",
+"name": "shotgun",
+"dur": 1.096,
+"peak_t": 0.074,
+"rms300_db": -5.3,
+"source": "336 SFX/GUN SFX/Shotguns/shotgun.mp3"
+},
+{
+"file": "gun/gun_040_dragunov.mp3",
+"cat": "gun",
+"sub": "sniper",
+"name": "Dragunov",
+"dur": 1.701,
+"peak_t": 0.226,
+"rms300_db": -10.5,
+"source": "336 SFX/GUN SFX/Snipers/Dragunov.mp3"
+},
+{
+"file": "gun/gun_041_l95a1.mp3",
+"cat": "gun",
+"sub": "sniper",
+"name": "L95A1",
+"dur": 1.98,
+"peak_t": 0.295,
+"rms300_db": -11.0,
+"source": "336 SFX/GUN SFX/Snipers/L95A1.mp3"
+},
+{
+"file": "gun/gun_042_psg1.mp3",
+"cat": "gun",
+"sub": "sniper",
+"name": "PSG1",
+"dur": 1.665,
+"peak_t": 0.251,
+"rms300_db": -10.7,
+"source": "336 SFX/GUN SFX/Snipers/PSG1.mp3"
+},
+{
+"file": "gun/gun_043_steyrssg-shot.mp3",
+"cat": "gun",
+"sub": "sniper",
+"name": "SteyrSSG Shot",
+"dur": 1.501,
+"peak_t": 0.053,
+"rms300_db": -7.9,
+"source": "336 SFX/GUN SFX/Snipers/SteyrSSG Shot.wav"
+},
+{
+"file": "gun/gun_044_wa2000.mp3",
+"cat": "gun",
+"sub": "sniper",
+"name": "WA2000",
+"dur": 1.86,
+"peak_t": 0.283,
+"rms300_db": -10.6,
+"source": "336 SFX/GUN SFX/Snipers/WA2000.mp3"
+},
+{
+"file": "gun/gun_045_weap-50cal-temp-v2.mp3",
+"cat": "gun",
+"sub": "sniper",
+"name": "weap_50cal_temp_v2",
+"dur": 2.186,
+"peak_t": 0.08,
+"rms300_db": -7.1,
+"source": "336 SFX/GUN SFX/Snipers/weap_50cal_temp_v2.wav"
+},
+{
+"file": "hit/hit_001_continue-hit.mp3",
+"cat": "hit",
+"sub": "",
+"name": "Continue hit",
+"dur": 1.106,
+"peak_t": 0.131,
+"rms300_db": -22.6,
+"source": "336 SFX/HITS/Continue hit.wav"
+},
+{
+"file": "hit/hit_002_deep-hit.mp3",
+"cat": "hit",
+"sub": "",
+"name": "Deep hit",
+"dur": 7.487,
+"peak_t": 2.547,
+"rms300_db": -22.4,
+"source": "336 SFX/HITS/Deep hit.wav"
+},
+{
+"file": "hit/hit_003_deep-intense-hit-two.mp3",
+"cat": "hit",
+"sub": "",
+"name": "Deep intense hit two",
+"dur": 3.4,
+"peak_t": 0.22,
+"rms300_db": -21.3,
+"source": "336 SFX/HITS/Deep intense hit two.wav"
+},
+{
+"file": "hit/hit_004_deep-intense-hit.mp3",
+"cat": "hit",
+"sub": "",
+"name": "Deep intense hit",
+"dur": 4.627,
+"peak_t": 0.062,
+"rms300_db": -24.1,
+"source": "336 SFX/HITS/Deep intense hit.wav"
+},
+{
+"file": "hit/hit_005_deep-solid-hit.mp3",
+"cat": "hit",
+"sub": "",
+"name": "Deep solid hit",
+"dur": 1.208,
+"peak_t": 0.054,
+"rms300_db": -32.9,
+"source": "336 SFX/HITS/Deep solid hit.wav"
+},
+{
+"file": "hit/hit_006_deep-solid-two.mp3",
+"cat": "hit",
+"sub": "",
+"name": "Deep solid two",
+"dur": 2.661,
+"peak_t": 0.564,
+"rms300_db": -21.1,
+"source": "336 SFX/HITS/Deep solid two.wav"
+},
+{
+"file": "hit/hit_007_deep-whoosh-hit.mp3",
+"cat": "hit",
+"sub": "",
+"name": "Deep whoosh hit",
+"dur": 6.938,
+"peak_t": 1.617,
+"rms300_db": -23.5,
+"source": "336 SFX/HITS/Deep whoosh hit.wav"
+},
+{
+"file": "hit/hit_008_different.mp3",
+"cat": "hit",
+"sub": "",
+"name": "Different",
+"dur": 12.0,
+"peak_t": 3.573,
+"rms300_db": -21.3,
+"source": "336 SFX/HITS/Different.wav"
+},
+{
+"file": "hit/hit_009_gleam-hit.mp3",
+"cat": "hit",
+"sub": "",
+"name": "Gleam hit",
+"dur": 5.464,
+"peak_t": 0.602,
+"rms300_db": -24.8,
+"source": "336 SFX/HITS/Gleam hit.wav"
+},
+{
+"file": "hit/hit_010_hit.mp3",
+"cat": "hit",
+"sub": "",
+"name": "Hit",
+"dur": 1.572,
+"peak_t": 0.082,
+"rms300_db": -25.5,
+"source": "336 SFX/HITS/Hit.wav"
+},
+{
+"file": "hit/hit_011_intense-hit-three.mp3",
+"cat": "hit",
+"sub": "",
+"name": "Intense hit three",
+"dur": 5.328,
+"peak_t": 0.072,
+"rms300_db": -27.9,
+"source": "336 SFX/HITS/Intense hit three.wav"
+},
+{
+"file": "hit/hit_012_intense-hit-two.mp3",
+"cat": "hit",
+"sub": "",
+"name": "Intense hit two",
+"dur": 2.227,
+"peak_t": 0.281,
+"rms300_db": -23.0,
+"source": "336 SFX/HITS/Intense hit two.wav"
+},
+{
+"file": "hit/hit_013_intense-hit.mp3",
+"cat": "hit",
+"sub": "",
+"name": "Intense hit",
+"dur": 7.026,
+"peak_t": 1.803,
+"rms300_db": -21.3,
+"source": "336 SFX/HITS/Intense hit.wav"
+},
+{
+"file": "hit/hit_014_intense-solid.mp3",
+"cat": "hit",
+"sub": "",
+"name": "Intense solid",
+"dur": 2.356,
+"peak_t": 0.05,
+"rms300_db": -25.3,
+"source": "336 SFX/HITS/Intense solid.wav"
+},
+{
+"file": "hit/hit_015_it-s-over.mp3",
+"cat": "hit",
+"sub": "",
+"name": "It's over",
+"dur": 5.946,
+"peak_t": 1.131,
+"rms300_db": -23.9,
+"source": "336 SFX/HITS/It's over.wav"
+},
+{
+"file": "hit/hit_016_it-s-raining-hit.mp3",
+"cat": "hit",
+"sub": "",
+"name": "It's raining hit",
+"dur": 7.845,
+"peak_t": 1.501,
+"rms300_db": -21.8,
+"source": "336 SFX/HITS/It's raining hit.wav"
+},
+{
+"file": "hit/hit_017_it-s-time.mp3",
+"cat": "hit",
+"sub": "",
+"name": "It's time",
+"dur": 3.486,
+"peak_t": 0.147,
+"rms300_db": -25.9,
+"source": "336 SFX/HITS/It's time.wav"
+},
+{
+"file": "hit/hit_018_pause-hit.mp3",
+"cat": "hit",
+"sub": "",
+"name": "Pause hit",
+"dur": 1.116,
+"peak_t": 0.82,
+"rms300_db": -23.3,
+"source": "336 SFX/HITS/Pause hit.wav"
+},
+{
+"file": "hit/hit_019_repeat-this-hit.mp3",
+"cat": "hit",
+"sub": "",
+"name": "Repeat this hit",
+"dur": 2.403,
+"peak_t": 0.071,
+"rms300_db": -24.7,
+"source": "336 SFX/HITS/Repeat this hit.wav"
+},
+{
+"file": "hit/hit_020_solid-hit-four.mp3",
+"cat": "hit",
+"sub": "",
+"name": "Solid hit four",
+"dur": 2.673,
+"peak_t": 0.052,
+"rms300_db": -26.2,
+"source": "336 SFX/HITS/Solid hit four.wav"
+},
+{
+"file": "hit/hit_021_solid-hit-one.mp3",
+"cat": "hit",
+"sub": "",
+"name": "Solid hit one",
+"dur": 1.337,
+"peak_t": 0.129,
+"rms300_db": -26.3,
+"source": "336 SFX/HITS/Solid hit one.wav"
+},
+{
+"file": "hit/hit_022_solid-hit-three.mp3",
+"cat": "hit",
+"sub": "",
+"name": "Solid hit three",
+"dur": 1.773,
+"peak_t": 0.05,
+"rms300_db": -29.0,
+"source": "336 SFX/HITS/Solid hit three.wav"
+},
+{
+"file": "hit/hit_023_solid-hit-two.mp3",
+"cat": "hit",
+"sub": "",
+"name": "Solid hit two",
+"dur": 1.065,
+"peak_t": 0.121,
+"rms300_db": -24.9,
+"source": "336 SFX/HITS/Solid hit two.wav"
+},
+{
+"file": "hit/hit_024_stand-off.mp3",
+"cat": "hit",
+"sub": "",
+"name": "Stand off",
+"dur": 5.713,
+"peak_t": 1.099,
+"rms300_db": -25.9,
+"source": "336 SFX/HITS/Stand off.wav"
+},
+{
+"file": "hit/hit_025_thunder.mp3",
+"cat": "hit",
+"sub": "",
+"name": "Thunder",
+"dur": 2.777,
+"peak_t": 0.064,
+"rms300_db": -25.9,
+"source": "336 SFX/HITS/Thunder.wav"
+},
+{
+"file": "hit/hit_026_water-hit.mp3",
+"cat": "hit",
+"sub": "",
+"name": "Water hit",
+"dur": 2.022,
+"peak_t": 0.804,
+"rms300_db": -26.8,
+"source": "336 SFX/HITS/Water hit.wav"
+},
+{
+"file": "hit/hit_027_whoosh-hit.mp3",
+"cat": "hit",
+"sub": "",
+"name": "Whoosh hit",
+"dur": 2.94,
+"peak_t": 0.345,
+"rms300_db": -26.2,
+"source": "336 SFX/HITS/Whoosh hit.wav"
+},
+{
+"file": "hit/hit_028_low-deep.mp3",
+"cat": "hit",
+"sub": "",
+"name": "low deep",
+"dur": 12.0,
+"peak_t": 0.4,
+"rms300_db": -20.6,
+"source": "336 SFX/HITS/low deep.wav"
+},
+{
+"file": "riser/riser_001_360-riser-impact-370401.mp3",
+"cat": "riser",
+"sub": "",
+"name": "360-riser-impact-370401",
+"dur": 4.53,
+"peak_t": 2.118,
+"rms300_db": -11.9,
+"source": "336 SFX/MIX/360-riser-impact-370401.mp3"
+},
+{
+"file": "camera/camera_002_8mm-film-camera-6446.mp3",
+"cat": "camera",
+"sub": "",
+"name": "8mm-film-camera-6446",
+"dur": 12.0,
+"peak_t": 10.627,
+"rms300_db": -44.7,
+"source": "336 SFX/MIX/8mm-film-camera-6446.mp3"
+},
+{
+"file": "whoosh/whoosh_002_airy-whoosh-1.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "AIRY WHOOSH (1)",
+"dur": 8.942,
+"peak_t": 1.095,
+"rms300_db": -9.1,
+"source": "336 SFX/MIX/AIRY WHOOSH (1).wav"
+},
+{
+"file": "misc/misc_002_apple-pay-success-sound-effect.mp3",
+"cat": "misc",
+"sub": "",
+"name": "Apple Pay Success Sound Effect",
+"dur": 0.807,
+"peak_t": 0.192,
+"rms300_db": -29.9,
+"source": "336 SFX/MIX/Apple Pay Success Sound Effect.mp3"
+},
+{
+"file": "subdrop/subdrop_001_bass-drop-10.mp3",
+"cat": "subdrop",
+"sub": "",
+"name": "BASS DROP (10)",
+"dur": 7.0,
+"peak_t": 0.261,
+"rms300_db": -20.3,
+"source": "336 SFX/MIX/BASS DROP (10).wav"
+},
+{
+"file": "subdrop/subdrop_002_bass-drop-16.mp3",
+"cat": "subdrop",
+"sub": "",
+"name": "BASS DROP (16)",
+"dur": 11.602,
+"peak_t": 3.621,
+"rms300_db": -12.7,
+"source": "336 SFX/MIX/BASS DROP (16).wav"
+},
+{
+"file": "hit/hit_029_boom-impact-23.mp3",
+"cat": "hit",
+"sub": "",
+"name": "BOOM IMPACT (23)",
+"dur": 9.209,
+"peak_t": 0.098,
+"rms300_db": -10.5,
+"source": "336 SFX/MIX/BOOM IMPACT (23).wav"
+},
+{
+"file": "ui/ui_001_bips.mp3",
+"cat": "ui",
+"sub": "",
+"name": "Bips",
+"dur": 4.092,
+"peak_t": 3.907,
+"rms300_db": -14.5,
+"source": "336 SFX/MIX/Bips.wav"
+},
+{
+"file": "glitch/glitch_001_cinematic-glitch-1.mp3",
+"cat": "glitch",
+"sub": "",
+"name": "CINEMATIC GLITCH (1)",
+"dur": 5.068,
+"peak_t": 0.366,
+"rms300_db": -14.6,
+"source": "336 SFX/MIX/CINEMATIC GLITCH (1).wav"
+},
+{
+"file": "glitch/glitch_002_cinematic-glitch-29.mp3",
+"cat": "glitch",
+"sub": "",
+"name": "CINEMATIC GLITCH (29)",
+"dur": 3.047,
+"peak_t": 1.814,
+"rms300_db": -14.7,
+"source": "336 SFX/MIX/CINEMATIC GLITCH (29).wav"
+},
+{
+"file": "glitch/glitch_003_cinematic-glitch-37.mp3",
+"cat": "glitch",
+"sub": "",
+"name": "CINEMATIC GLITCH (37)",
+"dur": 1.654,
+"peak_t": 0.286,
+"rms300_db": -14.4,
+"source": "336 SFX/MIX/CINEMATIC GLITCH (37).wav"
+},
+{
+"file": "glitch/glitch_004_cinematic-glitch-47.mp3",
+"cat": "glitch",
+"sub": "",
+"name": "CINEMATIC GLITCH (47)",
+"dur": 1.986,
+"peak_t": 0.1,
+"rms300_db": -13.0,
+"source": "336 SFX/MIX/CINEMATIC GLITCH (47).wav"
+},
+{
+"file": "tension/tension_001_clock-tension-7.mp3",
+"cat": "tension",
+"sub": "",
+"name": "CLOCK TENSION (7)",
+"dur": 6.989,
+"peak_t": 4.049,
+"rms300_db": -20.9,
+"source": "336 SFX/MIX/CLOCK TENSION (7).wav"
+},
+{
+"file": "misc/misc_003_cash-register-1.mp3",
+"cat": "misc",
+"sub": "",
+"name": "Cash Register 1",
+"dur": 1.841,
+"peak_t": 0.191,
+"rms300_db": -15.5,
+"source": "336 SFX/MIX/Cash Register 1.wav"
+},
+{
+"file": "misc/misc_004_cash-register-3.mp3",
+"cat": "misc",
+"sub": "",
+"name": "Cash Register 3",
+"dur": 1.427,
+"peak_t": 0.289,
+"rms300_db": -31.8,
+"source": "336 SFX/MIX/Cash Register 3.wav"
+},
+{
+"file": "misc/misc_005_chalk-drowing-1.mp3",
+"cat": "misc",
+"sub": "",
+"name": "Chalk drowing 1",
+"dur": 0.927,
+"peak_t": 0.081,
+"rms300_db": -25.2,
+"source": "336 SFX/MIX/Chalk drowing 1.wav"
+},
+{
+"file": "hit/hit_030_cinematic-boom-3.mp3",
+"cat": "hit",
+"sub": "",
+"name": "Cinematic Boom 3",
+"dur": 5.346,
+"peak_t": 0.059,
+"rms300_db": -5.2,
+"source": "336 SFX/MIX/Cinematic Boom 3.mp3"
+},
+{
+"file": "hit/hit_031_cinematic-boom-soft.mp3",
+"cat": "hit",
+"sub": "",
+"name": "Cinematic Boom Soft",
+"dur": 4.963,
+"peak_t": 0.185,
+"rms300_db": -8.5,
+"source": "336 SFX/MIX/Cinematic Boom Soft.wav"
+},
+{
+"file": "whoosh/whoosh_003_cool-whoosh.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Cool whoosh",
+"dur": 1.426,
+"peak_t": 0.519,
+"rms300_db": -7.9,
+"source": "336 SFX/MIX/Cool whoosh.wav"
+},
+{
+"file": "tension/tension_002_deep-drone-32.mp3",
+"cat": "tension",
+"sub": "",
+"name": "DEEP DRONE (32)",
+"dur": 20.0,
+"peak_t": 3.805,
+"rms300_db": -18.1,
+"source": "336 SFX/MIX/DEEP DRONE (32).wav"
+},
+{
+"file": "whoosh/whoosh_004_deep-whoosh-4.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "DEEP WHOOSH (4)",
+"dur": 4.912,
+"peak_t": 0.937,
+"rms300_db": -12.0,
+"source": "336 SFX/MIX/DEEP WHOOSH (4).wav"
+},
+{
+"file": "hit/hit_032_distorted-impact-17.mp3",
+"cat": "hit",
+"sub": "",
+"name": "DISTORTED IMPACT (17)",
+"dur": 2.797,
+"peak_t": 0.16,
+"rms300_db": -11.4,
+"source": "336 SFX/MIX/DISTORTED IMPACT (17).wav"
+},
+{
+"file": "ui/ui_002_digital-click-1.mp3",
+"cat": "ui",
+"sub": "",
+"name": "Digital Click - 1",
+"dur": 0.497,
+"peak_t": 0.196,
+"rms300_db": -24.2,
+"source": "336 SFX/MIX/Digital Click - 1.mp3"
+},
+{
+"file": "ui/ui_003_digital-click-3.mp3",
+"cat": "ui",
+"sub": "",
+"name": "Digital Click - 3",
+"dur": 0.225,
+"peak_t": 0.07,
+"rms300_db": -29.1,
+"source": "336 SFX/MIX/Digital Click - 3.mp3"
+},
+{
+"file": "ui/ui_004_digital-click-7.mp3",
+"cat": "ui",
+"sub": "",
+"name": "Digital Click - 7",
+"dur": 0.386,
+"peak_t": 0.066,
+"rms300_db": -24.2,
+"source": "336 SFX/MIX/Digital Click - 7.mp3"
+},
+{
+"file": "ui/ui_005_digital-click-8.mp3",
+"cat": "ui",
+"sub": "",
+"name": "Digital Click - 8",
+"dur": 0.259,
+"peak_t": 0.095,
+"rms300_db": -21.1,
+"source": "336 SFX/MIX/Digital Click - 8.mp3"
+},
+{
+"file": "ui/ui_006_es-select-confirm-neutral-short-epidemic.mp3",
+"cat": "ui",
+"sub": "",
+"name": "ES_Select, Confirm, Neutral, Short - Epidemic Sound (1)",
+"dur": 8.327,
+"peak_t": 0.058,
+"rms300_db": -20.3,
+"source": "336 SFX/MIX/ES_Select, Confirm, Neutral, Short - Epidemic Sound (1).wav"
+},
+{
+"file": "tension/tension_003_etheral-drone-43.mp3",
+"cat": "tension",
+"sub": "",
+"name": "ETHERAL DRONE (43)",
+"dur": 17.214,
+"peak_t": 7.05,
+"rms300_db": -16.1,
+"source": "336 SFX/MIX/ETHERAL DRONE (43).wav"
+},
+{
+"file": "whoosh/whoosh_005_fast-whip.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Fast whip",
+"dur": 1.113,
+"peak_t": 0.351,
+"rms300_db": -14.2,
+"source": "336 SFX/MIX/Fast whip.wav"
+},
+{
+"file": "whoosh/whoosh_006_fast-whoosh.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Fast whoosh",
+"dur": 1.096,
+"peak_t": 0.275,
+"rms300_db": -16.6,
+"source": "336 SFX/MIX/Fast whoosh.wav"
+},
+{
+"file": "misc/misc_006_gears-2.mp3",
+"cat": "misc",
+"sub": "",
+"name": "Gears  2",
+"dur": 1.451,
+"peak_t": 1.388,
+"rms300_db": -35.4,
+"source": "336 SFX/MIX/Gears  2.wav"
+},
+{
+"file": "misc/misc_007_glittering-clink-02.mp3",
+"cat": "misc",
+"sub": "",
+"name": "Glittering Clink 02",
+"dur": 0.157,
+"peak_t": 0.05,
+"rms300_db": -25.9,
+"source": "336 SFX/MIX/Glittering Clink 02.wav"
+},
+{
+"file": "hit/hit_033_hit-whoosh-1.mp3",
+"cat": "hit",
+"sub": "",
+"name": "HIT WHOOSH (1)",
+"dur": 4.343,
+"peak_t": 0.558,
+"rms300_db": -10.2,
+"source": "336 SFX/MIX/HIT WHOOSH (1).wav"
+},
+{
+"file": "ui/ui_007_keyboard-4.mp3",
+"cat": "ui",
+"sub": "",
+"name": "Keyboard - 4",
+"dur": 1.65,
+"peak_t": 0.522,
+"rms300_db": -28.0,
+"source": "336 SFX/MIX/Keyboard - 4.mp3"
+},
+{
+"file": "riser/riser_002_long-riser-33.mp3",
+"cat": "riser",
+"sub": "",
+"name": "LONG RISER (33)",
+"dur": 11.61,
+"peak_t": 10.425,
+"rms300_db": -16.1,
+"source": "336 SFX/MIX/LONG RISER (33).wav"
+},
+{
+"file": "horn/horn_001_low-horn-39.mp3",
+"cat": "horn",
+"sub": "",
+"name": "LOW HORN (39)",
+"dur": 2.31,
+"peak_t": 0.824,
+"rms300_db": -14.7,
+"source": "336 SFX/MIX/LOW HORN (39).wav"
+},
+{
+"file": "horn/horn_002_low-horn-5.mp3",
+"cat": "horn",
+"sub": "",
+"name": "LOW HORN (5)",
+"dur": 10.698,
+"peak_t": 4.883,
+"rms300_db": -14.8,
+"source": "336 SFX/MIX/LOW HORN (5).wav"
+},
+{
+"file": "whoosh/whoosh_007_long-swoosh.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Long swoosh",
+"dur": 3.321,
+"peak_t": 0.465,
+"rms300_db": -14.7,
+"source": "336 SFX/MIX/Long swoosh.wav"
+},
+{
+"file": "hit/hit_034_metal-hit-1.mp3",
+"cat": "hit",
+"sub": "",
+"name": "METAL HIT (1)",
+"dur": 4.388,
+"peak_t": 0.077,
+"rms300_db": -12.4,
+"source": "336 SFX/MIX/METAL HIT (1).wav"
+},
+{
+"file": "tension/tension_004_piano-tension-1.mp3",
+"cat": "tension",
+"sub": "",
+"name": "PIANO TENSION (1)",
+"dur": 4.0,
+"peak_t": 0.055,
+"rms300_db": -16.4,
+"source": "336 SFX/MIX/PIANO TENSION (1).wav"
+},
+{
+"file": "misc/misc_008_phil-michalski-sci-fi-ambiance-motion-in.mp3",
+"cat": "misc",
+"sub": "",
+"name": "Phil Michalski - Sci Fi Ambiance Motion in Space Distant High Bleep",
+"dur": 12.0,
+"peak_t": 4.682,
+"rms300_db": -20.6,
+"source": "336 SFX/MIX/Phil Michalski - Sci Fi Ambiance Motion in Space Distant High Bleep.wav"
+},
+{
+"file": "riser/riser_003_quick-riser-7.mp3",
+"cat": "riser",
+"sub": "",
+"name": "QUICK RISER (7)",
+"dur": 2.285,
+"peak_t": 2.197,
+"rms300_db": -14.5,
+"source": "336 SFX/MIX/QUICK RISER (7).wav"
+},
+{
+"file": "whoosh/whoosh_008_quick-whoosh-7.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "QUICK WHOOSH (7)",
+"dur": 0.879,
+"peak_t": 0.362,
+"rms300_db": -15.2,
+"source": "336 SFX/MIX/QUICK WHOOSH (7).wav"
+},
+{
+"file": "hit/hit_035_reverb-hit-12.mp3",
+"cat": "hit",
+"sub": "",
+"name": "REVERB HIT (12)",
+"dur": 5.218,
+"peak_t": 0.247,
+"rms300_db": -13.7,
+"source": "336 SFX/MIX/REVERB HIT (12).wav"
+},
+{
+"file": "riser/riser_004_reverse-16.mp3",
+"cat": "riser",
+"sub": "",
+"name": "REVERSE (16)",
+"dur": 3.043,
+"peak_t": 1.001,
+"rms300_db": -13.2,
+"source": "336 SFX/MIX/REVERSE (16).wav"
+},
+{
+"file": "riser/riser_005_reverse-42.mp3",
+"cat": "riser",
+"sub": "",
+"name": "REVERSE (42)",
+"dur": 0.905,
+"peak_t": 0.486,
+"rms300_db": -15.5,
+"source": "336 SFX/MIX/REVERSE (42).wav"
+},
+{
+"file": "tension/tension_005_rumble-ambient-10.mp3",
+"cat": "tension",
+"sub": "",
+"name": "RUMBLE AMBIENT (10)",
+"dur": 20.0,
+"peak_t": 5.016,
+"rms300_db": -17.0,
+"source": "336 SFX/MIX/RUMBLE AMBIENT (10).wav"
+},
+{
+"file": "riser/riser_006_riser-4.mp3",
+"cat": "riser",
+"sub": "",
+"name": "Riser 4",
+"dur": 4.366,
+"peak_t": 3.967,
+"rms300_db": -8.8,
+"source": "336 SFX/MIX/Riser 4.wav"
+},
+{
+"file": "riser/riser_007_riser-dark.mp3",
+"cat": "riser",
+"sub": "",
+"name": "Riser Dark",
+"dur": 3.545,
+"peak_t": 3.476,
+"rms300_db": -10.3,
+"source": "336 SFX/MIX/Riser Dark.wav"
+},
+{
+"file": "glitch/glitch_005_soft-glitchy-hiss-02.mp3",
+"cat": "glitch",
+"sub": "",
+"name": "Soft Glitchy Hiss 02",
+"dur": 6.895,
+"peak_t": 1.734,
+"rms300_db": -19.9,
+"source": "336 SFX/MIX/Soft Glitchy Hiss 02.wav"
+},
+{
+"file": "whoosh/whoosh_009_swoosh-2.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Swoosh 2",
+"dur": 0.987,
+"peak_t": 0.507,
+"rms300_db": -19.5,
+"source": "336 SFX/MIX/Swoosh 2.wav"
+},
+{
+"file": "whoosh/whoosh_010_swoosh-very-long.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Swoosh very long",
+"dur": 4.259,
+"peak_t": 0.812,
+"rms300_db": -17.1,
+"source": "336 SFX/MIX/Swoosh very long.wav"
+},
+{
+"file": "ui/ui_008_ui-beep-4.mp3",
+"cat": "ui",
+"sub": "",
+"name": "UI Beep 4",
+"dur": 1.422,
+"peak_t": 0.088,
+"rms300_db": -19.7,
+"source": "336 SFX/MIX/UI Beep 4.wav"
+},
+{
+"file": "ambience/ambience_028_wind-ambient-4.mp3",
+"cat": "ambience",
+"sub": "",
+"name": "WIND AMBIENT (4)",
+"dur": 5.85,
+"peak_t": 3.883,
+"rms300_db": -13.6,
+"source": "336 SFX/MIX/WIND AMBIENT (4).wav"
+},
+{
+"file": "whoosh/whoosh_011_whoosh-1-2.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Whoosh 1 (2)",
+"dur": 1.064,
+"peak_t": 0.28,
+"rms300_db": -11.3,
+"source": "336 SFX/MIX/Whoosh 1 (2).wav"
+},
+{
+"file": "whoosh/whoosh_012_whoosh-3.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Whoosh 3",
+"dur": 2.839,
+"peak_t": 1.184,
+"rms300_db": -7.9,
+"source": "336 SFX/MIX/Whoosh 3.wav"
+},
+{
+"file": "whoosh/whoosh_013_whoosh-8.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Whoosh 8",
+"dur": 2.573,
+"peak_t": 0.695,
+"rms300_db": -8.4,
+"source": "336 SFX/MIX/Whoosh 8.wav"
+},
+{
+"file": "whoosh/whoosh_014_whoosh-9.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Whoosh 9",
+"dur": 1.136,
+"peak_t": 0.301,
+"rms300_db": -10.7,
+"source": "336 SFX/MIX/Whoosh 9.wav"
+},
+{
+"file": "whoosh/whoosh_015_whoosh-airy-tonal-tail.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Whoosh Airy Tonal Tail",
+"dur": 0.909,
+"peak_t": 0.321,
+"rms300_db": -10.4,
+"source": "336 SFX/MIX/Whoosh Airy Tonal Tail.wav"
+},
+{
+"file": "whoosh/whoosh_016_whoosh-deep-short-2.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Whoosh Deep Short (2)",
+"dur": 1.642,
+"peak_t": 0.168,
+"rms300_db": -12.8,
+"source": "336 SFX/MIX/Whoosh Deep Short (2).wav"
+},
+{
+"file": "whoosh/whoosh_017_whoosh-main.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Whoosh Main",
+"dur": 1.503,
+"peak_t": 0.745,
+"rms300_db": -20.2,
+"source": "336 SFX/MIX/Whoosh Main.wav"
+},
+{
+"file": "whoosh/whoosh_018_whoosh3.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Whoosh3",
+"dur": 1.089,
+"peak_t": 0.505,
+"rms300_db": -9.4,
+"source": "336 SFX/MIX/Whoosh3.wav"
+},
+{
+"file": "misc/misc_009_bicycle-chain-gear-shift-sound-effect-33.mp3",
+"cat": "misc",
+"sub": "",
+"name": "bicycle-chain-gear-shift-sound-effect-333042",
+"dur": 6.846,
+"peak_t": 2.631,
+"rms300_db": -26.7,
+"source": "336 SFX/MIX/bicycle-chain-gear-shift-sound-effect-333042.mp3"
+},
+{
+"file": "misc/misc_010_bicycle-gear-45545.mp3",
+"cat": "misc",
+"sub": "",
+"name": "bicycle-gear-45545",
+"dur": 4.916,
+"peak_t": 1.974,
+"rms300_db": -36.2,
+"source": "336 SFX/MIX/bicycle-gear-45545.mp3"
+},
+{
+"file": "misc/misc_011_big-bubble-2-169074.mp3",
+"cat": "misc",
+"sub": "",
+"name": "big-bubble-2-169074",
+"dur": 0.53,
+"peak_t": 0.174,
+"rms300_db": -10.8,
+"source": "336 SFX/MIX/big-bubble-2-169074.mp3"
+},
+{
+"file": "misc/misc_012_bike-chain-75419.mp3",
+"cat": "misc",
+"sub": "",
+"name": "bike-chain-75419",
+"dur": 12.0,
+"peak_t": 5.771,
+"rms300_db": -17.9,
+"source": "336 SFX/MIX/bike-chain-75419.mp3"
+},
+{
+"file": "misc/misc_013_bubble-pop-293342.mp3",
+"cat": "misc",
+"sub": "",
+"name": "bubble-pop-293342",
+"dur": 0.268,
+"peak_t": 0.052,
+"rms300_db": -19.7,
+"source": "336 SFX/MIX/bubble-pop-293342.mp3"
+},
+{
+"file": "misc/misc_014_chainsrattling-78193.mp3",
+"cat": "misc",
+"sub": "",
+"name": "chainsrattling-78193",
+"dur": 12.0,
+"peak_t": 3.206,
+"rms300_db": -33.4,
+"source": "336 SFX/MIX/chainsrattling-78193.mp3"
+},
+{
+"file": "misc/misc_015_clap-10-36723.mp3",
+"cat": "misc",
+"sub": "",
+"name": "clap-10-36723",
+"dur": 0.38,
+"peak_t": 0.082,
+"rms300_db": -23.5,
+"source": "336 SFX/MIX/clap-10-36723.mp3"
+},
+{
+"file": "ui/ui_009_click-0.mp3",
+"cat": "ui",
+"sub": "",
+"name": "click 0",
+"dur": 0.167,
+"peak_t": 0.055,
+"rms300_db": -35.1,
+"source": "336 SFX/MIX/click 0.mp3"
+},
+{
+"file": "ui/ui_010_clicking-433009.mp3",
+"cat": "ui",
+"sub": "",
+"name": "clicking-433009",
+"dur": 2.725,
+"peak_t": 1.27,
+"rms300_db": -23.6,
+"source": "336 SFX/MIX/clicking-433009.mp3"
+},
+{
+"file": "ui/ui_011_data-05.mp3",
+"cat": "ui",
+"sub": "",
+"name": "data_05",
+"dur": 2.223,
+"peak_t": 0.247,
+"rms300_db": -40.5,
+"source": "336 SFX/MIX/data_05.wav"
+},
+{
+"file": "whoosh/whoosh_019_fast-whoosh-118248.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "fast-whoosh-118248",
+"dur": 0.953,
+"peak_t": 0.415,
+"rms300_db": -22.1,
+"source": "336 SFX/MIX/fast-whoosh-118248.mp3"
+},
+{
+"file": "misc/misc_016_finger-snap-reverb-423222.mp3",
+"cat": "misc",
+"sub": "",
+"name": "finger-snap-reverb-423222",
+"dur": 0.327,
+"peak_t": 0.056,
+"rms300_db": -26.9,
+"source": "336 SFX/MIX/finger-snap-reverb-423222.mp3"
+},
+{
+"file": "ui/ui_012_lamp-click-on-off-104823.mp3",
+"cat": "ui",
+"sub": "",
+"name": "lamp-click_on_off-104823",
+"dur": 10.35,
+"peak_t": 9.996,
+"rms300_db": -35.7,
+"source": "336 SFX/MIX/lamp-click_on_off-104823.mp3"
+},
+{
+"file": "misc/misc_017_middle-gear.mp3",
+"cat": "misc",
+"sub": "",
+"name": "middle gear",
+"dur": 0.669,
+"peak_t": 0.297,
+"rms300_db": -28.8,
+"source": "336 SFX/MIX/middle gear.wav"
+},
+{
+"file": "ui/ui_013_mouse-clicks-and-scrolling-54931.mp3",
+"cat": "ui",
+"sub": "",
+"name": "mouse-clicks-and-scrolling-54931",
+"dur": 12.0,
+"peak_t": 10.504,
+"rms300_db": -31.6,
+"source": "336 SFX/MIX/mouse-clicks-and-scrolling-54931.mp3"
+},
+{
+"file": "misc/misc_018_multi-pop-6-188170.mp3",
+"cat": "misc",
+"sub": "",
+"name": "multi-pop-6-188170",
+"dur": 0.35,
+"peak_t": 0.152,
+"rms300_db": -17.5,
+"source": "336 SFX/MIX/multi-pop-6-188170.mp3"
+},
+{
+"file": "ui/ui_014_new-notification-08-352461.mp3",
+"cat": "ui",
+"sub": "",
+"name": "new-notification-08-352461",
+"dur": 0.771,
+"peak_t": 0.067,
+"rms300_db": -19.3,
+"source": "336 SFX/MIX/new-notification-08-352461.mp3"
+},
+{
+"file": "ui/ui_015_notification-ping-372479.mp3",
+"cat": "ui",
+"sub": "",
+"name": "notification-ping-372479",
+"dur": 1.454,
+"peak_t": 0.064,
+"rms300_db": -15.6,
+"source": "336 SFX/MIX/notification-ping-372479.mp3"
+},
+{
+"file": "misc/misc_019_panoramic.mp3",
+"cat": "misc",
+"sub": "",
+"name": "panoramic",
+"dur": 1.172,
+"peak_t": 0.283,
+"rms300_db": -22.3,
+"source": "336 SFX/MIX/panoramic.wav"
+},
+{
+"file": "riser/riser_008_sharp-riser-327342.mp3",
+"cat": "riser",
+"sub": "",
+"name": "sharp-riser-327342",
+"dur": 1.85,
+"peak_t": 1.782,
+"rms300_db": -25.6,
+"source": "336 SFX/MIX/sharp-riser-327342.mp3"
+},
+{
+"file": "camera/camera_003_shutter-39318.mp3",
+"cat": "camera",
+"sub": "",
+"name": "shutter-39318",
+"dur": 7.481,
+"peak_t": 7.166,
+"rms300_db": -25.3,
+"source": "336 SFX/MIX/shutter-39318.mp3"
+},
+{
+"file": "misc/misc_020_snaping-42970.mp3",
+"cat": "misc",
+"sub": "",
+"name": "snaping-42970",
+"dur": 12.0,
+"peak_t": 2.289,
+"rms300_db": -19.4,
+"source": "336 SFX/MIX/snaping-42970.mp3"
+},
+{
+"file": "whoosh/whoosh_020_swoosh-026-454861.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "swoosh-026-454861",
+"dur": 0.518,
+"peak_t": 0.227,
+"rms300_db": -19.1,
+"source": "336 SFX/MIX/swoosh-026-454861.mp3"
+},
+{
+"file": "riser/riser_009_swoosh-riser-reverb-390309.mp3",
+"cat": "riser",
+"sub": "",
+"name": "swoosh-riser-reverb-390309",
+"dur": 6.039,
+"peak_t": 1.686,
+"rms300_db": -15.3,
+"source": "336 SFX/MIX/swoosh-riser-reverb-390309.mp3"
+},
+{
+"file": "ui/ui_016_typing-keyboard.mp3",
+"cat": "ui",
+"sub": "",
+"name": "typing_keyboard",
+"dur": 11.401,
+"peak_t": 4.862,
+"rms300_db": -34.4,
+"source": "336 SFX/MIX/typing_keyboard.mp3"
+},
+{
+"file": "ui/ui_017_ui-pop-up-14-197900.mp3",
+"cat": "ui",
+"sub": "",
+"name": "ui-pop-up-14-197900",
+"dur": 0.773,
+"peak_t": 0.057,
+"rms300_db": -15.4,
+"source": "336 SFX/MIX/ui-pop-up-14-197900.mp3"
+},
+{
+"file": "ui/ui_018_ui-pop-up-15-197897.mp3",
+"cat": "ui",
+"sub": "",
+"name": "ui-pop-up-15-197897",
+"dur": 0.765,
+"peak_t": 0.056,
+"rms300_db": -18.6,
+"source": "336 SFX/MIX/ui-pop-up-15-197897.mp3"
+},
+{
+"file": "whoosh/whoosh_021_whoosh-pointer-243108.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "whoosh-pointer-243108",
+"dur": 1.934,
+"peak_t": 0.414,
+"rms300_db": -6.9,
+"source": "336 SFX/MIX/whoosh-pointer-243108.mp3"
+},
+{
+"file": "misc/misc_021_wrench-01-70483.mp3",
+"cat": "misc",
+"sub": "",
+"name": "wrench-01-70483",
+"dur": 12.0,
+"peak_t": 1.016,
+"rms300_db": -43.4,
+"source": "336 SFX/MIX/wrench-01-70483.mp3"
+},
+{
+"file": "misc/misc_022_wrench-02-101112.mp3",
+"cat": "misc",
+"sub": "",
+"name": "wrench-02-101112",
+"dur": 0.183,
+"peak_t": 0.075,
+"rms300_db": -38.1,
+"source": "336 SFX/MIX/wrench-02-101112.mp3"
+},
+{
+"file": "riser/riser_010_again.mp3",
+"cat": "riser",
+"sub": "",
+"name": "Again",
+"dur": 5.209,
+"peak_t": 4.977,
+"rms300_db": -23.2,
+"source": "336 SFX/RISERS/01_RISER/Again.wav"
+},
+{
+"file": "riser/riser_011_birds-take-off.mp3",
+"cat": "riser",
+"sub": "",
+"name": "Birds take off",
+"dur": 2.804,
+"peak_t": 1.869,
+"rms300_db": -26.5,
+"source": "336 SFX/RISERS/01_RISER/Birds take off.wav"
+},
+{
+"file": "riser/riser_012_deep-riser-two.mp3",
+"cat": "riser",
+"sub": "",
+"name": "Deep riser two",
+"dur": 4.235,
+"peak_t": 4.111,
+"rms300_db": -19.5,
+"source": "336 SFX/RISERS/01_RISER/Deep riser two.wav"
+},
+{
+"file": "riser/riser_013_deep-riser.mp3",
+"cat": "riser",
+"sub": "",
+"name": "Deep riser",
+"dur": 5.209,
+"peak_t": 5.097,
+"rms300_db": -25.2,
+"source": "336 SFX/RISERS/01_RISER/Deep riser.wav"
+},
+{
+"file": "riser/riser_014_deep-rumble.mp3",
+"cat": "riser",
+"sub": "",
+"name": "Deep rumble",
+"dur": 6.938,
+"peak_t": 5.784,
+"rms300_db": -24.4,
+"source": "336 SFX/RISERS/01_RISER/Deep rumble.wav"
+},
+{
+"file": "riser/riser_015_distructive.mp3",
+"cat": "riser",
+"sub": "",
+"name": "Distructive",
+"dur": 10.409,
+"peak_t": 10.272,
+"rms300_db": -23.7,
+"source": "336 SFX/RISERS/01_RISER/Distructive.wav"
+},
+{
+"file": "riser/riser_016_fast-two.mp3",
+"cat": "riser",
+"sub": "",
+"name": "Fast two",
+"dur": 2.297,
+"peak_t": 1.978,
+"rms300_db": -25.3,
+"source": "336 SFX/RISERS/01_RISER/Fast two.wav"
+},
+{
+"file": "riser/riser_017_fast.mp3",
+"cat": "riser",
+"sub": "",
+"name": "Fast",
+"dur": 4.719,
+"peak_t": 4.34,
+"rms300_db": -23.7,
+"source": "336 SFX/RISERS/01_RISER/Fast.wav"
+},
+{
+"file": "riser/riser_018_high-tone.mp3",
+"cat": "riser",
+"sub": "",
+"name": "High tone",
+"dur": 5.188,
+"peak_t": 4.768,
+"rms300_db": -26.1,
+"source": "336 SFX/RISERS/01_RISER/High tone.wav"
+},
+{
+"file": "riser/riser_019_intense-two.mp3",
+"cat": "riser",
+"sub": "",
+"name": "Intense two",
+"dur": 4.345,
+"peak_t": 4.157,
+"rms300_db": -23.7,
+"source": "336 SFX/RISERS/01_RISER/Intense two.wav"
+},
+{
+"file": "riser/riser_020_intense.mp3",
+"cat": "riser",
+"sub": "",
+"name": "Intense",
+"dur": 4.939,
+"peak_t": 4.616,
+"rms300_db": -25.6,
+"source": "336 SFX/RISERS/01_RISER/Intense.wav"
+},
+{
+"file": "riser/riser_021_into-slowmo.mp3",
+"cat": "riser",
+"sub": "",
+"name": "Into slowmo",
+"dur": 6.584,
+"peak_t": 2.238,
+"rms300_db": -29.6,
+"source": "336 SFX/RISERS/01_RISER/Into slowmo.wav"
+},
+{
+"file": "riser/riser_022_it-is-coming-too.mp3",
+"cat": "riser",
+"sub": "",
+"name": "It is coming too",
+"dur": 9.474,
+"peak_t": 8.198,
+"rms300_db": -25.6,
+"source": "336 SFX/RISERS/01_RISER/It is coming too.wav"
+},
+{
+"file": "riser/riser_023_it-is-coming.mp3",
+"cat": "riser",
+"sub": "",
+"name": "It is coming",
+"dur": 6.323,
+"peak_t": 6.151,
+"rms300_db": -23.7,
+"source": "336 SFX/RISERS/01_RISER/It is coming.wav"
+},
+{
+"file": "riser/riser_024_riser.mp3",
+"cat": "riser",
+"sub": "",
+"name": "Riser",
+"dur": 4.591,
+"peak_t": 4.461,
+"rms300_db": -28.2,
+"source": "336 SFX/RISERS/01_RISER/Riser.wav"
+},
+{
+"file": "riser/riser_025_the-wind.mp3",
+"cat": "riser",
+"sub": "",
+"name": "The wind",
+"dur": 2.072,
+"peak_t": 1.657,
+"rms300_db": -31.7,
+"source": "336 SFX/RISERS/01_RISER/The wind.wav"
+},
+{
+"file": "riser/riser_026_under-water.mp3",
+"cat": "riser",
+"sub": "",
+"name": "Under water",
+"dur": 6.186,
+"peak_t": 4.739,
+"rms300_db": -24.0,
+"source": "336 SFX/RISERS/01_RISER/Under water.wav"
+},
+{
+"file": "riser/riser_027_unstoppable.mp3",
+"cat": "riser",
+"sub": "",
+"name": "Unstoppable",
+"dur": 4.985,
+"peak_t": 4.794,
+"rms300_db": -25.4,
+"source": "336 SFX/RISERS/01_RISER/Unstoppable.wav"
+},
+{
+"file": "riser/riser_028_we-are-beautiful.mp3",
+"cat": "riser",
+"sub": "",
+"name": "We are beautiful",
+"dur": 12.0,
+"peak_t": 5.802,
+"rms300_db": -22.5,
+"source": "336 SFX/RISERS/01_RISER/We are beautiful.wav"
+},
+{
+"file": "riser/riser_029_stop-time.mp3",
+"cat": "riser",
+"sub": "",
+"name": "stop time",
+"dur": 3.543,
+"peak_t": 3.075,
+"rms300_db": -22.9,
+"source": "336 SFX/RISERS/01_RISER/stop time.wav"
+},
+{
+"file": "riser/riser_030_flare-two.mp3",
+"cat": "riser",
+"sub": "",
+"name": "Flare two",
+"dur": 1.487,
+"peak_t": 1.406,
+"rms300_db": -29.4,
+"source": "336 SFX/RISERS/03 BELL RISER/Flare two.wav"
+},
+{
+"file": "riser/riser_031_flare.mp3",
+"cat": "riser",
+"sub": "",
+"name": "Flare",
+"dur": 0.742,
+"peak_t": 0.668,
+"rms300_db": -31.5,
+"source": "336 SFX/RISERS/03 BELL RISER/Flare.wav"
+},
+{
+"file": "riser/riser_032_high.mp3",
+"cat": "riser",
+"sub": "",
+"name": "High",
+"dur": 3.78,
+"peak_t": 3.699,
+"rms300_db": -24.2,
+"source": "336 SFX/RISERS/03 BELL RISER/High.wav"
+},
+{
+"file": "riser/riser_033_low.mp3",
+"cat": "riser",
+"sub": "",
+"name": "Low",
+"dur": 4.155,
+"peak_t": 2.394,
+"rms300_db": -25.1,
+"source": "336 SFX/RISERS/03 BELL RISER/Low.wav"
+},
+{
+"file": "riser/riser_034_medium.mp3",
+"cat": "riser",
+"sub": "",
+"name": "Medium",
+"dur": 4.777,
+"peak_t": 4.2,
+"rms300_db": -27.4,
+"source": "336 SFX/RISERS/03 BELL RISER/Medium.wav"
+},
+{
+"file": "riser/riser_035_normal.mp3",
+"cat": "riser",
+"sub": "",
+"name": "Normal",
+"dur": 1.45,
+"peak_t": 1.295,
+"rms300_db": -28.5,
+"source": "336 SFX/RISERS/03 BELL RISER/Normal.wav"
+},
+{
+"file": "riser/riser_036_unique.mp3",
+"cat": "riser",
+"sub": "",
+"name": "Unique",
+"dur": 5.102,
+"peak_t": 3.117,
+"rms300_db": -27.0,
+"source": "336 SFX/RISERS/03 BELL RISER/Unique.wav"
+},
+{
+"file": "riser/riser_037_into-the-clouds.mp3",
+"cat": "riser",
+"sub": "",
+"name": "Into the clouds",
+"dur": 7.818,
+"peak_t": 3.854,
+"rms300_db": -23.7,
+"source": "336 SFX/RISERS/04 WIND RISER/Into the clouds.wav"
+},
+{
+"file": "riser/riser_038_we-waited.mp3",
+"cat": "riser",
+"sub": "",
+"name": "We waited",
+"dur": 8.279,
+"peak_t": 5.04,
+"rms300_db": -24.5,
+"source": "336 SFX/RISERS/04 WIND RISER/We waited.wav"
+},
+{
+"file": "riser/riser_039_wind-riser.mp3",
+"cat": "riser",
+"sub": "",
+"name": "Wind riser",
+"dur": 8.258,
+"peak_t": 4.076,
+"rms300_db": -23.2,
+"source": "336 SFX/RISERS/04 WIND RISER/Wind riser.wav"
+},
+{
+"file": "riser/riser_040_intense-water.mp3",
+"cat": "riser",
+"sub": "",
+"name": "Intense water",
+"dur": 12.0,
+"peak_t": 5.798,
+"rms300_db": -21.8,
+"source": "336 SFX/RISERS/05WATER RISER/Intense water.wav"
+},
+{
+"file": "riser/riser_041_somewhere-special.mp3",
+"cat": "riser",
+"sub": "",
+"name": "Somewhere special",
+"dur": 12.0,
+"peak_t": 6.162,
+"rms300_db": -25.9,
+"source": "336 SFX/RISERS/05WATER RISER/Somewhere special.wav"
+},
+{
+"file": "riser/riser_042_the-cave.mp3",
+"cat": "riser",
+"sub": "",
+"name": "The cave",
+"dur": 10.986,
+"peak_t": 9.103,
+"rms300_db": -30.0,
+"source": "336 SFX/RISERS/05WATER RISER/The cave.wav"
+},
+{
+"file": "slowmo/slowmo_001_fly-by-multiple.mp3",
+"cat": "slowmo",
+"sub": "",
+"name": "Fly by multiple",
+"dur": 20.0,
+"peak_t": 3.349,
+"rms300_db": -29.2,
+"source": "336 SFX/SLOW MOTION/Fly by multiple.wav"
+},
+{
+"file": "slowmo/slowmo_002_inspire.mp3",
+"cat": "slowmo",
+"sub": "",
+"name": "Inspire",
+"dur": 19.431,
+"peak_t": 3.916,
+"rms300_db": -35.2,
+"source": "336 SFX/SLOW MOTION/Inspire.wav"
+},
+{
+"file": "slowmo/slowmo_003_intense-slow-mo.mp3",
+"cat": "slowmo",
+"sub": "",
+"name": "Intense slow mo",
+"dur": 3.588,
+"peak_t": 1.06,
+"rms300_db": -25.3,
+"source": "336 SFX/SLOW MOTION/Intense slow mo.wav"
+},
+{
+"file": "slowmo/slowmo_004_multiple-two.mp3",
+"cat": "slowmo",
+"sub": "",
+"name": "Multiple two",
+"dur": 7.597,
+"peak_t": 6.963,
+"rms300_db": -25.4,
+"source": "336 SFX/SLOW MOTION/Multiple two.wav"
+},
+{
+"file": "slowmo/slowmo_005_multiple.mp3",
+"cat": "slowmo",
+"sub": "",
+"name": "Multiple",
+"dur": 10.204,
+"peak_t": 3.082,
+"rms300_db": -26.5,
+"source": "336 SFX/SLOW MOTION/Multiple.wav"
+},
+{
+"file": "slowmo/slowmo_006_must-use-this-too.mp3",
+"cat": "slowmo",
+"sub": "",
+"name": "Must use this too",
+"dur": 20.0,
+"peak_t": 14.469,
+"rms300_db": -32.7,
+"source": "336 SFX/SLOW MOTION/Must use this too.wav"
+},
+{
+"file": "slowmo/slowmo_007_must-use-this.mp3",
+"cat": "slowmo",
+"sub": "",
+"name": "Must use this",
+"dur": 17.858,
+"peak_t": 9.267,
+"rms300_db": -32.9,
+"source": "336 SFX/SLOW MOTION/Must use this.wav"
+},
+{
+"file": "slowmo/slowmo_008_passing-by.mp3",
+"cat": "slowmo",
+"sub": "",
+"name": "Passing by",
+"dur": 12.151,
+"peak_t": 0.797,
+"rms300_db": -26.4,
+"source": "336 SFX/SLOW MOTION/Passing by.wav"
+},
+{
+"file": "slowmo/slowmo_009_slow-motion.mp3",
+"cat": "slowmo",
+"sub": "",
+"name": "Slow motion",
+"dur": 20.0,
+"peak_t": 17.771,
+"rms300_db": -28.7,
+"source": "336 SFX/SLOW MOTION/Slow motion.wav"
+},
+{
+"file": "slowmo/slowmo_010_time-is-passing.mp3",
+"cat": "slowmo",
+"sub": "",
+"name": "Time is passing",
+"dur": 20.0,
+"peak_t": 19.219,
+"rms300_db": -30.5,
+"source": "336 SFX/SLOW MOTION/Time is passing.wav"
+},
+{
+"file": "slowmo/slowmo_011_unique-passing.mp3",
+"cat": "slowmo",
+"sub": "",
+"name": "Unique passing",
+"dur": 20.0,
+"peak_t": 2.03,
+"rms300_db": -32.1,
+"source": "336 SFX/SLOW MOTION/Unique passing.wav"
+},
+{
+"file": "slowmo/slowmo_012_windy.mp3",
+"cat": "slowmo",
+"sub": "",
+"name": "Windy",
+"dur": 5.642,
+"peak_t": 1.473,
+"rms300_db": -24.2,
+"source": "336 SFX/SLOW MOTION/Windy.wav"
+},
+{
+"file": "slowmo/slowmo_013_examen.mp3",
+"cat": "slowmo",
+"sub": "",
+"name": "examen",
+"dur": 20.0,
+"peak_t": 6.489,
+"rms300_db": -28.0,
+"source": "336 SFX/SLOW MOTION/examen.wav"
+},
+{
+"file": "whoosh/whoosh_022_dark.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Dark",
+"dur": 2.883,
+"peak_t": 1.254,
+"rms300_db": -23.2,
+"source": "336 SFX/WHOOSHES/Dark.wav"
+},
+{
+"file": "whoosh/whoosh_023_deep-slow-mo.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Deep slow mo",
+"dur": 3.997,
+"peak_t": 2.079,
+"rms300_db": -23.1,
+"source": "336 SFX/WHOOSHES/Deep slow mo.wav"
+},
+{
+"file": "whoosh/whoosh_024_deep-whoosh-two.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Deep whoosh two",
+"dur": 2.28,
+"peak_t": 0.848,
+"rms300_db": -23.8,
+"source": "336 SFX/WHOOSHES/Deep whoosh two.wav"
+},
+{
+"file": "whoosh/whoosh_025_deep-whoosh.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Deep whoosh",
+"dur": 3.791,
+"peak_t": 2.439,
+"rms300_db": -23.2,
+"source": "336 SFX/WHOOSHES/Deep whoosh.wav"
+},
+{
+"file": "whoosh/whoosh_026_glory-two.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Glory two",
+"dur": 2.341,
+"peak_t": 1.617,
+"rms300_db": -25.5,
+"source": "336 SFX/WHOOSHES/Glory two.wav"
+},
+{
+"file": "whoosh/whoosh_027_glory.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Glory",
+"dur": 2.391,
+"peak_t": 1.223,
+"rms300_db": -26.2,
+"source": "336 SFX/WHOOSHES/Glory.wav"
+},
+{
+"file": "whoosh/whoosh_028_high-whoosh-two.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "High whoosh two",
+"dur": 7.548,
+"peak_t": 3.454,
+"rms300_db": -28.1,
+"source": "336 SFX/WHOOSHES/High whoosh two.wav"
+},
+{
+"file": "whoosh/whoosh_029_high-whoosh.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "High whoosh",
+"dur": 5.881,
+"peak_t": 1.84,
+"rms300_db": -25.8,
+"source": "336 SFX/WHOOSHES/High whoosh.wav"
+},
+{
+"file": "whoosh/whoosh_030_intense-whoosh.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Intense whoosh",
+"dur": 4.469,
+"peak_t": 2.157,
+"rms300_db": -25.5,
+"source": "336 SFX/WHOOSHES/Intense whoosh.wav"
+},
+{
+"file": "whoosh/whoosh_031_into-the-water.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Into the water",
+"dur": 1.473,
+"peak_t": 0.627,
+"rms300_db": -25.6,
+"source": "336 SFX/WHOOSHES/Into the water.wav"
+},
+{
+"file": "whoosh/whoosh_032_outside.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Outside",
+"dur": 3.705,
+"peak_t": 1.758,
+"rms300_db": -25.4,
+"source": "336 SFX/WHOOSHES/Outside.wav"
+},
+{
+"file": "whoosh/whoosh_033_slow-motion.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Slow motion",
+"dur": 5.323,
+"peak_t": 2.832,
+"rms300_db": -24.1,
+"source": "336 SFX/WHOOSHES/Slow motion.wav"
+},
+{
+"file": "whoosh/whoosh_034_water-whoosh.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Water whoosh",
+"dur": 4.155,
+"peak_t": 2.578,
+"rms300_db": -25.2,
+"source": "336 SFX/WHOOSHES/Water whoosh.wav"
+},
+{
+"file": "whoosh/whoosh_035_whoosh-four.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Whoosh four",
+"dur": 2.585,
+"peak_t": 1.069,
+"rms300_db": -24.2,
+"source": "336 SFX/WHOOSHES/Whoosh four.wav"
+},
+{
+"file": "whoosh/whoosh_036_whoosh-three.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Whoosh three",
+"dur": 3.542,
+"peak_t": 1.656,
+"rms300_db": -25.0,
+"source": "336 SFX/WHOOSHES/Whoosh three.wav"
+},
+{
+"file": "whoosh/whoosh_037_whoosh-two.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Whoosh two",
+"dur": 0.899,
+"peak_t": 0.411,
+"rms300_db": -24.0,
+"source": "336 SFX/WHOOSHES/Whoosh two.wav"
+},
+{
+"file": "whoosh/whoosh_038_wind-whoosh-two.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Wind whoosh two",
+"dur": 3.005,
+"peak_t": 0.78,
+"rms300_db": -27.1,
+"source": "336 SFX/WHOOSHES/Wind whoosh two.wav"
+},
+{
+"file": "whoosh/whoosh_039_wind-whoosh.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Wind whoosh",
+"dur": 3.153,
+"peak_t": 1.95,
+"rms300_db": -24.7,
+"source": "336 SFX/WHOOSHES/Wind whoosh.wav"
+},
+{
+"file": "whoosh/whoosh_040_woosh-one.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Woosh one",
+"dur": 0.964,
+"peak_t": 0.306,
+"rms300_db": -28.1,
+"source": "336 SFX/WHOOSHES/Woosh one.wav"
+},
+{
+"file": "whoosh/whoosh_041_high-tone.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "high tone",
+"dur": 4.766,
+"peak_t": 1.327,
+"rms300_db": -21.9,
+"source": "336 SFX/WHOOSHES/high tone.wav"
+},
+{
+"file": "whoosh/whoosh_042_the-base.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "the base",
+"dur": 3.39,
+"peak_t": 1.635,
+"rms300_db": -23.4,
+"source": "336 SFX/WHOOSHES/the base.wav"
+},
+{
+"file": "whoosh/whoosh_043_void.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "void",
+"dur": 1.647,
+"peak_t": 0.682,
+"rms300_db": -23.6,
+"source": "336 SFX/WHOOSHES/void.wav"
+},
+{
+"file": "bell/bell_001_bells-01.mp3",
+"cat": "bell",
+"sub": "",
+"name": "Bells 01",
+"dur": 2.025,
+"peak_t": 0.113,
+"rms300_db": -19.3,
+"source": "450 cinematic sound effects/Bells/Bells 01.wav"
+},
+{
+"file": "bell/bell_002_bells-02.mp3",
+"cat": "bell",
+"sub": "",
+"name": "Bells 02",
+"dur": 1.932,
+"peak_t": 0.121,
+"rms300_db": -22.7,
+"source": "450 cinematic sound effects/Bells/Bells 02.wav"
+},
+{
+"file": "bell/bell_003_bells-03.mp3",
+"cat": "bell",
+"sub": "",
+"name": "Bells 03",
+"dur": 1.996,
+"peak_t": 0.119,
+"rms300_db": -24.8,
+"source": "450 cinematic sound effects/Bells/Bells 03.wav"
+},
+{
+"file": "bell/bell_004_bells-04.mp3",
+"cat": "bell",
+"sub": "",
+"name": "Bells 04",
+"dur": 2.177,
+"peak_t": 0.121,
+"rms300_db": -21.8,
+"source": "450 cinematic sound effects/Bells/Bells 04.wav"
+},
+{
+"file": "bell/bell_005_bells-05.mp3",
+"cat": "bell",
+"sub": "",
+"name": "Bells 05",
+"dur": 2.233,
+"peak_t": 0.18,
+"rms300_db": -24.0,
+"source": "450 cinematic sound effects/Bells/Bells 05.wav"
+},
+{
+"file": "ui/ui_019_button-01.mp3",
+"cat": "ui",
+"sub": "",
+"name": "Button_01",
+"dur": 0.546,
+"peak_t": 0.051,
+"rms300_db": -16.5,
+"source": "450 cinematic sound effects/Buttons/Button_01.wav"
+},
+{
+"file": "ui/ui_020_button-02.mp3",
+"cat": "ui",
+"sub": "",
+"name": "Button_02",
+"dur": 0.885,
+"peak_t": 0.051,
+"rms300_db": -18.4,
+"source": "450 cinematic sound effects/Buttons/Button_02.wav"
+},
+{
+"file": "ui/ui_021_button-03.mp3",
+"cat": "ui",
+"sub": "",
+"name": "Button_03",
+"dur": 0.24,
+"peak_t": 0.05,
+"rms300_db": -20.2,
+"source": "450 cinematic sound effects/Buttons/Button_03.wav"
+},
+{
+"file": "ui/ui_022_button-04.mp3",
+"cat": "ui",
+"sub": "",
+"name": "Button_04",
+"dur": 0.304,
+"peak_t": 0.114,
+"rms300_db": -20.2,
+"source": "450 cinematic sound effects/Buttons/Button_04.wav"
+},
+{
+"file": "ui/ui_023_button-05.mp3",
+"cat": "ui",
+"sub": "",
+"name": "Button_05",
+"dur": 0.241,
+"peak_t": 0.05,
+"rms300_db": -22.0,
+"source": "450 cinematic sound effects/Buttons/Button_05.wav"
+},
+{
+"file": "ui/ui_024_button-06.mp3",
+"cat": "ui",
+"sub": "",
+"name": "Button_06",
+"dur": 0.211,
+"peak_t": 0.05,
+"rms300_db": -14.0,
+"source": "450 cinematic sound effects/Buttons/Button_06.wav"
+},
+{
+"file": "ui/ui_025_button-07.mp3",
+"cat": "ui",
+"sub": "",
+"name": "Button_07",
+"dur": 0.212,
+"peak_t": 0.113,
+"rms300_db": -16.6,
+"source": "450 cinematic sound effects/Buttons/Button_07.wav"
+},
+{
+"file": "ui/ui_026_button-08.mp3",
+"cat": "ui",
+"sub": "",
+"name": "Button_08",
+"dur": 0.211,
+"peak_t": 0.113,
+"rms300_db": -18.4,
+"source": "450 cinematic sound effects/Buttons/Button_08.wav"
+},
+{
+"file": "ui/ui_027_button-09.mp3",
+"cat": "ui",
+"sub": "",
+"name": "Button_09",
+"dur": 0.386,
+"peak_t": 0.06,
+"rms300_db": -22.9,
+"source": "450 cinematic sound effects/Buttons/Button_09.wav"
+},
+{
+"file": "ui/ui_028_button-10.mp3",
+"cat": "ui",
+"sub": "",
+"name": "Button_10",
+"dur": 0.294,
+"peak_t": 0.133,
+"rms300_db": -17.5,
+"source": "450 cinematic sound effects/Buttons/Button_10.wav"
+},
+{
+"file": "camera/camera_004_01-camera.mp3",
+"cat": "camera",
+"sub": "",
+"name": "01 Camera",
+"dur": 0.965,
+"peak_t": 0.762,
+"rms300_db": -23.3,
+"source": "450 cinematic sound effects/Camera/01 Camera.wav"
+},
+{
+"file": "camera/camera_005_04-camera.mp3",
+"cat": "camera",
+"sub": "",
+"name": "04 Camera",
+"dur": 1.373,
+"peak_t": 0.684,
+"rms300_db": -27.0,
+"source": "450 cinematic sound effects/Camera/04 Camera.wav"
+},
+{
+"file": "camera/camera_006_05-camera.mp3",
+"cat": "camera",
+"sub": "",
+"name": "05 Camera",
+"dur": 1.372,
+"peak_t": 0.57,
+"rms300_db": -22.6,
+"source": "450 cinematic sound effects/Camera/05 Camera.wav"
+},
+{
+"file": "camera/camera_007_camera-click.mp3",
+"cat": "camera",
+"sub": "",
+"name": "camera-click",
+"dur": 0.429,
+"peak_t": 0.112,
+"rms300_db": -26.3,
+"source": "450 cinematic sound effects/Camera/camera-click.mp3"
+},
+{
+"file": "camera/camera_008_camera-click2.mp3",
+"cat": "camera",
+"sub": "",
+"name": "camera-click2",
+"dur": 0.875,
+"peak_t": 0.205,
+"rms300_db": -31.1,
+"source": "450 cinematic sound effects/Camera/camera-click2.mp3"
+},
+{
+"file": "camera/camera_009_camera-shutter-click.mp3",
+"cat": "camera",
+"sub": "",
+"name": "camera-shutter-click",
+"dur": 1.226,
+"peak_t": 0.66,
+"rms300_db": -21.4,
+"source": "450 cinematic sound effects/Camera/camera-shutter-click.wav"
+},
+{
+"file": "camera/camera_010_camera-shutter-fast.mp3",
+"cat": "camera",
+"sub": "",
+"name": "camera-shutter-fast",
+"dur": 1.541,
+"peak_t": 0.386,
+"rms300_db": -32.5,
+"source": "450 cinematic sound effects/Camera/camera-shutter-fast.wav"
+},
+{
+"file": "camera/camera_011_casio-exilim-camera.mp3",
+"cat": "camera",
+"sub": "",
+"name": "casio-exilim-camera",
+"dur": 7.019,
+"peak_t": 0.39,
+"rms300_db": -26.7,
+"source": "450 cinematic sound effects/Camera/casio-exilim-camera.wav"
+},
+{
+"file": "camera/camera_012_digicamerasound.mp3",
+"cat": "camera",
+"sub": "",
+"name": "digicamerasound",
+"dur": 2.905,
+"peak_t": 0.406,
+"rms300_db": -17.3,
+"source": "450 cinematic sound effects/Camera/digicamerasound.wav"
+},
+{
+"file": "camera/camera_013_digital-camera-zoom.mp3",
+"cat": "camera",
+"sub": "",
+"name": "digital camera zoom",
+"dur": 1.359,
+"peak_t": 0.55,
+"rms300_db": -37.2,
+"source": "450 cinematic sound effects/Camera/digital camera zoom.mp3"
+},
+{
+"file": "camera/camera_014_dslr-camera-click.mp3",
+"cat": "camera",
+"sub": "",
+"name": "dslr-camera-click",
+"dur": 4.107,
+"peak_t": 0.895,
+"rms300_db": -24.8,
+"source": "450 cinematic sound effects/Camera/dslr-camera-click.mp3"
+},
+{
+"file": "camera/camera_015_dslr-camera-focus-shutter-sound.mp3",
+"cat": "camera",
+"sub": "",
+"name": "dslr-camera-focus-shutter-sound",
+"dur": 0.716,
+"peak_t": 0.476,
+"rms300_db": -21.5,
+"source": "450 cinematic sound effects/Camera/dslr-camera-focus-shutter-sound.wav"
+},
+{
+"file": "camera/camera_016_lens-zooming-in-and-out.mp3",
+"cat": "camera",
+"sub": "",
+"name": "lens-zooming-in-and-out",
+"dur": 1.101,
+"peak_t": 0.307,
+"rms300_db": -24.1,
+"source": "450 cinematic sound effects/Camera/lens-zooming-in-and-out.wav"
+},
+{
+"file": "camera/camera_017_oldautofocus-nikon.mp3",
+"cat": "camera",
+"sub": "",
+"name": "oldautofocus-nikon",
+"dur": 12.0,
+"peak_t": 10.517,
+"rms300_db": -24.6,
+"source": "450 cinematic sound effects/Camera/oldautofocus-nikon.wav"
+},
+{
+"file": "camera/camera_018_oldshutter-nikon.mp3",
+"cat": "camera",
+"sub": "",
+"name": "oldshutter-nikon",
+"dur": 12.0,
+"peak_t": 0.995,
+"rms300_db": -27.9,
+"source": "450 cinematic sound effects/Camera/oldshutter-nikon.wav"
+},
+{
+"file": "subdrop/subdrop_003_cinematic-sub-drop-01.mp3",
+"cat": "subdrop",
+"sub": "",
+"name": "Cinematic Sub Drop - 01",
+"dur": 3.177,
+"peak_t": 0.915,
+"rms300_db": -5.7,
+"source": "450 cinematic sound effects/Cinematic Sub Drop/Cinematic Sub Drop - 01.wav"
+},
+{
+"file": "subdrop/subdrop_004_cinematic-sub-drop-02.mp3",
+"cat": "subdrop",
+"sub": "",
+"name": "Cinematic Sub Drop - 02",
+"dur": 2.651,
+"peak_t": 0.1,
+"rms300_db": -15.3,
+"source": "450 cinematic sound effects/Cinematic Sub Drop/Cinematic Sub Drop - 02.wav"
+},
+{
+"file": "subdrop/subdrop_005_cinematic-sub-drop-03.mp3",
+"cat": "subdrop",
+"sub": "",
+"name": "Cinematic Sub Drop - 03",
+"dur": 3.08,
+"peak_t": 1.8,
+"rms300_db": -8.0,
+"source": "450 cinematic sound effects/Cinematic Sub Drop/Cinematic Sub Drop - 03.wav"
+},
+{
+"file": "subdrop/subdrop_006_cinematic-sub-drop-04.mp3",
+"cat": "subdrop",
+"sub": "",
+"name": "Cinematic Sub Drop - 04",
+"dur": 2.333,
+"peak_t": 0.072,
+"rms300_db": -8.4,
+"source": "450 cinematic sound effects/Cinematic Sub Drop/Cinematic Sub Drop - 04.wav"
+},
+{
+"file": "subdrop/subdrop_007_cinematic-sub-drop-05.mp3",
+"cat": "subdrop",
+"sub": "",
+"name": "Cinematic Sub Drop - 05",
+"dur": 2.826,
+"peak_t": 0.085,
+"rms300_db": -10.6,
+"source": "450 cinematic sound effects/Cinematic Sub Drop/Cinematic Sub Drop - 05.wav"
+},
+{
+"file": "whoosh/whoosh_044_01.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "01",
+"dur": 2.386,
+"peak_t": 0.491,
+"rms300_db": -15.7,
+"source": "450 cinematic sound effects/Cinematic Whoosh Swoosh Sounds - pack 1/01.wav"
+},
+{
+"file": "whoosh/whoosh_045_02.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "02",
+"dur": 1.793,
+"peak_t": 1.181,
+"rms300_db": -11.6,
+"source": "450 cinematic sound effects/Cinematic Whoosh Swoosh Sounds - pack 1/02.wav"
+},
+{
+"file": "whoosh/whoosh_046_03.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "03",
+"dur": 1.991,
+"peak_t": 0.45,
+"rms300_db": -16.5,
+"source": "450 cinematic sound effects/Cinematic Whoosh Swoosh Sounds - pack 1/03.wav"
+},
+{
+"file": "whoosh/whoosh_047_04.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "04",
+"dur": 0.961,
+"peak_t": 0.473,
+"rms300_db": -9.8,
+"source": "450 cinematic sound effects/Cinematic Whoosh Swoosh Sounds - pack 1/04.wav"
+},
+{
+"file": "whoosh/whoosh_048_05.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "05",
+"dur": 1.093,
+"peak_t": 0.584,
+"rms300_db": -10.2,
+"source": "450 cinematic sound effects/Cinematic Whoosh Swoosh Sounds - pack 1/05.wav"
+},
+{
+"file": "whoosh/whoosh_049_06.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "06",
+"dur": 2.945,
+"peak_t": 0.964,
+"rms300_db": -14.3,
+"source": "450 cinematic sound effects/Cinematic Whoosh Swoosh Sounds - pack 1/06.wav"
+},
+{
+"file": "whoosh/whoosh_050_07.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "07",
+"dur": 1.317,
+"peak_t": 0.619,
+"rms300_db": -7.9,
+"source": "450 cinematic sound effects/Cinematic Whoosh Swoosh Sounds - pack 1/07.wav"
+},
+{
+"file": "whoosh/whoosh_051_08.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "08",
+"dur": 2.482,
+"peak_t": 0.897,
+"rms300_db": -18.4,
+"source": "450 cinematic sound effects/Cinematic Whoosh Swoosh Sounds - pack 1/08.wav"
+},
+{
+"file": "whoosh/whoosh_052_09.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "09",
+"dur": 2.35,
+"peak_t": 0.978,
+"rms300_db": -19.6,
+"source": "450 cinematic sound effects/Cinematic Whoosh Swoosh Sounds - pack 1/09.wav"
+},
+{
+"file": "whoosh/whoosh_053_10.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "10",
+"dur": 1.519,
+"peak_t": 0.697,
+"rms300_db": -13.1,
+"source": "450 cinematic sound effects/Cinematic Whoosh Swoosh Sounds - pack 1/10.wav"
+},
+{
+"file": "whoosh/whoosh_054_cinematic-whoosh-01.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Cinematic Whoosh 01",
+"dur": 1.563,
+"peak_t": 0.734,
+"rms300_db": -16.8,
+"source": "450 cinematic sound effects/Cinematic Whoosh Swoosh Sounds - pack 2/Cinematic Whoosh 01.wav"
+},
+{
+"file": "whoosh/whoosh_055_cinematic-whoosh-02.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Cinematic Whoosh 02",
+"dur": 1.382,
+"peak_t": 0.512,
+"rms300_db": -16.8,
+"source": "450 cinematic sound effects/Cinematic Whoosh Swoosh Sounds - pack 2/Cinematic Whoosh 02.wav"
+},
+{
+"file": "whoosh/whoosh_056_cinematic-whoosh-03.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Cinematic Whoosh 03",
+"dur": 1.144,
+"peak_t": 0.471,
+"rms300_db": -15.3,
+"source": "450 cinematic sound effects/Cinematic Whoosh Swoosh Sounds - pack 2/Cinematic Whoosh 03.wav"
+},
+{
+"file": "whoosh/whoosh_057_cinematic-whoosh-04.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Cinematic Whoosh 04",
+"dur": 1.336,
+"peak_t": 0.349,
+"rms300_db": -24.5,
+"source": "450 cinematic sound effects/Cinematic Whoosh Swoosh Sounds - pack 2/Cinematic Whoosh 04.wav"
+},
+{
+"file": "whoosh/whoosh_058_cinematic-whoosh-05.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Cinematic Whoosh 05",
+"dur": 1.555,
+"peak_t": 0.688,
+"rms300_db": -17.5,
+"source": "450 cinematic sound effects/Cinematic Whoosh Swoosh Sounds - pack 2/Cinematic Whoosh 05.wav"
+},
+{
+"file": "whoosh/whoosh_059_cinematic-whoosh-06.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Cinematic Whoosh 06",
+"dur": 1.256,
+"peak_t": 0.332,
+"rms300_db": -22.6,
+"source": "450 cinematic sound effects/Cinematic Whoosh Swoosh Sounds - pack 2/Cinematic Whoosh 06.wav"
+},
+{
+"file": "whoosh/whoosh_060_cinematic-whoosh-07.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Cinematic Whoosh 07",
+"dur": 1.379,
+"peak_t": 0.546,
+"rms300_db": -16.8,
+"source": "450 cinematic sound effects/Cinematic Whoosh Swoosh Sounds - pack 2/Cinematic Whoosh 07.wav"
+},
+{
+"file": "whoosh/whoosh_061_cinematic-whoosh-08.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Cinematic Whoosh 08",
+"dur": 1.385,
+"peak_t": 0.49,
+"rms300_db": -20.8,
+"source": "450 cinematic sound effects/Cinematic Whoosh Swoosh Sounds - pack 2/Cinematic Whoosh 08.wav"
+},
+{
+"file": "whoosh/whoosh_062_cinematic-whoosh-09.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Cinematic Whoosh 09",
+"dur": 3.192,
+"peak_t": 1.131,
+"rms300_db": -16.0,
+"source": "450 cinematic sound effects/Cinematic Whoosh Swoosh Sounds - pack 2/Cinematic Whoosh 09.wav"
+},
+{
+"file": "whoosh/whoosh_063_cinematic-whoosh-10.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Cinematic Whoosh 10",
+"dur": 2.212,
+"peak_t": 0.337,
+"rms300_db": -26.0,
+"source": "450 cinematic sound effects/Cinematic Whoosh Swoosh Sounds - pack 2/Cinematic Whoosh 10.wav"
+},
+{
+"file": "whoosh/whoosh_064_01.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "01",
+"dur": 2.728,
+"peak_t": 1.093,
+"rms300_db": -16.3,
+"source": "450 cinematic sound effects/Cinematic Whoosh Swoosh Sounds - pack 3/01.wav"
+},
+{
+"file": "whoosh/whoosh_065_02.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "02",
+"dur": 2.218,
+"peak_t": 0.339,
+"rms300_db": -21.4,
+"source": "450 cinematic sound effects/Cinematic Whoosh Swoosh Sounds - pack 3/02.wav"
+},
+{
+"file": "whoosh/whoosh_066_03.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "03",
+"dur": 2.713,
+"peak_t": 1.136,
+"rms300_db": -18.4,
+"source": "450 cinematic sound effects/Cinematic Whoosh Swoosh Sounds - pack 3/03.wav"
+},
+{
+"file": "whoosh/whoosh_067_04.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "04",
+"dur": 2.497,
+"peak_t": 0.335,
+"rms300_db": -21.8,
+"source": "450 cinematic sound effects/Cinematic Whoosh Swoosh Sounds - pack 3/04.wav"
+},
+{
+"file": "whoosh/whoosh_068_05.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "05",
+"dur": 2.329,
+"peak_t": 0.94,
+"rms300_db": -18.5,
+"source": "450 cinematic sound effects/Cinematic Whoosh Swoosh Sounds - pack 3/05.wav"
+},
+{
+"file": "whoosh/whoosh_069_06.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "06",
+"dur": 2.281,
+"peak_t": 0.423,
+"rms300_db": -20.7,
+"source": "450 cinematic sound effects/Cinematic Whoosh Swoosh Sounds - pack 3/06.wav"
+},
+{
+"file": "whoosh/whoosh_070_07.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "07",
+"dur": 2.04,
+"peak_t": 0.954,
+"rms300_db": -20.3,
+"source": "450 cinematic sound effects/Cinematic Whoosh Swoosh Sounds - pack 3/07.wav"
+},
+{
+"file": "whoosh/whoosh_071_08.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "08",
+"dur": 2.514,
+"peak_t": 0.396,
+"rms300_db": -17.3,
+"source": "450 cinematic sound effects/Cinematic Whoosh Swoosh Sounds - pack 3/08.wav"
+},
+{
+"file": "whoosh/whoosh_072_09.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "09",
+"dur": 0.935,
+"peak_t": 0.283,
+"rms300_db": -20.5,
+"source": "450 cinematic sound effects/Cinematic Whoosh Swoosh Sounds - pack 3/09.wav"
+},
+{
+"file": "whoosh/whoosh_073_10.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "10",
+"dur": 1.638,
+"peak_t": 0.338,
+"rms300_db": -21.0,
+"source": "450 cinematic sound effects/Cinematic Whoosh Swoosh Sounds - pack 3/10.wav"
+},
+{
+"file": "whoosh/whoosh_074_01.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "01",
+"dur": 2.399,
+"peak_t": 1.149,
+"rms300_db": -11.8,
+"source": "450 cinematic sound effects/Cinematic Whoosh Swoosh Sounds - pack 4/01.wav"
+},
+{
+"file": "whoosh/whoosh_075_02.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "02",
+"dur": 1.856,
+"peak_t": 0.693,
+"rms300_db": -16.3,
+"source": "450 cinematic sound effects/Cinematic Whoosh Swoosh Sounds - pack 4/02.wav"
+},
+{
+"file": "whoosh/whoosh_076_03.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "03",
+"dur": 1.689,
+"peak_t": 1.1,
+"rms300_db": -6.4,
+"source": "450 cinematic sound effects/Cinematic Whoosh Swoosh Sounds - pack 4/03.wav"
+},
+{
+"file": "whoosh/whoosh_077_04.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "04",
+"dur": 1.723,
+"peak_t": 0.834,
+"rms300_db": -16.4,
+"source": "450 cinematic sound effects/Cinematic Whoosh Swoosh Sounds - pack 4/04.wav"
+},
+{
+"file": "whoosh/whoosh_078_05.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "05",
+"dur": 1.975,
+"peak_t": 1.038,
+"rms300_db": -15.8,
+"source": "450 cinematic sound effects/Cinematic Whoosh Swoosh Sounds - pack 4/05.wav"
+},
+{
+"file": "whoosh/whoosh_079_06.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "06",
+"dur": 2.201,
+"peak_t": 0.794,
+"rms300_db": -15.7,
+"source": "450 cinematic sound effects/Cinematic Whoosh Swoosh Sounds - pack 4/06.wav"
+},
+{
+"file": "whoosh/whoosh_080_07.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "07",
+"dur": 2.089,
+"peak_t": 0.971,
+"rms300_db": -18.2,
+"source": "450 cinematic sound effects/Cinematic Whoosh Swoosh Sounds - pack 4/07.wav"
+},
+{
+"file": "whoosh/whoosh_081_08.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "08",
+"dur": 2.011,
+"peak_t": 0.946,
+"rms300_db": -13.6,
+"source": "450 cinematic sound effects/Cinematic Whoosh Swoosh Sounds - pack 4/08.wav"
+},
+{
+"file": "whoosh/whoosh_082_09.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "09",
+"dur": 2.084,
+"peak_t": 0.64,
+"rms300_db": -14.5,
+"source": "450 cinematic sound effects/Cinematic Whoosh Swoosh Sounds - pack 4/09.wav"
+},
+{
+"file": "whoosh/whoosh_083_10.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "10",
+"dur": 1.748,
+"peak_t": 0.591,
+"rms300_db": -14.6,
+"source": "450 cinematic sound effects/Cinematic Whoosh Swoosh Sounds - pack 4/10.wav"
+},
+{
+"file": "whoosh/whoosh_084_01.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "01",
+"dur": 1.44,
+"peak_t": 0.546,
+"rms300_db": -8.0,
+"source": "450 cinematic sound effects/Cinematic Whoosh Swoosh Sounds - pack 5/01.wav"
+},
+{
+"file": "whoosh/whoosh_085_02.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "02",
+"dur": 1.894,
+"peak_t": 0.7,
+"rms300_db": -17.0,
+"source": "450 cinematic sound effects/Cinematic Whoosh Swoosh Sounds - pack 5/02.wav"
+},
+{
+"file": "whoosh/whoosh_086_03.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "03",
+"dur": 1.645,
+"peak_t": 0.64,
+"rms300_db": -13.3,
+"source": "450 cinematic sound effects/Cinematic Whoosh Swoosh Sounds - pack 5/03.wav"
+},
+{
+"file": "whoosh/whoosh_087_04.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "04",
+"dur": 0.957,
+"peak_t": 0.304,
+"rms300_db": -17.5,
+"source": "450 cinematic sound effects/Cinematic Whoosh Swoosh Sounds - pack 5/04.wav"
+},
+{
+"file": "whoosh/whoosh_088_05.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "05",
+"dur": 1.686,
+"peak_t": 0.75,
+"rms300_db": -10.9,
+"source": "450 cinematic sound effects/Cinematic Whoosh Swoosh Sounds - pack 5/05.wav"
+},
+{
+"file": "whoosh/whoosh_089_06.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "06",
+"dur": 1.093,
+"peak_t": 0.584,
+"rms300_db": -10.2,
+"source": "450 cinematic sound effects/Cinematic Whoosh Swoosh Sounds - pack 5/06.wav"
+},
+{
+"file": "whoosh/whoosh_090_07.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "07",
+"dur": 1.532,
+"peak_t": 0.496,
+"rms300_db": -10.0,
+"source": "450 cinematic sound effects/Cinematic Whoosh Swoosh Sounds - pack 5/07.wav"
+},
+{
+"file": "whoosh/whoosh_091_08.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "08",
+"dur": 2.201,
+"peak_t": 0.794,
+"rms300_db": -18.7,
+"source": "450 cinematic sound effects/Cinematic Whoosh Swoosh Sounds - pack 5/08.wav"
+},
+{
+"file": "whoosh/whoosh_092_09.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "09",
+"dur": 1.41,
+"peak_t": 0.382,
+"rms300_db": -12.1,
+"source": "450 cinematic sound effects/Cinematic Whoosh Swoosh Sounds - pack 5/09.wav"
+},
+{
+"file": "ui/ui_029_click-01.mp3",
+"cat": "ui",
+"sub": "",
+"name": "Click_01",
+"dur": 0.954,
+"peak_t": 0.288,
+"rms300_db": -13.6,
+"source": "450 cinematic sound effects/Clicks/Click_01.wav"
+},
+{
+"file": "ui/ui_030_click-02.mp3",
+"cat": "ui",
+"sub": "",
+"name": "Click_02",
+"dur": 0.486,
+"peak_t": 0.051,
+"rms300_db": -15.5,
+"source": "450 cinematic sound effects/Clicks/Click_02.wav"
+},
+{
+"file": "ui/ui_031_click-03.mp3",
+"cat": "ui",
+"sub": "",
+"name": "Click_03",
+"dur": 0.424,
+"peak_t": 0.05,
+"rms300_db": -17.7,
+"source": "450 cinematic sound effects/Clicks/Click_03.wav"
+},
+{
+"file": "ui/ui_032_click-04.mp3",
+"cat": "ui",
+"sub": "",
+"name": "Click_04",
+"dur": 0.47,
+"peak_t": 0.105,
+"rms300_db": -11.8,
+"source": "450 cinematic sound effects/Clicks/Click_04.wav"
+},
+{
+"file": "ui/ui_033_click-05.mp3",
+"cat": "ui",
+"sub": "",
+"name": "Click_05",
+"dur": 0.455,
+"peak_t": 0.05,
+"rms300_db": -12.8,
+"source": "450 cinematic sound effects/Clicks/Click_05.wav"
+},
+{
+"file": "ui/ui_034_click-06.mp3",
+"cat": "ui",
+"sub": "",
+"name": "Click_06",
+"dur": 0.42,
+"peak_t": 0.05,
+"rms300_db": -16.8,
+"source": "450 cinematic sound effects/Clicks/Click_06.wav"
+},
+{
+"file": "ui/ui_035_click-07.mp3",
+"cat": "ui",
+"sub": "",
+"name": "Click_07",
+"dur": 0.285,
+"peak_t": 0.05,
+"rms300_db": -21.0,
+"source": "450 cinematic sound effects/Clicks/Click_07.wav"
+},
+{
+"file": "ui/ui_036_click-08.mp3",
+"cat": "ui",
+"sub": "",
+"name": "Click_08",
+"dur": 0.29,
+"peak_t": 0.051,
+"rms300_db": -20.6,
+"source": "450 cinematic sound effects/Clicks/Click_08.wav"
+},
+{
+"file": "ui/ui_037_click-09.mp3",
+"cat": "ui",
+"sub": "",
+"name": "Click_09",
+"dur": 0.069,
+"peak_t": 0.034,
+"rms300_db": -26.4,
+"source": "450 cinematic sound effects/Clicks/Click_09.wav"
+},
+{
+"file": "ui/ui_038_click-10.mp3",
+"cat": "ui",
+"sub": "",
+"name": "Click_10",
+"dur": 0.178,
+"peak_t": 0.05,
+"rms300_db": -24.8,
+"source": "450 cinematic sound effects/Clicks/Click_10.wav"
+},
+{
+"file": "ui/ui_039_click-11.mp3",
+"cat": "ui",
+"sub": "",
+"name": "Click_11",
+"dur": 0.066,
+"peak_t": 0.033,
+"rms300_db": -28.5,
+"source": "450 cinematic sound effects/Clicks/Click_11.wav"
+},
+{
+"file": "ui/ui_040_click-12.mp3",
+"cat": "ui",
+"sub": "",
+"name": "Click_12",
+"dur": 0.144,
+"peak_t": 0.05,
+"rms300_db": -24.7,
+"source": "450 cinematic sound effects/Clicks/Click_12.wav"
+},
+{
+"file": "ui/ui_041_click-13.mp3",
+"cat": "ui",
+"sub": "",
+"name": "Click_13",
+"dur": 0.167,
+"peak_t": 0.05,
+"rms300_db": -27.5,
+"source": "450 cinematic sound effects/Clicks/Click_13.wav"
+},
+{
+"file": "ui/ui_042_click-14.mp3",
+"cat": "ui",
+"sub": "",
+"name": "Click_14",
+"dur": 0.159,
+"peak_t": 0.051,
+"rms300_db": -24.1,
+"source": "450 cinematic sound effects/Clicks/Click_14.wav"
+},
+{
+"file": "ui/ui_043_click-15.mp3",
+"cat": "ui",
+"sub": "",
+"name": "Click_15",
+"dur": 0.065,
+"peak_t": 0.0,
+"rms300_db": -26.0,
+"source": "450 cinematic sound effects/Clicks/Click_15.wav"
+},
+{
+"file": "ui/ui_044_click-16.mp3",
+"cat": "ui",
+"sub": "",
+"name": "Click_16",
+"dur": 0.065,
+"peak_t": 0.0,
+"rms300_db": -27.2,
+"source": "450 cinematic sound effects/Clicks/Click_16.wav"
+},
+{
+"file": "ui/ui_045_digital-type-text.mp3",
+"cat": "ui",
+"sub": "",
+"name": "Digital Type Text",
+"dur": 8.742,
+"peak_t": 7.281,
+"rms300_db": -26.4,
+"source": "450 cinematic sound effects/Digital HUD Interface Sounds/Digital Type Text.wav"
+},
+{
+"file": "ui/ui_046_hud-screen-01.mp3",
+"cat": "ui",
+"sub": "",
+"name": "HUD Screen - 01",
+"dur": 1.725,
+"peak_t": 0.377,
+"rms300_db": -16.4,
+"source": "450 cinematic sound effects/Digital HUD Interface Sounds/HUD Screen - 01.wav"
+},
+{
+"file": "ui/ui_047_hud-screen-02.mp3",
+"cat": "ui",
+"sub": "",
+"name": "HUD Screen - 02",
+"dur": 0.884,
+"peak_t": 0.452,
+"rms300_db": -22.5,
+"source": "450 cinematic sound effects/Digital HUD Interface Sounds/HUD Screen - 02.wav"
+},
+{
+"file": "ui/ui_048_hud-screen-03.mp3",
+"cat": "ui",
+"sub": "",
+"name": "HUD Screen - 03",
+"dur": 1.729,
+"peak_t": 0.371,
+"rms300_db": -21.6,
+"source": "450 cinematic sound effects/Digital HUD Interface Sounds/HUD Screen - 03.wav"
+},
+{
+"file": "ui/ui_049_notification.mp3",
+"cat": "ui",
+"sub": "",
+"name": "Notification",
+"dur": 1.205,
+"peak_t": 0.056,
+"rms300_db": -11.2,
+"source": "450 cinematic sound effects/Digital HUD Interface Sounds/Notification.wav"
+},
+{
+"file": "ui/ui_050_right-bells.mp3",
+"cat": "ui",
+"sub": "",
+"name": "Right (bells)",
+"dur": 1.591,
+"peak_t": 0.058,
+"rms300_db": -22.9,
+"source": "450 cinematic sound effects/Digital HUD Interface Sounds/Right (bells).wav"
+},
+{
+"file": "ui/ui_051_select-01.mp3",
+"cat": "ui",
+"sub": "",
+"name": "Select - 01",
+"dur": 1.204,
+"peak_t": 0.058,
+"rms300_db": -21.3,
+"source": "450 cinematic sound effects/Digital HUD Interface Sounds/Select - 01.wav"
+},
+{
+"file": "ui/ui_052_select-02.mp3",
+"cat": "ui",
+"sub": "",
+"name": "Select - 02",
+"dur": 1.35,
+"peak_t": 0.369,
+"rms300_db": -16.8,
+"source": "450 cinematic sound effects/Digital HUD Interface Sounds/Select - 02.wav"
+},
+{
+"file": "ui/ui_053_select-03.mp3",
+"cat": "ui",
+"sub": "",
+"name": "Select - 03",
+"dur": 1.286,
+"peak_t": 0.059,
+"rms300_db": -13.7,
+"source": "450 cinematic sound effects/Digital HUD Interface Sounds/Select - 03.wav"
+},
+{
+"file": "ui/ui_054_wrong.mp3",
+"cat": "ui",
+"sub": "",
+"name": "Wrong",
+"dur": 1.397,
+"peak_t": 0.314,
+"rms300_db": -14.0,
+"source": "450 cinematic sound effects/Digital HUD Interface Sounds/Wrong.wav"
+},
+{
+"file": "horn/horn_003_dramatic-horn-transition-01.mp3",
+"cat": "horn",
+"sub": "",
+"name": "Dramatic Horn Transition 01",
+"dur": 5.355,
+"peak_t": 1.007,
+"rms300_db": -14.6,
+"source": "450 cinematic sound effects/Dramatic Horn Transitions/Dramatic Horn Transition 01.wav"
+},
+{
+"file": "horn/horn_004_dramatic-horn-transition-02.mp3",
+"cat": "horn",
+"sub": "",
+"name": "Dramatic Horn Transition 02",
+"dur": 4.878,
+"peak_t": 1.12,
+"rms300_db": -11.8,
+"source": "450 cinematic sound effects/Dramatic Horn Transitions/Dramatic Horn Transition 02.wav"
+},
+{
+"file": "horn/horn_005_dramatic-horn-transition-03.mp3",
+"cat": "horn",
+"sub": "",
+"name": "Dramatic Horn Transition 03",
+"dur": 5.048,
+"peak_t": 1.683,
+"rms300_db": -16.4,
+"source": "450 cinematic sound effects/Dramatic Horn Transitions/Dramatic Horn Transition 03.wav"
+},
+{
+"file": "horn/horn_006_dramatic-horn-transition-04.mp3",
+"cat": "horn",
+"sub": "",
+"name": "Dramatic Horn Transition 04",
+"dur": 5.188,
+"peak_t": 1.335,
+"rms300_db": -15.5,
+"source": "450 cinematic sound effects/Dramatic Horn Transitions/Dramatic Horn Transition 04.wav"
+},
+{
+"file": "horn/horn_007_dramatic-horn-transition-05.mp3",
+"cat": "horn",
+"sub": "",
+"name": "Dramatic Horn Transition 05",
+"dur": 4.892,
+"peak_t": 0.993,
+"rms300_db": -10.6,
+"source": "450 cinematic sound effects/Dramatic Horn Transitions/Dramatic Horn Transition 05.wav"
+},
+{
+"file": "hit/hit_036_epic-cinematic-trailer-impact-01.mp3",
+"cat": "hit",
+"sub": "",
+"name": "Epic Cinematic Trailer Impact - 01",
+"dur": 4.983,
+"peak_t": 1.417,
+"rms300_db": -6.2,
+"source": "450 cinematic sound effects/Epic Cinematic Trailer Impact - Pack 2/Epic Cinematic Trailer Impact - 01.wav"
+},
+{
+"file": "hit/hit_037_epic-cinematic-trailer-impact-02.mp3",
+"cat": "hit",
+"sub": "",
+"name": "Epic Cinematic Trailer Impact - 02",
+"dur": 5.545,
+"peak_t": 1.731,
+"rms300_db": -7.0,
+"source": "450 cinematic sound effects/Epic Cinematic Trailer Impact - Pack 2/Epic Cinematic Trailer Impact - 02.wav"
+},
+{
+"file": "hit/hit_038_epic-cinematic-trailer-impact-03.mp3",
+"cat": "hit",
+"sub": "",
+"name": "Epic Cinematic Trailer Impact - 03",
+"dur": 4.912,
+"peak_t": 1.746,
+"rms300_db": -7.3,
+"source": "450 cinematic sound effects/Epic Cinematic Trailer Impact - Pack 2/Epic Cinematic Trailer Impact - 03.wav"
+},
+{
+"file": "hit/hit_039_epic-cinematic-trailer-impact-04.mp3",
+"cat": "hit",
+"sub": "",
+"name": "Epic Cinematic Trailer Impact - 04",
+"dur": 7.105,
+"peak_t": 2.125,
+"rms300_db": -6.9,
+"source": "450 cinematic sound effects/Epic Cinematic Trailer Impact - Pack 2/Epic Cinematic Trailer Impact - 04.wav"
+},
+{
+"file": "hit/hit_040_epic-cinematic-trailer-impact-05.mp3",
+"cat": "hit",
+"sub": "",
+"name": "Epic Cinematic Trailer Impact - 05",
+"dur": 6.513,
+"peak_t": 1.484,
+"rms300_db": -6.5,
+"source": "450 cinematic sound effects/Epic Cinematic Trailer Impact - Pack 2/Epic Cinematic Trailer Impact - 05.wav"
+},
+{
+"file": "glitch/glitch_006_glich-1.mp3",
+"cat": "glitch",
+"sub": "",
+"name": "glich 1",
+"dur": 0.404,
+"peak_t": 0.076,
+"rms300_db": -21.9,
+"source": "450 cinematic sound effects/Glitch Sound Effects Pack/glich 1.wav"
+},
+{
+"file": "glitch/glitch_007_glich2.mp3",
+"cat": "glitch",
+"sub": "",
+"name": "glich2",
+"dur": 0.76,
+"peak_t": 0.452,
+"rms300_db": -17.5,
+"source": "450 cinematic sound effects/Glitch Sound Effects Pack/glich2.wav"
+},
+{
+"file": "glitch/glitch_008_glich3.mp3",
+"cat": "glitch",
+"sub": "",
+"name": "glich3",
+"dur": 0.39,
+"peak_t": 0.08,
+"rms300_db": -16.7,
+"source": "450 cinematic sound effects/Glitch Sound Effects Pack/glich3.wav"
+},
+{
+"file": "glitch/glitch_009_glich4.mp3",
+"cat": "glitch",
+"sub": "",
+"name": "glich4",
+"dur": 0.81,
+"peak_t": 0.551,
+"rms300_db": -18.5,
+"source": "450 cinematic sound effects/Glitch Sound Effects Pack/glich4.wav"
+},
+{
+"file": "glitch/glitch_010_glitch-01.mp3",
+"cat": "glitch",
+"sub": "",
+"name": "glitch 01",
+"dur": 1.704,
+"peak_t": 1.082,
+"rms300_db": -31.8,
+"source": "450 cinematic sound effects/Glitch Sound Effects Pack/glitch 01.wav"
+},
+{
+"file": "glitch/glitch_011_glitch-02.mp3",
+"cat": "glitch",
+"sub": "",
+"name": "glitch 02",
+"dur": 2.01,
+"peak_t": 0.814,
+"rms300_db": -21.3,
+"source": "450 cinematic sound effects/Glitch Sound Effects Pack/glitch 02.wav"
+},
+{
+"file": "glitch/glitch_012_glitch-03.mp3",
+"cat": "glitch",
+"sub": "",
+"name": "glitch 03",
+"dur": 1.454,
+"peak_t": 0.207,
+"rms300_db": -26.2,
+"source": "450 cinematic sound effects/Glitch Sound Effects Pack/glitch 03.wav"
+},
+{
+"file": "glitch/glitch_013_glitch-04.mp3",
+"cat": "glitch",
+"sub": "",
+"name": "glitch 04",
+"dur": 1.797,
+"peak_t": 0.076,
+"rms300_db": -22.3,
+"source": "450 cinematic sound effects/Glitch Sound Effects Pack/glitch 04.wav"
+},
+{
+"file": "glitch/glitch_014_glitch-05.mp3",
+"cat": "glitch",
+"sub": "",
+"name": "glitch 05",
+"dur": 1.935,
+"peak_t": 0.619,
+"rms300_db": -11.0,
+"source": "450 cinematic sound effects/Glitch Sound Effects Pack/glitch 05.wav"
+},
+{
+"file": "glitch/glitch_015_glitch-06.mp3",
+"cat": "glitch",
+"sub": "",
+"name": "glitch 06",
+"dur": 1.538,
+"peak_t": 0.885,
+"rms300_db": -19.3,
+"source": "450 cinematic sound effects/Glitch Sound Effects Pack/glitch 06.wav"
+},
+{
+"file": "glitch/glitch_016_gltchgltch-10.mp3",
+"cat": "glitch",
+"sub": "",
+"name": "gltchgltch_10",
+"dur": 0.413,
+"peak_t": 0.055,
+"rms300_db": -18.5,
+"source": "450 cinematic sound effects/Glitch Sound Effects Pack/gltchgltch_10.wav"
+},
+{
+"file": "glitch/glitch_017_gltchgltch-11.mp3",
+"cat": "glitch",
+"sub": "",
+"name": "gltchgltch_11",
+"dur": 0.337,
+"peak_t": 0.229,
+"rms300_db": -19.4,
+"source": "450 cinematic sound effects/Glitch Sound Effects Pack/gltchgltch_11.wav"
+},
+{
+"file": "glitch/glitch_018_gltchgltch-13.mp3",
+"cat": "glitch",
+"sub": "",
+"name": "gltchgltch_13",
+"dur": 0.52,
+"peak_t": 0.183,
+"rms300_db": -16.4,
+"source": "450 cinematic sound effects/Glitch Sound Effects Pack/gltchgltch_13.wav"
+},
+{
+"file": "glitch/glitch_019_gltchgltch-14.mp3",
+"cat": "glitch",
+"sub": "",
+"name": "gltchgltch_14",
+"dur": 0.58,
+"peak_t": 0.122,
+"rms300_db": -26.1,
+"source": "450 cinematic sound effects/Glitch Sound Effects Pack/gltchgltch_14.wav"
+},
+{
+"file": "glitch/glitch_020_gltchgltch-16.mp3",
+"cat": "glitch",
+"sub": "",
+"name": "gltchgltch_16",
+"dur": 1.553,
+"peak_t": 0.354,
+"rms300_db": -21.9,
+"source": "450 cinematic sound effects/Glitch Sound Effects Pack/gltchgltch_16.wav"
+},
+{
+"file": "glitch/glitch_021_gltchgltch-17.mp3",
+"cat": "glitch",
+"sub": "",
+"name": "gltchgltch_17",
+"dur": 0.997,
+"peak_t": 0.615,
+"rms300_db": -16.0,
+"source": "450 cinematic sound effects/Glitch Sound Effects Pack/gltchgltch_17.wav"
+},
+{
+"file": "glitch/glitch_022_gltchgltch-18.mp3",
+"cat": "glitch",
+"sub": "",
+"name": "gltchgltch_18",
+"dur": 2.0,
+"peak_t": 1.547,
+"rms300_db": -21.6,
+"source": "450 cinematic sound effects/Glitch Sound Effects Pack/gltchgltch_18.wav"
+},
+{
+"file": "glitch/glitch_023_gltchgltch-19.mp3",
+"cat": "glitch",
+"sub": "",
+"name": "gltchgltch_19",
+"dur": 0.32,
+"peak_t": 0.2,
+"rms300_db": -19.8,
+"source": "450 cinematic sound effects/Glitch Sound Effects Pack/gltchgltch_19.wav"
+},
+{
+"file": "glitch/glitch_024_gltchgltch-20.mp3",
+"cat": "glitch",
+"sub": "",
+"name": "gltchgltch_20",
+"dur": 0.841,
+"peak_t": 0.595,
+"rms300_db": -18.3,
+"source": "450 cinematic sound effects/Glitch Sound Effects Pack/gltchgltch_20.wav"
+},
+{
+"file": "glitch/glitch_025_gltchgltch-21.mp3",
+"cat": "glitch",
+"sub": "",
+"name": "gltchgltch_21",
+"dur": 0.445,
+"peak_t": 0.175,
+"rms300_db": -18.2,
+"source": "450 cinematic sound effects/Glitch Sound Effects Pack/gltchgltch_21.wav"
+},
+{
+"file": "glitch/glitch_026_gltchgltch-22.mp3",
+"cat": "glitch",
+"sub": "",
+"name": "gltchgltch_22",
+"dur": 0.49,
+"peak_t": 0.285,
+"rms300_db": -17.6,
+"source": "450 cinematic sound effects/Glitch Sound Effects Pack/gltchgltch_22.wav"
+},
+{
+"file": "glitch/glitch_027_gltchgltch-23.mp3",
+"cat": "glitch",
+"sub": "",
+"name": "gltchgltch_23",
+"dur": 1.257,
+"peak_t": 0.087,
+"rms300_db": -16.9,
+"source": "450 cinematic sound effects/Glitch Sound Effects Pack/gltchgltch_23.wav"
+},
+{
+"file": "glitch/glitch_028_gltchgltch-24.mp3",
+"cat": "glitch",
+"sub": "",
+"name": "gltchgltch_24",
+"dur": 2.172,
+"peak_t": 0.877,
+"rms300_db": -38.5,
+"source": "450 cinematic sound effects/Glitch Sound Effects Pack/gltchgltch_24.wav"
+},
+{
+"file": "glitch/glitch_029_gltchgltch-25.mp3",
+"cat": "glitch",
+"sub": "",
+"name": "gltchgltch_25",
+"dur": 3.876,
+"peak_t": 2.077,
+"rms300_db": -33.3,
+"source": "450 cinematic sound effects/Glitch Sound Effects Pack/gltchgltch_25.wav"
+},
+{
+"file": "glitch/glitch_030_gltchgltch-5.mp3",
+"cat": "glitch",
+"sub": "",
+"name": "gltchgltch_5",
+"dur": 0.595,
+"peak_t": 0.487,
+"rms300_db": -25.4,
+"source": "450 cinematic sound effects/Glitch Sound Effects Pack/gltchgltch_5.wav"
+},
+{
+"file": "glitch/glitch_031_gltchgltch-6.mp3",
+"cat": "glitch",
+"sub": "",
+"name": "gltchgltch_6",
+"dur": 0.276,
+"peak_t": 0.086,
+"rms300_db": -23.1,
+"source": "450 cinematic sound effects/Glitch Sound Effects Pack/gltchgltch_6.wav"
+},
+{
+"file": "glitch/glitch_032_gltchgltch-8.mp3",
+"cat": "glitch",
+"sub": "",
+"name": "gltchgltch_8",
+"dur": 0.573,
+"peak_t": 0.154,
+"rms300_db": -21.3,
+"source": "450 cinematic sound effects/Glitch Sound Effects Pack/gltchgltch_8.wav"
+},
+{
+"file": "glitch/glitch_033_gltchgltch-9.mp3",
+"cat": "glitch",
+"sub": "",
+"name": "gltchgltch_9",
+"dur": 0.237,
+"peak_t": 0.066,
+"rms300_db": -18.3,
+"source": "450 cinematic sound effects/Glitch Sound Effects Pack/gltchgltch_9.wav"
+},
+{
+"file": "glitch/glitch_034_t1.mp3",
+"cat": "glitch",
+"sub": "",
+"name": "T1",
+"dur": 1.341,
+"peak_t": 0.432,
+"rms300_db": -16.2,
+"source": "450 cinematic sound effects/Glitch transition sounds/T1.wav"
+},
+{
+"file": "glitch/glitch_035_t10.mp3",
+"cat": "glitch",
+"sub": "",
+"name": "T10",
+"dur": 1.251,
+"peak_t": 0.499,
+"rms300_db": -17.0,
+"source": "450 cinematic sound effects/Glitch transition sounds/T10.wav"
+},
+{
+"file": "glitch/glitch_036_t2.mp3",
+"cat": "glitch",
+"sub": "",
+"name": "T2",
+"dur": 1.172,
+"peak_t": 0.136,
+"rms300_db": -19.9,
+"source": "450 cinematic sound effects/Glitch transition sounds/T2.wav"
+},
+{
+"file": "glitch/glitch_037_t3.mp3",
+"cat": "glitch",
+"sub": "",
+"name": "T3",
+"dur": 1.214,
+"peak_t": 0.903,
+"rms300_db": -16.2,
+"source": "450 cinematic sound effects/Glitch transition sounds/T3.wav"
+},
+{
+"file": "glitch/glitch_038_t4.mp3",
+"cat": "glitch",
+"sub": "",
+"name": "T4",
+"dur": 1.218,
+"peak_t": 0.532,
+"rms300_db": -16.3,
+"source": "450 cinematic sound effects/Glitch transition sounds/T4.wav"
+},
+{
+"file": "glitch/glitch_039_t5.mp3",
+"cat": "glitch",
+"sub": "",
+"name": "T5",
+"dur": 1.34,
+"peak_t": 0.403,
+"rms300_db": -15.9,
+"source": "450 cinematic sound effects/Glitch transition sounds/T5.wav"
+},
+{
+"file": "glitch/glitch_040_t7.mp3",
+"cat": "glitch",
+"sub": "",
+"name": "T7",
+"dur": 1.204,
+"peak_t": 0.493,
+"rms300_db": -22.7,
+"source": "450 cinematic sound effects/Glitch transition sounds/T7.wav"
+},
+{
+"file": "glitch/glitch_041_t8.mp3",
+"cat": "glitch",
+"sub": "",
+"name": "T8",
+"dur": 1.304,
+"peak_t": 0.25,
+"rms300_db": -21.5,
+"source": "450 cinematic sound effects/Glitch transition sounds/T8.wav"
+},
+{
+"file": "glitch/glitch_042_t9.mp3",
+"cat": "glitch",
+"sub": "",
+"name": "T9",
+"dur": 1.208,
+"peak_t": 0.813,
+"rms300_db": -19.0,
+"source": "450 cinematic sound effects/Glitch transition sounds/T9.wav"
+},
+{
+"file": "subdrop/subdrop_008_sd-low-hi-01.mp3",
+"cat": "subdrop",
+"sub": "",
+"name": "SD_Low+Hi_01",
+"dur": 4.394,
+"peak_t": 0.086,
+"rms300_db": -12.8,
+"source": "450 cinematic sound effects/Subdrop Low+Hi/SD_Low+Hi_01.wav"
+},
+{
+"file": "subdrop/subdrop_009_sd-low-hi-02.mp3",
+"cat": "subdrop",
+"sub": "",
+"name": "SD_Low+Hi_02",
+"dur": 7.044,
+"peak_t": 0.117,
+"rms300_db": -7.3,
+"source": "450 cinematic sound effects/Subdrop Low+Hi/SD_Low+Hi_02.wav"
+},
+{
+"file": "subdrop/subdrop_010_sd-low-hi-03.mp3",
+"cat": "subdrop",
+"sub": "",
+"name": "SD_Low+Hi_03",
+"dur": 6.161,
+"peak_t": 0.074,
+"rms300_db": -8.3,
+"source": "450 cinematic sound effects/Subdrop Low+Hi/SD_Low+Hi_03.wav"
+},
+{
+"file": "subdrop/subdrop_011_sd-low-hi-04.mp3",
+"cat": "subdrop",
+"sub": "",
+"name": "SD_Low+Hi_04",
+"dur": 3.824,
+"peak_t": 0.235,
+"rms300_db": -7.3,
+"source": "450 cinematic sound effects/Subdrop Low+Hi/SD_Low+Hi_04.wav"
+},
+{
+"file": "subdrop/subdrop_012_sd-low-hi-05.mp3",
+"cat": "subdrop",
+"sub": "",
+"name": "SD_Low+Hi_05",
+"dur": 3.143,
+"peak_t": 0.474,
+"rms300_db": -7.3,
+"source": "450 cinematic sound effects/Subdrop Low+Hi/SD_Low+Hi_05.wav"
+},
+{
+"file": "subdrop/subdrop_013_sd-low-hi-06.mp3",
+"cat": "subdrop",
+"sub": "",
+"name": "SD_Low+Hi_06",
+"dur": 6.884,
+"peak_t": 0.235,
+"rms300_db": -7.2,
+"source": "450 cinematic sound effects/Subdrop Low+Hi/SD_Low+Hi_06.wav"
+},
+{
+"file": "subdrop/subdrop_014_sd-low-hi-07.mp3",
+"cat": "subdrop",
+"sub": "",
+"name": "SD_Low+Hi_07",
+"dur": 2.725,
+"peak_t": 0.08,
+"rms300_db": -3.6,
+"source": "450 cinematic sound effects/Subdrop Low+Hi/SD_Low+Hi_07.wav"
+},
+{
+"file": "subdrop/subdrop_015_sd-low-01.mp3",
+"cat": "subdrop",
+"sub": "",
+"name": "SD_Low_01",
+"dur": 0.694,
+"peak_t": 0.145,
+"rms300_db": -9.7,
+"source": "450 cinematic sound effects/Subdrop Low/SD_Low_01.wav"
+},
+{
+"file": "subdrop/subdrop_016_sd-low-02.mp3",
+"cat": "subdrop",
+"sub": "",
+"name": "SD_Low_02",
+"dur": 1.737,
+"peak_t": 0.207,
+"rms300_db": -10.0,
+"source": "450 cinematic sound effects/Subdrop Low/SD_Low_02.wav"
+},
+{
+"file": "subdrop/subdrop_017_sd-low-03.mp3",
+"cat": "subdrop",
+"sub": "",
+"name": "SD_Low_03",
+"dur": 3.506,
+"peak_t": 0.175,
+"rms300_db": -6.3,
+"source": "450 cinematic sound effects/Subdrop Low/SD_Low_03.wav"
+},
+{
+"file": "subdrop/subdrop_018_sd-low-04.mp3",
+"cat": "subdrop",
+"sub": "",
+"name": "SD_Low_04",
+"dur": 3.47,
+"peak_t": 0.147,
+"rms300_db": -7.9,
+"source": "450 cinematic sound effects/Subdrop Low/SD_Low_04.wav"
+},
+{
+"file": "subdrop/subdrop_019_sd-low-05.mp3",
+"cat": "subdrop",
+"sub": "",
+"name": "SD_Low_05",
+"dur": 3.982,
+"peak_t": 0.06,
+"rms300_db": -7.4,
+"source": "450 cinematic sound effects/Subdrop Low/SD_Low_05.wav"
+},
+{
+"file": "subdrop/subdrop_020_sd-low-06.mp3",
+"cat": "subdrop",
+"sub": "",
+"name": "SD_Low_06",
+"dur": 4.011,
+"peak_t": 1.812,
+"rms300_db": -9.9,
+"source": "450 cinematic sound effects/Subdrop Low/SD_Low_06.wav"
+},
+{
+"file": "subdrop/subdrop_021_sd-low-07.mp3",
+"cat": "subdrop",
+"sub": "",
+"name": "SD_Low_07",
+"dur": 3.908,
+"peak_t": 0.063,
+"rms300_db": -6.5,
+"source": "450 cinematic sound effects/Subdrop Low/SD_Low_07.wav"
+},
+{
+"file": "subdrop/subdrop_022_sd-low-08.mp3",
+"cat": "subdrop",
+"sub": "",
+"name": "SD_Low_08",
+"dur": 3.7,
+"peak_t": 0.189,
+"rms300_db": -8.4,
+"source": "450 cinematic sound effects/Subdrop Low/SD_Low_08.wav"
+},
+{
+"file": "subdrop/subdrop_023_sd-low-09.mp3",
+"cat": "subdrop",
+"sub": "",
+"name": "SD_Low_09",
+"dur": 3.509,
+"peak_t": 1.312,
+"rms300_db": -11.6,
+"source": "450 cinematic sound effects/Subdrop Low/SD_Low_09.wav"
+},
+{
+"file": "subdrop/subdrop_024_sd-low-10.mp3",
+"cat": "subdrop",
+"sub": "",
+"name": "SD_Low_10",
+"dur": 5.904,
+"peak_t": 0.143,
+"rms300_db": -5.8,
+"source": "450 cinematic sound effects/Subdrop Low/SD_Low_10.wav"
+},
+{
+"file": "whoosh/whoosh_093_delay-woosh.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Delay woosh",
+"dur": 1.874,
+"peak_t": 0.78,
+"rms300_db": -11.3,
+"source": "450 cinematic sound effects/Swishes/Delay woosh.wav"
+},
+{
+"file": "whoosh/whoosh_094_fast-swish.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Fast swish",
+"dur": 0.508,
+"peak_t": 0.169,
+"rms300_db": -13.5,
+"source": "450 cinematic sound effects/Swishes/Fast swish.wav"
+},
+{
+"file": "whoosh/whoosh_095_fast-zing.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Fast zing",
+"dur": 1.023,
+"peak_t": 0.163,
+"rms300_db": -26.4,
+"source": "450 cinematic sound effects/Swishes/Fast zing.wav"
+},
+{
+"file": "whoosh/whoosh_096_flame-pass.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Flame pass",
+"dur": 4.594,
+"peak_t": 0.475,
+"rms300_db": -11.4,
+"source": "450 cinematic sound effects/Swishes/Flame pass.wav"
+},
+{
+"file": "whoosh/whoosh_097_future-swoosh.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Future swoosh",
+"dur": 2.002,
+"peak_t": 0.542,
+"rms300_db": -12.1,
+"source": "450 cinematic sound effects/Swishes/Future swoosh.wav"
+},
+{
+"file": "whoosh/whoosh_098_future-zing.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Future zing",
+"dur": 5.216,
+"peak_t": 0.364,
+"rms300_db": -21.5,
+"source": "450 cinematic sound effects/Swishes/Future zing.wav"
+},
+{
+"file": "whoosh/whoosh_099_golden-swoosh.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Golden swoosh",
+"dur": 1.229,
+"peak_t": 0.335,
+"rms300_db": -18.2,
+"source": "450 cinematic sound effects/Swishes/Golden swoosh.wav"
+},
+{
+"file": "whoosh/whoosh_100_low-fly.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Low fly",
+"dur": 1.494,
+"peak_t": 0.823,
+"rms300_db": -11.2,
+"source": "450 cinematic sound effects/Swishes/Low fly.wav"
+},
+{
+"file": "whoosh/whoosh_101_reverse-riser-01.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Reverse riser 01",
+"dur": 2.788,
+"peak_t": 1.308,
+"rms300_db": -16.8,
+"source": "450 cinematic sound effects/Swishes/Reverse riser 01.wav"
+},
+{
+"file": "whoosh/whoosh_102_rumble-swish.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Rumble swish",
+"dur": 3.017,
+"peak_t": 0.899,
+"rms300_db": -14.6,
+"source": "450 cinematic sound effects/Swishes/Rumble swish.wav"
+},
+{
+"file": "whoosh/whoosh_103_sharp-swoosh.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Sharp swoosh",
+"dur": 0.53,
+"peak_t": 0.173,
+"rms300_db": -17.6,
+"source": "450 cinematic sound effects/Swishes/Sharp swoosh.wav"
+},
+{
+"file": "whoosh/whoosh_104_short-whip.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Short whip",
+"dur": 0.971,
+"peak_t": 0.288,
+"rms300_db": -15.9,
+"source": "450 cinematic sound effects/Swishes/Short whip.wav"
+},
+{
+"file": "whoosh/whoosh_105_space-ship-fly-by.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Space ship fly by",
+"dur": 1.019,
+"peak_t": 0.306,
+"rms300_db": -14.5,
+"source": "450 cinematic sound effects/Swishes/Space ship fly by.wav"
+},
+{
+"file": "whoosh/whoosh_106_windy-swish.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Windy swish",
+"dur": 2.558,
+"peak_t": 0.49,
+"rms300_db": -12.9,
+"source": "450 cinematic sound effects/Swishes/Windy swish.wav"
+},
+{
+"file": "whoosh/whoosh_107_woosh-rattle.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Woosh rattle",
+"dur": 2.837,
+"peak_t": 0.878,
+"rms300_db": -15.5,
+"source": "450 cinematic sound effects/Swishes/Woosh rattle.wav"
+},
+{
+"file": "whoosh/whoosh_108_1-swoosh-normal.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "1 - swoosh - normal",
+"dur": 0.716,
+"peak_t": 0.31,
+"rms300_db": -18.3,
+"source": "450 cinematic sound effects/Swoosh Sounds - pack 2/1 - swoosh - normal.wav"
+},
+{
+"file": "whoosh/whoosh_109_10-swoosh-short.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "10 - swoosh - short",
+"dur": 1.039,
+"peak_t": 0.288,
+"rms300_db": -26.0,
+"source": "450 cinematic sound effects/Swoosh Sounds - pack 2/10 - swoosh - short.wav"
+},
+{
+"file": "whoosh/whoosh_110_2-swoosh-norm.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "2 - swoosh - norm",
+"dur": 0.936,
+"peak_t": 0.443,
+"rms300_db": -16.2,
+"source": "450 cinematic sound effects/Swoosh Sounds - pack 2/2 - swoosh - norm.wav"
+},
+{
+"file": "whoosh/whoosh_111_3-swoosh-long.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "3 - swoosh - long",
+"dur": 1.998,
+"peak_t": 0.86,
+"rms300_db": -16.6,
+"source": "450 cinematic sound effects/Swoosh Sounds - pack 2/3 - swoosh - long.wav"
+},
+{
+"file": "whoosh/whoosh_112_4-swoosh-long.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "4 - swoosh - long",
+"dur": 3.752,
+"peak_t": 0.916,
+"rms300_db": -17.4,
+"source": "450 cinematic sound effects/Swoosh Sounds - pack 2/4 - swoosh - long.wav"
+},
+{
+"file": "whoosh/whoosh_113_5-swoosh-long.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "5 - swoosh - long",
+"dur": 3.072,
+"peak_t": 0.908,
+"rms300_db": -15.9,
+"source": "450 cinematic sound effects/Swoosh Sounds - pack 2/5 - swoosh - long.wav"
+},
+{
+"file": "whoosh/whoosh_114_6-swoosh-long.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "6 - swoosh - long",
+"dur": 3.806,
+"peak_t": 0.954,
+"rms300_db": -17.4,
+"source": "450 cinematic sound effects/Swoosh Sounds - pack 2/6 - swoosh - long.wav"
+},
+{
+"file": "whoosh/whoosh_115_7-swoosh-short.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "7 - swoosh - short",
+"dur": 0.188,
+"peak_t": 0.06,
+"rms300_db": -24.0,
+"source": "450 cinematic sound effects/Swoosh Sounds - pack 2/7 - swoosh - short.wav"
+},
+{
+"file": "whoosh/whoosh_116_8-swoosh-short.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "8 - swoosh - short",
+"dur": 0.192,
+"peak_t": 0.059,
+"rms300_db": -21.3,
+"source": "450 cinematic sound effects/Swoosh Sounds - pack 2/8 - swoosh - short.wav"
+},
+{
+"file": "whoosh/whoosh_117_9-swoosh-short.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "9 - swoosh - short",
+"dur": 0.904,
+"peak_t": 0.174,
+"rms300_db": -24.8,
+"source": "450 cinematic sound effects/Swoosh Sounds - pack 2/9 - swoosh - short.wav"
+},
+{
+"file": "whoosh/whoosh_118_1-whoosh-swoosh.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "1 - whoosh swoosh",
+"dur": 0.996,
+"peak_t": 0.312,
+"rms300_db": -23.3,
+"source": "450 cinematic sound effects/Swoosh Sounds - pack 3/1 - whoosh swoosh.wav"
+},
+{
+"file": "whoosh/whoosh_119_10-whoosh-swoosh.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "10 - whoosh swoosh",
+"dur": 1.374,
+"peak_t": 0.3,
+"rms300_db": -15.4,
+"source": "450 cinematic sound effects/Swoosh Sounds - pack 3/10 - whoosh swoosh.wav"
+},
+{
+"file": "whoosh/whoosh_120_2-whoosh-swoosh.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "2 - whoosh swoosh",
+"dur": 0.72,
+"peak_t": 0.269,
+"rms300_db": -24.3,
+"source": "450 cinematic sound effects/Swoosh Sounds - pack 3/2 - whoosh swoosh.wav"
+},
+{
+"file": "whoosh/whoosh_121_3-whoosh-swoosh.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "3 - whoosh swoosh",
+"dur": 0.969,
+"peak_t": 0.273,
+"rms300_db": -24.3,
+"source": "450 cinematic sound effects/Swoosh Sounds - pack 3/3 - whoosh swoosh.wav"
+},
+{
+"file": "whoosh/whoosh_122_4-whoosh-swoosh.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "4 - whoosh swoosh",
+"dur": 1.039,
+"peak_t": 0.287,
+"rms300_db": -22.4,
+"source": "450 cinematic sound effects/Swoosh Sounds - pack 3/4 - whoosh swoosh.wav"
+},
+{
+"file": "whoosh/whoosh_123_5-whoosh-swoosh.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "5 - whoosh swoosh",
+"dur": 0.984,
+"peak_t": 0.323,
+"rms300_db": -21.1,
+"source": "450 cinematic sound effects/Swoosh Sounds - pack 3/5 - whoosh swoosh.wav"
+},
+{
+"file": "whoosh/whoosh_124_6-whoosh-swoosh.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "6 - whoosh swoosh",
+"dur": 1.268,
+"peak_t": 0.368,
+"rms300_db": -16.7,
+"source": "450 cinematic sound effects/Swoosh Sounds - pack 3/6 - whoosh swoosh.wav"
+},
+{
+"file": "whoosh/whoosh_125_7-whoosh-swoosh.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "7 - whoosh swoosh",
+"dur": 1.068,
+"peak_t": 0.449,
+"rms300_db": -15.1,
+"source": "450 cinematic sound effects/Swoosh Sounds - pack 3/7 - whoosh swoosh.wav"
+},
+{
+"file": "whoosh/whoosh_126_8-whoosh-swoosh.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "8 - whoosh swoosh",
+"dur": 0.633,
+"peak_t": 0.124,
+"rms300_db": -19.2,
+"source": "450 cinematic sound effects/Swoosh Sounds - pack 3/8 - whoosh swoosh.wav"
+},
+{
+"file": "whoosh/whoosh_127_9-whoosh-swoosh.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "9 - whoosh swoosh",
+"dur": 1.004,
+"peak_t": 0.199,
+"rms300_db": -16.1,
+"source": "450 cinematic sound effects/Swoosh Sounds - pack 3/9 - whoosh swoosh.wav"
+},
+{
+"file": "whoosh/whoosh_128_1-swoosh-short.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "1 - swoosh - short",
+"dur": 0.26,
+"peak_t": 0.06,
+"rms300_db": -20.5,
+"source": "450 cinematic sound effects/Swoosh sounds - pack 1/1 - swoosh - short.wav"
+},
+{
+"file": "whoosh/whoosh_129_10-swoosh-normal.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "10 - swoosh - normal",
+"dur": 0.85,
+"peak_t": 0.34,
+"rms300_db": -17.7,
+"source": "450 cinematic sound effects/Swoosh sounds - pack 1/10 - swoosh - normal.wav"
+},
+{
+"file": "whoosh/whoosh_130_2-swoosh-short.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "2 - swoosh - short",
+"dur": 0.251,
+"peak_t": 0.072,
+"rms300_db": -16.7,
+"source": "450 cinematic sound effects/Swoosh sounds - pack 1/2 - swoosh - short.wav"
+},
+{
+"file": "whoosh/whoosh_131_3-swoosh-normal.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "3 - swoosh - normal",
+"dur": 0.493,
+"peak_t": 0.199,
+"rms300_db": -29.3,
+"source": "450 cinematic sound effects/Swoosh sounds - pack 1/3 - swoosh - normal.wav"
+},
+{
+"file": "whoosh/whoosh_132_4-swoosh-long.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "4 - swoosh - long",
+"dur": 1.077,
+"peak_t": 0.482,
+"rms300_db": -17.5,
+"source": "450 cinematic sound effects/Swoosh sounds - pack 1/4 - swoosh - long.wav"
+},
+{
+"file": "whoosh/whoosh_133_5-swoosh-long.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "5 - swoosh - long",
+"dur": 2.219,
+"peak_t": 1.081,
+"rms300_db": -19.5,
+"source": "450 cinematic sound effects/Swoosh sounds - pack 1/5 - swoosh - long.wav"
+},
+{
+"file": "whoosh/whoosh_134_6-swoosh-long.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "6 - swoosh - long",
+"dur": 1.962,
+"peak_t": 1.245,
+"rms300_db": -15.2,
+"source": "450 cinematic sound effects/Swoosh sounds - pack 1/6 - swoosh - long.wav"
+},
+{
+"file": "whoosh/whoosh_135_7-swoosh-normal.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "7 - swoosh - normal",
+"dur": 1.064,
+"peak_t": 0.483,
+"rms300_db": -16.9,
+"source": "450 cinematic sound effects/Swoosh sounds - pack 1/7 - swoosh - normal.wav"
+},
+{
+"file": "whoosh/whoosh_136_8-swoosh-long.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "8 - swoosh - long",
+"dur": 2.093,
+"peak_t": 1.132,
+"rms300_db": -13.8,
+"source": "450 cinematic sound effects/Swoosh sounds - pack 1/8 - swoosh - long.wav"
+},
+{
+"file": "whoosh/whoosh_137_9-swoosh-normal.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "9 - swoosh - normal",
+"dur": 0.944,
+"peak_t": 0.378,
+"rms300_db": -13.2,
+"source": "450 cinematic sound effects/Swoosh sounds - pack 1/9 - swoosh - normal.wav"
+},
+{
+"file": "gun/gun_046_9mm-luger-p08-semi-automatic-single-shot.mp3",
+"cat": "gun",
+"sub": "shot",
+"name": "9MM Luger p08 semi automatic single shot pistol_BLASTWAVEFX_09388",
+"dur": 0.721,
+"peak_t": 0.063,
+"rms300_db": -19.8,
+"source": "450 cinematic sound effects/Transition Sound Effects/9MM Luger p08 semi automatic single shot pistol_BLASTWAVEFX_09388.mp3"
+},
+{
+"file": "gun/gun_047_9mm-glock-slide-cock-foley-movement-pist.mp3",
+"cat": "gun",
+"sub": "shot",
+"name": "9MM glock slide cock foley movement pistol_BLASTWAVEFX_09334",
+"dur": 0.378,
+"peak_t": 0.056,
+"rms300_db": -27.8,
+"source": "450 cinematic sound effects/Transition Sound Effects/9MM glock slide cock foley movement pistol_BLASTWAVEFX_09334.mp3"
+},
+{
+"file": "transition/transition_001_anti-bacterial-spray.mp3",
+"cat": "transition",
+"sub": "",
+"name": "Anti Bacterial Spray",
+"dur": 2.116,
+"peak_t": 1.727,
+"rms300_db": -39.5,
+"source": "450 cinematic sound effects/Transition Sound Effects/Anti Bacterial Spray.mp3"
+},
+{
+"file": "whoosh/whoosh_138_baseball-bat-wood-swing-whoosh-blastwave.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Baseball bat wood swing whoosh_BLASTWAVEFX_29344",
+"dur": 0.231,
+"peak_t": 0.073,
+"rms300_db": -29.4,
+"source": "450 cinematic sound effects/Transition Sound Effects/Baseball bat wood swing whoosh_BLASTWAVEFX_29344.mp3"
+},
+{
+"file": "whoosh/whoosh_139_basketball-net-swoosh-blastwavefx-29589.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Basketball net swoosh_BLASTWAVEFX_29589",
+"dur": 0.342,
+"peak_t": 0.058,
+"rms300_db": -25.3,
+"source": "450 cinematic sound effects/Transition Sound Effects/Basketball net swoosh_BLASTWAVEFX_29589.mp3"
+},
+{
+"file": "riser/riser_043_bongo-reverse-hits-10-1.mp3",
+"cat": "riser",
+"sub": "",
+"name": "Bongo Reverse Hits 10 1",
+"dur": 0.548,
+"peak_t": 0.442,
+"rms300_db": -19.8,
+"source": "450 cinematic sound effects/Transition Sound Effects/Bongo Reverse Hits 10 1.mp3"
+},
+{
+"file": "gun/gun_048_bullet-whizyby-12-crussomfx.mp3",
+"cat": "gun",
+"sub": "shot",
+"name": "Bullet Whizyby 12 - CRussomFX",
+"dur": 0.475,
+"peak_t": 0.185,
+"rms300_db": -18.3,
+"source": "450 cinematic sound effects/Transition Sound Effects/Bullet Whizyby 12 - CRussomFX.mp3"
+},
+{
+"file": "whoosh/whoosh_140_cartoon-kazoo-zip-accent-intense.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Cartoon kazoo zip accent- intense",
+"dur": 0.903,
+"peak_t": 0.16,
+"rms300_db": -21.3,
+"source": "450 cinematic sound effects/Transition Sound Effects/Cartoon kazoo zip accent- intense.mp3"
+},
+{
+"file": "transition/transition_002_dark-corner.mp3",
+"cat": "transition",
+"sub": "",
+"name": "Dark_corner",
+"dur": 7.572,
+"peak_t": 3.537,
+"rms300_db": -31.8,
+"source": "450 cinematic sound effects/Transition Sound Effects/Dark_corner.mp3"
+},
+{
+"file": "hit/hit_041_doom1.mp3",
+"cat": "hit",
+"sub": "",
+"name": "Doom1",
+"dur": 12.0,
+"peak_t": 4.317,
+"rms300_db": -32.2,
+"source": "450 cinematic sound effects/Transition Sound Effects/Doom1.mp3"
+},
+{
+"file": "hit/hit_042_efx-int-punch-whip-04-2.mp3",
+"cat": "hit",
+"sub": "",
+"name": "EFX INT Punch Whip 04_2",
+"dur": 7.967,
+"peak_t": 7.097,
+"rms300_db": -34.8,
+"source": "450 cinematic sound effects/Transition Sound Effects/EFX INT Punch Whip 04_2.mp3"
+},
+{
+"file": "transition/transition_003_efx-sd-lower-3rd-lo-flash-2.mp3",
+"cat": "transition",
+"sub": "",
+"name": "EFX SD Lower 3rd Lo Flash_2",
+"dur": 1.49,
+"peak_t": 0.559,
+"rms300_db": -24.9,
+"source": "450 cinematic sound effects/Transition Sound Effects/EFX SD Lower 3rd Lo Flash_2.mp3"
+},
+{
+"file": "whoosh/whoosh_141_foley-branch-swing-whoosh-01.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "FOLEY BRANCH SWING WHOOSH 01",
+"dur": 0.198,
+"peak_t": 0.066,
+"rms300_db": -18.9,
+"source": "450 cinematic sound effects/Transition Sound Effects/FOLEY BRANCH SWING WHOOSH 01.mp3"
+},
+{
+"file": "whoosh/whoosh_142_foley-wood-rod-whoosh-01.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "FOLEY WOOD ROD WHOOSH 01",
+"dur": 0.161,
+"peak_t": 0.062,
+"rms300_db": -22.4,
+"source": "450 cinematic sound effects/Transition Sound Effects/FOLEY WOOD ROD WHOOSH 01.mp3"
+},
+{
+"file": "transition/transition_004_fx-148-1.mp3",
+"cat": "transition",
+"sub": "",
+"name": "FX-148 1",
+"dur": 4.021,
+"peak_t": 0.218,
+"rms300_db": -7.5,
+"source": "450 cinematic sound effects/Transition Sound Effects/FX-148 1.mp3"
+},
+{
+"file": "ui/ui_055_flash-digital-tune-whoosh-blastwavefx-20.mp3",
+"cat": "ui",
+"sub": "",
+"name": "Flash digital tune whoosh_BLASTWAVEFX_20045",
+"dur": 0.557,
+"peak_t": 0.297,
+"rms300_db": -19.5,
+"source": "450 cinematic sound effects/Transition Sound Effects/Flash digital tune whoosh_BLASTWAVEFX_20045.mp3"
+},
+{
+"file": "gun/gun_049_foley-bullet-243-rifle-brass-shell-light.mp3",
+"cat": "gun",
+"sub": "shot",
+"name": "Foley_Bullet_243 Rifle_Brass Shell_Light Roll Across Concrete_Left To Right_Metallic Ring_HutchSFX",
+"dur": 1.566,
+"peak_t": 0.301,
+"rms300_db": -32.6,
+"source": "450 cinematic sound effects/Transition Sound Effects/Foley_Bullet_243 Rifle_Brass Shell_Light Roll Across Concrete_Left To Right_Metallic Ring_HutchSFX.mp3"
+},
+{
+"file": "riser/riser_044_funny-buildup-2.mp3",
+"cat": "riser",
+"sub": "",
+"name": "Funny-Buildup 2",
+"dur": 2.448,
+"peak_t": 0.943,
+"rms300_db": -17.4,
+"source": "450 cinematic sound effects/Transition Sound Effects/Funny-Buildup 2.mp3"
+},
+{
+"file": "whoosh/whoosh_143_household-fly-swatter-large-whoosh-hard-.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "HOUSEHOLD FLY SWATTER LARGE WHOOSH HARD 01",
+"dur": 0.176,
+"peak_t": 0.058,
+"rms300_db": -19.5,
+"source": "450 cinematic sound effects/Transition Sound Effects/HOUSEHOLD FLY SWATTER LARGE WHOOSH HARD 01.mp3"
+},
+{
+"file": "whoosh/whoosh_144_object-whoosh-fly-by-01-sfxbible-ss06024.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Object whoosh fly by 01_SFXBible_ss06024",
+"dur": 0.896,
+"peak_t": 0.496,
+"rms300_db": -18.5,
+"source": "450 cinematic sound effects/Transition Sound Effects/Object whoosh fly by 01_SFXBible_ss06024.mp3"
+},
+{
+"file": "whoosh/whoosh_145_page-10-whoosh-swish-sounds.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Page 10 - Whoosh_ Swish Sounds",
+"dur": 2.043,
+"peak_t": 0.82,
+"rms300_db": -12.4,
+"source": "450 cinematic sound effects/Transition Sound Effects/Page 10 - Whoosh_ Swish Sounds.mp3"
+},
+{
+"file": "whoosh/whoosh_146_page-10-whoosh-swish-sounds-10.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Page 10 - Whoosh_ Swish Sounds_10",
+"dur": 1.288,
+"peak_t": 0.949,
+"rms300_db": -15.0,
+"source": "450 cinematic sound effects/Transition Sound Effects/Page 10 - Whoosh_ Swish Sounds_10.mp3"
+},
+{
+"file": "whoosh/whoosh_147_page-10-whoosh-swish-sounds-2.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Page 10 - Whoosh_ Swish Sounds_2",
+"dur": 10.737,
+"peak_t": 5.247,
+"rms300_db": -16.2,
+"source": "450 cinematic sound effects/Transition Sound Effects/Page 10 - Whoosh_ Swish Sounds_2.mp3"
+},
+{
+"file": "whoosh/whoosh_148_page-10-whoosh-swish-sounds-3.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Page 10 - Whoosh_ Swish Sounds_3",
+"dur": 2.31,
+"peak_t": 0.673,
+"rms300_db": -11.4,
+"source": "450 cinematic sound effects/Transition Sound Effects/Page 10 - Whoosh_ Swish Sounds_3.mp3"
+},
+{
+"file": "whoosh/whoosh_149_page-10-whoosh-swish-sounds-4.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Page 10 - Whoosh_ Swish Sounds_4",
+"dur": 2.61,
+"peak_t": 0.407,
+"rms300_db": -12.0,
+"source": "450 cinematic sound effects/Transition Sound Effects/Page 10 - Whoosh_ Swish Sounds_4.mp3"
+},
+{
+"file": "whoosh/whoosh_150_page-10-whoosh-swish-sounds-5.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Page 10 - Whoosh_ Swish Sounds_5",
+"dur": 1.232,
+"peak_t": 0.356,
+"rms300_db": -14.9,
+"source": "450 cinematic sound effects/Transition Sound Effects/Page 10 - Whoosh_ Swish Sounds_5.mp3"
+},
+{
+"file": "whoosh/whoosh_151_page-10-whoosh-swish-sounds-6.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Page 10 - Whoosh_ Swish Sounds_6",
+"dur": 1.654,
+"peak_t": 0.366,
+"rms300_db": -13.2,
+"source": "450 cinematic sound effects/Transition Sound Effects/Page 10 - Whoosh_ Swish Sounds_6.mp3"
+},
+{
+"file": "whoosh/whoosh_152_page-10-whoosh-swish-sounds-7.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Page 10 - Whoosh_ Swish Sounds_7",
+"dur": 1.659,
+"peak_t": 0.871,
+"rms300_db": -13.7,
+"source": "450 cinematic sound effects/Transition Sound Effects/Page 10 - Whoosh_ Swish Sounds_7.mp3"
+},
+{
+"file": "whoosh/whoosh_153_page-10-whoosh-swish-sounds-8.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Page 10 - Whoosh_ Swish Sounds_8",
+"dur": 1.46,
+"peak_t": 0.267,
+"rms300_db": -12.3,
+"source": "450 cinematic sound effects/Transition Sound Effects/Page 10 - Whoosh_ Swish Sounds_8.mp3"
+},
+{
+"file": "whoosh/whoosh_154_page-10-whoosh-swish-sounds-9.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Page 10 - Whoosh_ Swish Sounds_9",
+"dur": 2.995,
+"peak_t": 0.637,
+"rms300_db": -14.8,
+"source": "450 cinematic sound effects/Transition Sound Effects/Page 10 - Whoosh_ Swish Sounds_9.mp3"
+},
+{
+"file": "whoosh/whoosh_155_page-11-whoosh-swish-sounds.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Page 11 - Whoosh_ Swish Sounds",
+"dur": 4.438,
+"peak_t": 1.192,
+"rms300_db": -12.0,
+"source": "450 cinematic sound effects/Transition Sound Effects/Page 11 - Whoosh_ Swish Sounds.mp3"
+},
+{
+"file": "whoosh/whoosh_156_page-11-whoosh-swish-sounds-10.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Page 11 - Whoosh_ Swish Sounds_10",
+"dur": 3.069,
+"peak_t": 1.009,
+"rms300_db": -14.1,
+"source": "450 cinematic sound effects/Transition Sound Effects/Page 11 - Whoosh_ Swish Sounds_10.mp3"
+},
+{
+"file": "whoosh/whoosh_157_page-11-whoosh-swish-sounds-2.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Page 11 - Whoosh_ Swish Sounds_2",
+"dur": 3.751,
+"peak_t": 1.464,
+"rms300_db": -14.0,
+"source": "450 cinematic sound effects/Transition Sound Effects/Page 11 - Whoosh_ Swish Sounds_2.mp3"
+},
+{
+"file": "whoosh/whoosh_158_page-11-whoosh-swish-sounds-3.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Page 11 - Whoosh_ Swish Sounds_3",
+"dur": 1.814,
+"peak_t": 0.402,
+"rms300_db": -13.2,
+"source": "450 cinematic sound effects/Transition Sound Effects/Page 11 - Whoosh_ Swish Sounds_3.mp3"
+},
+{
+"file": "whoosh/whoosh_159_page-11-whoosh-swish-sounds-4.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Page 11 - Whoosh_ Swish Sounds_4",
+"dur": 0.939,
+"peak_t": 0.309,
+"rms300_db": -11.0,
+"source": "450 cinematic sound effects/Transition Sound Effects/Page 11 - Whoosh_ Swish Sounds_4.mp3"
+},
+{
+"file": "whoosh/whoosh_160_page-11-whoosh-swish-sounds-5.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Page 11 - Whoosh_ Swish Sounds_5",
+"dur": 0.696,
+"peak_t": 0.232,
+"rms300_db": -12.9,
+"source": "450 cinematic sound effects/Transition Sound Effects/Page 11 - Whoosh_ Swish Sounds_5.mp3"
+},
+{
+"file": "whoosh/whoosh_161_page-11-whoosh-swish-sounds-6.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Page 11 - Whoosh_ Swish Sounds_6",
+"dur": 1.7,
+"peak_t": 0.584,
+"rms300_db": -14.5,
+"source": "450 cinematic sound effects/Transition Sound Effects/Page 11 - Whoosh_ Swish Sounds_6.mp3"
+},
+{
+"file": "whoosh/whoosh_162_page-11-whoosh-swish-sounds-7.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Page 11 - Whoosh_ Swish Sounds_7",
+"dur": 1.068,
+"peak_t": 0.322,
+"rms300_db": -13.9,
+"source": "450 cinematic sound effects/Transition Sound Effects/Page 11 - Whoosh_ Swish Sounds_7.mp3"
+},
+{
+"file": "whoosh/whoosh_163_page-11-whoosh-swish-sounds-8.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Page 11 - Whoosh_ Swish Sounds_8",
+"dur": 1.26,
+"peak_t": 0.236,
+"rms300_db": -11.7,
+"source": "450 cinematic sound effects/Transition Sound Effects/Page 11 - Whoosh_ Swish Sounds_8.mp3"
+},
+{
+"file": "whoosh/whoosh_164_page-11-whoosh-swish-sounds-9.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Page 11 - Whoosh_ Swish Sounds_9",
+"dur": 1.721,
+"peak_t": 0.606,
+"rms300_db": -9.9,
+"source": "450 cinematic sound effects/Transition Sound Effects/Page 11 - Whoosh_ Swish Sounds_9.mp3"
+},
+{
+"file": "whoosh/whoosh_165_page-12-whoosh-swish-sounds.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Page 12 - Whoosh_ Swish Sounds",
+"dur": 3.384,
+"peak_t": 1.105,
+"rms300_db": -14.7,
+"source": "450 cinematic sound effects/Transition Sound Effects/Page 12 - Whoosh_ Swish Sounds.mp3"
+},
+{
+"file": "whoosh/whoosh_166_page-12-whoosh-swish-sounds-10.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Page 12 - Whoosh_ Swish Sounds_10",
+"dur": 1.494,
+"peak_t": 1.023,
+"rms300_db": -11.4,
+"source": "450 cinematic sound effects/Transition Sound Effects/Page 12 - Whoosh_ Swish Sounds_10.mp3"
+},
+{
+"file": "whoosh/whoosh_167_page-12-whoosh-swish-sounds-2.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Page 12 - Whoosh_ Swish Sounds_2",
+"dur": 2.649,
+"peak_t": 0.605,
+"rms300_db": -13.3,
+"source": "450 cinematic sound effects/Transition Sound Effects/Page 12 - Whoosh_ Swish Sounds_2.mp3"
+},
+{
+"file": "whoosh/whoosh_168_page-12-whoosh-swish-sounds-3.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Page 12 - Whoosh_ Swish Sounds_3",
+"dur": 5.87,
+"peak_t": 1.037,
+"rms300_db": -16.2,
+"source": "450 cinematic sound effects/Transition Sound Effects/Page 12 - Whoosh_ Swish Sounds_3.mp3"
+},
+{
+"file": "whoosh/whoosh_169_page-12-whoosh-swish-sounds-4.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Page 12 - Whoosh_ Swish Sounds_4",
+"dur": 4.066,
+"peak_t": 1.355,
+"rms300_db": -8.9,
+"source": "450 cinematic sound effects/Transition Sound Effects/Page 12 - Whoosh_ Swish Sounds_4.mp3"
+},
+{
+"file": "whoosh/whoosh_170_page-12-whoosh-swish-sounds-5.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Page 12 - Whoosh_ Swish Sounds_5",
+"dur": 3.91,
+"peak_t": 0.615,
+"rms300_db": -8.9,
+"source": "450 cinematic sound effects/Transition Sound Effects/Page 12 - Whoosh_ Swish Sounds_5.mp3"
+},
+{
+"file": "whoosh/whoosh_171_page-12-whoosh-swish-sounds-6.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Page 12 - Whoosh_ Swish Sounds_6",
+"dur": 0.975,
+"peak_t": 0.168,
+"rms300_db": -14.0,
+"source": "450 cinematic sound effects/Transition Sound Effects/Page 12 - Whoosh_ Swish Sounds_6.mp3"
+},
+{
+"file": "whoosh/whoosh_172_page-12-whoosh-swish-sounds-7.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Page 12 - Whoosh_ Swish Sounds_7",
+"dur": 0.832,
+"peak_t": 0.156,
+"rms300_db": -7.6,
+"source": "450 cinematic sound effects/Transition Sound Effects/Page 12 - Whoosh_ Swish Sounds_7.mp3"
+},
+{
+"file": "whoosh/whoosh_173_page-12-whoosh-swish-sounds-8.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Page 12 - Whoosh_ Swish Sounds_8",
+"dur": 1.992,
+"peak_t": 0.77,
+"rms300_db": -15.2,
+"source": "450 cinematic sound effects/Transition Sound Effects/Page 12 - Whoosh_ Swish Sounds_8.mp3"
+},
+{
+"file": "whoosh/whoosh_174_page-12-whoosh-swish-sounds-9.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Page 12 - Whoosh_ Swish Sounds_9",
+"dur": 2.106,
+"peak_t": 0.532,
+"rms300_db": -13.3,
+"source": "450 cinematic sound effects/Transition Sound Effects/Page 12 - Whoosh_ Swish Sounds_9.mp3"
+},
+{
+"file": "whoosh/whoosh_175_page-13-whoosh-swish-sounds.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Page 13 - Whoosh_ Swish Sounds",
+"dur": 2.414,
+"peak_t": 0.636,
+"rms300_db": -10.1,
+"source": "450 cinematic sound effects/Transition Sound Effects/Page 13 - Whoosh_ Swish Sounds.mp3"
+},
+{
+"file": "whoosh/whoosh_176_page-13-whoosh-swish-sounds-10.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Page 13 - Whoosh_ Swish Sounds_10",
+"dur": 1.894,
+"peak_t": 0.336,
+"rms300_db": -13.9,
+"source": "450 cinematic sound effects/Transition Sound Effects/Page 13 - Whoosh_ Swish Sounds_10.mp3"
+},
+{
+"file": "whoosh/whoosh_177_page-13-whoosh-swish-sounds-2.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Page 13 - Whoosh_ Swish Sounds_2",
+"dur": 1.558,
+"peak_t": 0.73,
+"rms300_db": -13.1,
+"source": "450 cinematic sound effects/Transition Sound Effects/Page 13 - Whoosh_ Swish Sounds_2.mp3"
+},
+{
+"file": "whoosh/whoosh_178_page-13-whoosh-swish-sounds-3.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Page 13 - Whoosh_ Swish Sounds_3",
+"dur": 2.202,
+"peak_t": 0.643,
+"rms300_db": -14.1,
+"source": "450 cinematic sound effects/Transition Sound Effects/Page 13 - Whoosh_ Swish Sounds_3.mp3"
+},
+{
+"file": "whoosh/whoosh_179_page-13-whoosh-swish-sounds-4.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Page 13 - Whoosh_ Swish Sounds_4",
+"dur": 6.484,
+"peak_t": 2.203,
+"rms300_db": -9.0,
+"source": "450 cinematic sound effects/Transition Sound Effects/Page 13 - Whoosh_ Swish Sounds_4.mp3"
+},
+{
+"file": "whoosh/whoosh_180_page-13-whoosh-swish-sounds-5.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Page 13 - Whoosh_ Swish Sounds_5",
+"dur": 2.156,
+"peak_t": 0.47,
+"rms300_db": -13.5,
+"source": "450 cinematic sound effects/Transition Sound Effects/Page 13 - Whoosh_ Swish Sounds_5.mp3"
+},
+{
+"file": "whoosh/whoosh_181_page-13-whoosh-swish-sounds-6.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Page 13 - Whoosh_ Swish Sounds_6",
+"dur": 3.847,
+"peak_t": 0.632,
+"rms300_db": -12.3,
+"source": "450 cinematic sound effects/Transition Sound Effects/Page 13 - Whoosh_ Swish Sounds_6.mp3"
+},
+{
+"file": "whoosh/whoosh_182_page-13-whoosh-swish-sounds-7.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Page 13 - Whoosh_ Swish Sounds_7",
+"dur": 2.09,
+"peak_t": 1.988,
+"rms300_db": -10.6,
+"source": "450 cinematic sound effects/Transition Sound Effects/Page 13 - Whoosh_ Swish Sounds_7.mp3"
+},
+{
+"file": "whoosh/whoosh_183_page-13-whoosh-swish-sounds-8.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Page 13 - Whoosh_ Swish Sounds_8",
+"dur": 1.607,
+"peak_t": 0.248,
+"rms300_db": -12.1,
+"source": "450 cinematic sound effects/Transition Sound Effects/Page 13 - Whoosh_ Swish Sounds_8.mp3"
+},
+{
+"file": "whoosh/whoosh_184_page-13-whoosh-swish-sounds-9.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Page 13 - Whoosh_ Swish Sounds_9",
+"dur": 2.776,
+"peak_t": 0.26,
+"rms300_db": -13.3,
+"source": "450 cinematic sound effects/Transition Sound Effects/Page 13 - Whoosh_ Swish Sounds_9.mp3"
+},
+{
+"file": "whoosh/whoosh_185_page-14-whoosh-swish-sounds.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Page 14 - Whoosh_ Swish Sounds",
+"dur": 3.165,
+"peak_t": 1.423,
+"rms300_db": -10.8,
+"source": "450 cinematic sound effects/Transition Sound Effects/Page 14 - Whoosh_ Swish Sounds.mp3"
+},
+{
+"file": "whoosh/whoosh_186_page-14-whoosh-swish-sounds-10.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Page 14 - Whoosh_ Swish Sounds_10",
+"dur": 0.985,
+"peak_t": 0.311,
+"rms300_db": -16.7,
+"source": "450 cinematic sound effects/Transition Sound Effects/Page 14 - Whoosh_ Swish Sounds_10.mp3"
+},
+{
+"file": "whoosh/whoosh_187_page-14-whoosh-swish-sounds-2.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Page 14 - Whoosh_ Swish Sounds_2",
+"dur": 1.715,
+"peak_t": 0.211,
+"rms300_db": -13.5,
+"source": "450 cinematic sound effects/Transition Sound Effects/Page 14 - Whoosh_ Swish Sounds_2.mp3"
+},
+{
+"file": "whoosh/whoosh_188_page-14-whoosh-swish-sounds-3.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Page 14 - Whoosh_ Swish Sounds_3",
+"dur": 1.93,
+"peak_t": 0.216,
+"rms300_db": -13.9,
+"source": "450 cinematic sound effects/Transition Sound Effects/Page 14 - Whoosh_ Swish Sounds_3.mp3"
+},
+{
+"file": "whoosh/whoosh_189_page-14-whoosh-swish-sounds-4.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Page 14 - Whoosh_ Swish Sounds_4",
+"dur": 1.72,
+"peak_t": 0.262,
+"rms300_db": -19.6,
+"source": "450 cinematic sound effects/Transition Sound Effects/Page 14 - Whoosh_ Swish Sounds_4.mp3"
+},
+{
+"file": "whoosh/whoosh_190_page-14-whoosh-swish-sounds-5.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Page 14 - Whoosh_ Swish Sounds_5",
+"dur": 1.736,
+"peak_t": 0.551,
+"rms300_db": -14.5,
+"source": "450 cinematic sound effects/Transition Sound Effects/Page 14 - Whoosh_ Swish Sounds_5.mp3"
+},
+{
+"file": "whoosh/whoosh_191_page-14-whoosh-swish-sounds-6.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Page 14 - Whoosh_ Swish Sounds_6",
+"dur": 1.634,
+"peak_t": 0.227,
+"rms300_db": -10.8,
+"source": "450 cinematic sound effects/Transition Sound Effects/Page 14 - Whoosh_ Swish Sounds_6.mp3"
+},
+{
+"file": "whoosh/whoosh_192_page-14-whoosh-swish-sounds-7.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Page 14 - Whoosh_ Swish Sounds_7",
+"dur": 4.216,
+"peak_t": 0.612,
+"rms300_db": -12.6,
+"source": "450 cinematic sound effects/Transition Sound Effects/Page 14 - Whoosh_ Swish Sounds_7.mp3"
+},
+{
+"file": "whoosh/whoosh_193_page-14-whoosh-swish-sounds-8.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Page 14 - Whoosh_ Swish Sounds_8",
+"dur": 2.343,
+"peak_t": 0.961,
+"rms300_db": -13.6,
+"source": "450 cinematic sound effects/Transition Sound Effects/Page 14 - Whoosh_ Swish Sounds_8.mp3"
+},
+{
+"file": "whoosh/whoosh_194_page-14-whoosh-swish-sounds-9.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Page 14 - Whoosh_ Swish Sounds_9",
+"dur": 2.049,
+"peak_t": 0.507,
+"rms300_db": -8.0,
+"source": "450 cinematic sound effects/Transition Sound Effects/Page 14 - Whoosh_ Swish Sounds_9.mp3"
+},
+{
+"file": "whoosh/whoosh_195_page-2-whoosh-swish-sounds.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Page 2 - Whoosh_ Swish Sounds",
+"dur": 3.29,
+"peak_t": 0.591,
+"rms300_db": -21.7,
+"source": "450 cinematic sound effects/Transition Sound Effects/Page 2 - Whoosh_ Swish Sounds.MP3"
+},
+{
+"file": "whoosh/whoosh_196_page-3-whoosh-swish-sounds.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Page 3 - Whoosh_ Swish Sounds",
+"dur": 2.58,
+"peak_t": 0.478,
+"rms300_db": -14.2,
+"source": "450 cinematic sound effects/Transition Sound Effects/Page 3 - Whoosh_ Swish Sounds.MP3"
+},
+{
+"file": "whoosh/whoosh_197_page-4-whoosh-swish-sounds.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Page 4 - Whoosh_ Swish Sounds",
+"dur": 2.306,
+"peak_t": 1.161,
+"rms300_db": -19.9,
+"source": "450 cinematic sound effects/Transition Sound Effects/Page 4 - Whoosh_ Swish Sounds.MP3"
+},
+{
+"file": "whoosh/whoosh_198_page-5-whoosh-swish-sounds.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Page 5 - Whoosh_ Swish Sounds",
+"dur": 0.266,
+"peak_t": 0.097,
+"rms300_db": -21.2,
+"source": "450 cinematic sound effects/Transition Sound Effects/Page 5 - Whoosh_ Swish Sounds.MP3"
+},
+{
+"file": "whoosh/whoosh_199_page-6-whoosh-swish-sounds.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Page 6 - Whoosh_ Swish Sounds",
+"dur": 0.626,
+"peak_t": 0.071,
+"rms300_db": -36.3,
+"source": "450 cinematic sound effects/Transition Sound Effects/Page 6 - Whoosh_ Swish Sounds.MP3"
+},
+{
+"file": "whoosh/whoosh_200_page-7-whoosh-swish-sounds.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Page 7 - Whoosh_ Swish Sounds",
+"dur": 3.571,
+"peak_t": 0.48,
+"rms300_db": -28.5,
+"source": "450 cinematic sound effects/Transition Sound Effects/Page 7 - Whoosh_ Swish Sounds.mp3"
+},
+{
+"file": "whoosh/whoosh_201_page-7-whoosh-swish-sounds-3.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Page 7 - Whoosh_ Swish Sounds_3",
+"dur": 4.891,
+"peak_t": 2.159,
+"rms300_db": -22.2,
+"source": "450 cinematic sound effects/Transition Sound Effects/Page 7 - Whoosh_ Swish Sounds_3.mp3"
+},
+{
+"file": "whoosh/whoosh_202_page-7-whoosh-swish-sounds-5.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Page 7 - Whoosh_ Swish Sounds_5",
+"dur": 7.982,
+"peak_t": 2.775,
+"rms300_db": -26.7,
+"source": "450 cinematic sound effects/Transition Sound Effects/Page 7 - Whoosh_ Swish Sounds_5.mp3"
+},
+{
+"file": "whoosh/whoosh_203_page-7-whoosh-swish-sounds-6.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Page 7 - Whoosh_ Swish Sounds_6",
+"dur": 1.357,
+"peak_t": 0.273,
+"rms300_db": -28.7,
+"source": "450 cinematic sound effects/Transition Sound Effects/Page 7 - Whoosh_ Swish Sounds_6.mp3"
+},
+{
+"file": "whoosh/whoosh_204_page-7-whoosh-swish-sounds-7.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Page 7 - Whoosh_ Swish Sounds_7",
+"dur": 1.475,
+"peak_t": 0.294,
+"rms300_db": -25.3,
+"source": "450 cinematic sound effects/Transition Sound Effects/Page 7 - Whoosh_ Swish Sounds_7.mp3"
+},
+{
+"file": "whoosh/whoosh_205_page-7-whoosh-swish-sounds-8.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Page 7 - Whoosh_ Swish Sounds_8",
+"dur": 3.12,
+"peak_t": 1.236,
+"rms300_db": -26.3,
+"source": "450 cinematic sound effects/Transition Sound Effects/Page 7 - Whoosh_ Swish Sounds_8.mp3"
+},
+{
+"file": "whoosh/whoosh_206_page-7-whoosh-swish-sounds-9.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Page 7 - Whoosh_ Swish Sounds_9",
+"dur": 2.138,
+"peak_t": 0.536,
+"rms300_db": -27.2,
+"source": "450 cinematic sound effects/Transition Sound Effects/Page 7 - Whoosh_ Swish Sounds_9.mp3"
+},
+{
+"file": "whoosh/whoosh_207_page-8-whoosh-swish-sounds-10.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Page 8 - Whoosh_ Swish Sounds_10",
+"dur": 2.385,
+"peak_t": 0.482,
+"rms300_db": -15.3,
+"source": "450 cinematic sound effects/Transition Sound Effects/Page 8 - Whoosh_ Swish Sounds_10.mp3"
+},
+{
+"file": "whoosh/whoosh_208_page-8-whoosh-swish-sounds-6.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Page 8 - Whoosh_ Swish Sounds_6",
+"dur": 7.001,
+"peak_t": 1.532,
+"rms300_db": -13.7,
+"source": "450 cinematic sound effects/Transition Sound Effects/Page 8 - Whoosh_ Swish Sounds_6.mp3"
+},
+{
+"file": "whoosh/whoosh_209_page-9-whoosh-swish-sounds.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Page 9 - Whoosh_ Swish Sounds",
+"dur": 3.634,
+"peak_t": 1.127,
+"rms300_db": -17.5,
+"source": "450 cinematic sound effects/Transition Sound Effects/Page 9 - Whoosh_ Swish Sounds.mp3"
+},
+{
+"file": "whoosh/whoosh_210_page-9-whoosh-swish-sounds-10.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Page 9 - Whoosh_ Swish Sounds_10",
+"dur": 0.801,
+"peak_t": 0.07,
+"rms300_db": -14.9,
+"source": "450 cinematic sound effects/Transition Sound Effects/Page 9 - Whoosh_ Swish Sounds_10.mp3"
+},
+{
+"file": "whoosh/whoosh_211_page-9-whoosh-swish-sounds-2.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Page 9 - Whoosh_ Swish Sounds_2",
+"dur": 2.539,
+"peak_t": 0.38,
+"rms300_db": -13.9,
+"source": "450 cinematic sound effects/Transition Sound Effects/Page 9 - Whoosh_ Swish Sounds_2.mp3"
+},
+{
+"file": "whoosh/whoosh_212_page-9-whoosh-swish-sounds-3.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Page 9 - Whoosh_ Swish Sounds_3",
+"dur": 1.314,
+"peak_t": 0.253,
+"rms300_db": -12.4,
+"source": "450 cinematic sound effects/Transition Sound Effects/Page 9 - Whoosh_ Swish Sounds_3.mp3"
+},
+{
+"file": "whoosh/whoosh_213_page-9-whoosh-swish-sounds-4.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Page 9 - Whoosh_ Swish Sounds_4",
+"dur": 4.842,
+"peak_t": 0.904,
+"rms300_db": -13.5,
+"source": "450 cinematic sound effects/Transition Sound Effects/Page 9 - Whoosh_ Swish Sounds_4.mp3"
+},
+{
+"file": "whoosh/whoosh_214_page-9-whoosh-swish-sounds-5.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Page 9 - Whoosh_ Swish Sounds_5",
+"dur": 0.401,
+"peak_t": 0.097,
+"rms300_db": -19.7,
+"source": "450 cinematic sound effects/Transition Sound Effects/Page 9 - Whoosh_ Swish Sounds_5.mp3"
+},
+{
+"file": "whoosh/whoosh_215_page-9-whoosh-swish-sounds-6.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Page 9 - Whoosh_ Swish Sounds_6",
+"dur": 5.28,
+"peak_t": 1.401,
+"rms300_db": -12.9,
+"source": "450 cinematic sound effects/Transition Sound Effects/Page 9 - Whoosh_ Swish Sounds_6.mp3"
+},
+{
+"file": "whoosh/whoosh_216_page-9-whoosh-swish-sounds-7.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Page 9 - Whoosh_ Swish Sounds_7",
+"dur": 2.801,
+"peak_t": 0.457,
+"rms300_db": -11.9,
+"source": "450 cinematic sound effects/Transition Sound Effects/Page 9 - Whoosh_ Swish Sounds_7.mp3"
+},
+{
+"file": "whoosh/whoosh_217_page-9-whoosh-swish-sounds-8.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Page 9 - Whoosh_ Swish Sounds_8",
+"dur": 1.997,
+"peak_t": 0.9,
+"rms300_db": -12.0,
+"source": "450 cinematic sound effects/Transition Sound Effects/Page 9 - Whoosh_ Swish Sounds_8.mp3"
+},
+{
+"file": "whoosh/whoosh_218_page-9-whoosh-swish-sounds-9.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Page 9 - Whoosh_ Swish Sounds_9",
+"dur": 1.929,
+"peak_t": 0.76,
+"rms300_db": -11.6,
+"source": "450 cinematic sound effects/Transition Sound Effects/Page 9 - Whoosh_ Swish Sounds_9.mp3"
+},
+{
+"file": "transition/transition_005_pump2.mp3",
+"cat": "transition",
+"sub": "",
+"name": "Pump2",
+"dur": 7.372,
+"peak_t": 0.11,
+"rms300_db": -25.5,
+"source": "450 cinematic sound effects/Transition Sound Effects/Pump2.mp3"
+},
+{
+"file": "whoosh/whoosh_219_rope-whoosh-spin-twirl-reel-blastwavefx-.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Rope whoosh spin twirl reel_BLASTWAVEFX_23019",
+"dur": 3.287,
+"peak_t": 0.172,
+"rms300_db": -22.5,
+"source": "450 cinematic sound effects/Transition Sound Effects/Rope whoosh spin twirl reel_BLASTWAVEFX_23019.mp3"
+},
+{
+"file": "whoosh/whoosh_220_sword-swishes-1.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "SWORD SWISHES 1",
+"dur": 5.833,
+"peak_t": 3.341,
+"rms300_db": -35.8,
+"source": "450 cinematic sound effects/Transition Sound Effects/SWORD SWISHES 1.mp3"
+},
+{
+"file": "riser/riser_045_sound-design-title-sfx-metal-shimmer-who.mp3",
+"cat": "riser",
+"sub": "",
+"name": "Sound Design_Title Sfx_Metal Shimmer_Whoosh_Sweep_Low Reverse_HutchSFX_3",
+"dur": 3.12,
+"peak_t": 1.236,
+"rms300_db": -26.3,
+"source": "450 cinematic sound effects/Transition Sound Effects/Sound Design_Title Sfx_Metal Shimmer_Whoosh_Sweep_Low Reverse_HutchSFX_3.mp3"
+},
+{
+"file": "whoosh/whoosh_221_sound-design-shimmer-accent-whoosh-fly-b.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Sound design shimmer accent whoosh fly by_BLASTWAVEFX_18611",
+"dur": 3.06,
+"peak_t": 1.154,
+"rms300_db": -10.4,
+"source": "450 cinematic sound effects/Transition Sound Effects/Sound design shimmer accent whoosh fly by_BLASTWAVEFX_18611.mp3"
+},
+{
+"file": "transition/transition_006_sound-design-sweeper-shimmer-sparkle-air.mp3",
+"cat": "transition",
+"sub": "",
+"name": "Sound design sweeper shimmer sparkle airy_BLASTWAVEFX_30127",
+"dur": 2.607,
+"peak_t": 0.324,
+"rms300_db": -12.0,
+"source": "450 cinematic sound effects/Transition Sound Effects/Sound design sweeper shimmer sparkle airy_BLASTWAVEFX_30127.mp3"
+},
+{
+"file": "transition/transition_007_sound-design-sweeper-vocal-pad-blastwave.mp3",
+"cat": "transition",
+"sub": "",
+"name": "Sound design sweeper vocal PAd_BLASTWAVEFX_08852",
+"dur": 8.117,
+"peak_t": 2.079,
+"rms300_db": -11.4,
+"source": "450 cinematic sound effects/Transition Sound Effects/Sound design sweeper vocal PAd_BLASTWAVEFX_08852.mp3"
+},
+{
+"file": "ambience/ambience_029_sweep-tape-rewind-rear-to-front-to-rear-.mp3",
+"cat": "ambience",
+"sub": "",
+"name": "Sweep tape rewind rear to front to rear_BLASTWAVEFX_19204",
+"dur": 4.318,
+"peak_t": 3.016,
+"rms300_db": -25.1,
+"source": "450 cinematic sound effects/Transition Sound Effects/Sweep tape rewind rear to front to rear_BLASTWAVEFX_19204.mp3"
+},
+{
+"file": "whoosh/whoosh_222_swoosh-low.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Swoosh_low",
+"dur": 0.344,
+"peak_t": 0.105,
+"rms300_db": -31.8,
+"source": "450 cinematic sound effects/Transition Sound Effects/Swoosh_low.mp3"
+},
+{
+"file": "whoosh/whoosh_223_swoosh-multiple-long.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Swoosh_multiple_long",
+"dur": 5.531,
+"peak_t": 2.5,
+"rms300_db": -24.7,
+"source": "450 cinematic sound effects/Transition Sound Effects/Swoosh_multiple_long.mp3"
+},
+{
+"file": "whoosh/whoosh_224_whip-whoosh-fast-01.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "WHIP WHOOSH FAST 01",
+"dur": 0.145,
+"peak_t": 0.055,
+"rms300_db": -17.7,
+"source": "450 cinematic sound effects/Transition Sound Effects/WHIP WHOOSH FAST 01.mp3"
+},
+{
+"file": "whoosh/whoosh_225_whoosh-delay-sparkle-blastwavefx-18828.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Whoosh delay sparkle_BLASTWAVEFX_18828",
+"dur": 1.853,
+"peak_t": 0.376,
+"rms300_db": -15.2,
+"source": "450 cinematic sound effects/Transition Sound Effects/Whoosh delay sparkle_BLASTWAVEFX_18828.mp3"
+},
+{
+"file": "tension/tension_006_whoosh-low-slow-suspense-blastwavefx-099.mp3",
+"cat": "tension",
+"sub": "",
+"name": "Whoosh low slow suspense_BLASTWAVEFX_09971",
+"dur": 5.906,
+"peak_t": 1.103,
+"rms300_db": -8.8,
+"source": "450 cinematic sound effects/Transition Sound Effects/Whoosh low slow suspense_BLASTWAVEFX_09971.mp3"
+},
+{
+"file": "whoosh/whoosh_226_whoosh-mystery-dark-metallic-blastwavefx.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Whoosh mystery dark metallic_BLASTWAVEFX_16682",
+"dur": 2.836,
+"peak_t": 0.949,
+"rms300_db": -12.6,
+"source": "450 cinematic sound effects/Transition Sound Effects/Whoosh mystery dark metallic_BLASTWAVEFX_16682.mp3"
+},
+{
+"file": "whoosh/whoosh_227_whoosh-robotic-high-fast-blastwavefx-319.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Whoosh robotic high fast_BLASTWAVEFX_31991",
+"dur": 1.389,
+"peak_t": 0.267,
+"rms300_db": -16.3,
+"source": "450 cinematic sound effects/Transition Sound Effects/Whoosh robotic high fast_BLASTWAVEFX_31991.mp3"
+},
+{
+"file": "whoosh/whoosh_228_whoosh-small-star-fly-by-blastwavefx-188.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Whoosh small star fly by_BLASTWAVEFX_18872",
+"dur": 1.759,
+"peak_t": 0.183,
+"rms300_db": -14.7,
+"source": "450 cinematic sound effects/Transition Sound Effects/Whoosh small star fly by_BLASTWAVEFX_18872.mp3"
+},
+{
+"file": "whoosh/whoosh_229_whoosh-swell-crystal-flange-blastwavefx-.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Whoosh swell crystal flange_BLASTWAVEFX_09934",
+"dur": 2.178,
+"peak_t": 0.489,
+"rms300_db": -12.5,
+"source": "450 cinematic sound effects/Transition Sound Effects/Whoosh swell crystal flange_BLASTWAVEFX_09934.mp3"
+},
+{
+"file": "whoosh/whoosh_230_whoosh-jet-pass-cripsly.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Whoosh- jet pass- cripsly",
+"dur": 3.043,
+"peak_t": 1.083,
+"rms300_db": -15.1,
+"source": "450 cinematic sound effects/Transition Sound Effects/Whoosh- jet pass- cripsly.mp3"
+},
+{
+"file": "whoosh/whoosh_231_whoosh-swish-sounds-2.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Whoosh_ Swish Sounds_2",
+"dur": 7.967,
+"peak_t": 7.097,
+"rms300_db": -34.8,
+"source": "450 cinematic sound effects/Transition Sound Effects/Whoosh_ Swish Sounds_2.MP3"
+},
+{
+"file": "whoosh/whoosh_232_whoosh-swish-sounds-3.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Whoosh_ Swish Sounds_3",
+"dur": 1.761,
+"peak_t": 0.061,
+"rms300_db": -21.3,
+"source": "450 cinematic sound effects/Transition Sound Effects/Whoosh_ Swish Sounds_3.MP3"
+},
+{
+"file": "whoosh/whoosh_233_whoosh-swish-sounds-4.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Whoosh_ Swish Sounds_4",
+"dur": 0.413,
+"peak_t": 0.13,
+"rms300_db": -17.2,
+"source": "450 cinematic sound effects/Transition Sound Effects/Whoosh_ Swish Sounds_4.MP3"
+},
+{
+"file": "whoosh/whoosh_234_whoosh-swish-sounds-8.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Whoosh_ Swish Sounds_8",
+"dur": 0.557,
+"peak_t": 0.297,
+"rms300_db": -19.5,
+"source": "450 cinematic sound effects/Transition Sound Effects/Whoosh_ Swish Sounds_8.MP3"
+},
+{
+"file": "whoosh/whoosh_235_whoosh-swoosh-multiple-swing-fencing-swo.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Whoosh_Swoosh_Multiple_Swing_Fencing_Sword_Fienup_002",
+"dur": 0.998,
+"peak_t": 0.074,
+"rms300_db": -23.8,
+"source": "450 cinematic sound effects/Transition Sound Effects/Whoosh_Swoosh_Multiple_Swing_Fencing_Sword_Fienup_002.mp3"
+},
+{
+"file": "whoosh/whoosh_236_whoosh-swoosh-multiple-swing-fencing-swo.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Whoosh_Swoosh_Multiple_Swing_Fencing_Sword_Fienup_004",
+"dur": 0.851,
+"peak_t": 0.419,
+"rms300_db": -23.5,
+"source": "450 cinematic sound effects/Transition Sound Effects/Whoosh_Swoosh_Multiple_Swing_Fencing_Sword_Fienup_004.mp3"
+},
+{
+"file": "whoosh/whoosh_237_whoosh-swoosh-swing-fishing-pole-closefu.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Whoosh_Swoosh_Swing_Fishing_Pole_CloseFull_Fienup_001",
+"dur": 0.159,
+"peak_t": 0.083,
+"rms300_db": -23.1,
+"source": "450 cinematic sound effects/Transition Sound Effects/Whoosh_Swoosh_Swing_Fishing_Pole_CloseFull_Fienup_001.mp3"
+},
+{
+"file": "whoosh/whoosh_238_whoosh-swoosh-swing-fishing-pole-disthal.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Whoosh_Swoosh_Swing_Fishing_Pole_DistHalf_Fienup_045",
+"dur": 0.159,
+"peak_t": 0.061,
+"rms300_db": -22.0,
+"source": "450 cinematic sound effects/Transition Sound Effects/Whoosh_Swoosh_Swing_Fishing_Pole_DistHalf_Fienup_045.mp3"
+},
+{
+"file": "transition/transition_008_bollt.mp3",
+"cat": "transition",
+"sub": "",
+"name": "bollt",
+"dur": 1.283,
+"peak_t": 0.126,
+"rms300_db": -33.3,
+"source": "450 cinematic sound effects/Transition Sound Effects/bollt.mp3"
+},
+{
+"file": "gun/gun_050_gun.mp3",
+"cat": "gun",
+"sub": "shot",
+"name": "gun",
+"dur": 2.85,
+"peak_t": 0.061,
+"rms300_db": -18.5,
+"source": "450 cinematic sound effects/Transition Sound Effects/gun.mp3"
+},
+{
+"file": "gun/gun_051_gun1.mp3",
+"cat": "gun",
+"sub": "shot",
+"name": "gun1",
+"dur": 2.911,
+"peak_t": 0.711,
+"rms300_db": -24.4,
+"source": "450 cinematic sound effects/Transition Sound Effects/gun1.mp3"
+},
+{
+"file": "gun/gun_052_gun3.mp3",
+"cat": "gun",
+"sub": "shot",
+"name": "gun3",
+"dur": 0.576,
+"peak_t": 0.062,
+"rms300_db": -29.6,
+"source": "450 cinematic sound effects/Transition Sound Effects/gun3.mp3"
+},
+{
+"file": "gun/gun_053_gun4.mp3",
+"cat": "gun",
+"sub": "shot",
+"name": "gun4",
+"dur": 1.728,
+"peak_t": 0.059,
+"rms300_db": -20.4,
+"source": "450 cinematic sound effects/Transition Sound Effects/gun4.mp3"
+},
+{
+"file": "gun/gun_054_gun5.mp3",
+"cat": "gun",
+"sub": "shot",
+"name": "gun5",
+"dur": 0.814,
+"peak_t": 0.059,
+"rms300_db": -28.5,
+"source": "450 cinematic sound effects/Transition Sound Effects/gun5.mp3"
+},
+{
+"file": "gun/gun_055_gun6.mp3",
+"cat": "gun",
+"sub": "shot",
+"name": "gun6",
+"dur": 1.881,
+"peak_t": 0.06,
+"rms300_db": -31.4,
+"source": "450 cinematic sound effects/Transition Sound Effects/gun6.mp3"
+},
+{
+"file": "gun/gun_056_gun7.mp3",
+"cat": "gun",
+"sub": "shot",
+"name": "gun7",
+"dur": 1.289,
+"peak_t": 0.143,
+"rms300_db": -25.6,
+"source": "450 cinematic sound effects/Transition Sound Effects/gun7.mp3"
+},
+{
+"file": "gun/gun_057_gun8.mp3",
+"cat": "gun",
+"sub": "shot",
+"name": "gun8",
+"dur": 1.206,
+"peak_t": 0.055,
+"rms300_db": -29.6,
+"source": "450 cinematic sound effects/Transition Sound Effects/gun8.mp3"
+},
+{
+"file": "riser/riser_046_reverse.mp3",
+"cat": "riser",
+"sub": "",
+"name": "reverse",
+"dur": 2.664,
+"peak_t": 2.243,
+"rms300_db": -27.6,
+"source": "450 cinematic sound effects/Transition Sound Effects/reverse.mp3"
+},
+{
+"file": "whoosh/whoosh_239_wheesh-woosh-fast-shake.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "wheesh woosh fast shake",
+"dur": 0.814,
+"peak_t": 0.557,
+"rms300_db": -27.8,
+"source": "450 cinematic sound effects/Transition Sound Effects/wheesh woosh fast shake.mp3"
+},
+{
+"file": "whoosh/whoosh_240_whoosh-2.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "whoosh 2",
+"dur": 0.407,
+"peak_t": 0.1,
+"rms300_db": -25.7,
+"source": "450 cinematic sound effects/Transition Sound Effects/whoosh 2.mp3"
+},
+{
+"file": "whoosh/whoosh_241_whoosh-4-low.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "whoosh 4 Low",
+"dur": 0.224,
+"peak_t": 0.116,
+"rms300_db": -27.7,
+"source": "450 cinematic sound effects/Transition Sound Effects/whoosh 4 Low.mp3"
+},
+{
+"file": "whoosh/whoosh_242_woosh-10.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "woosh_10",
+"dur": 0.345,
+"peak_t": 0.079,
+"rms300_db": -20.2,
+"source": "450 cinematic sound effects/Transition Sound Effects/woosh_10.mp3"
+},
+{
+"file": "whoosh/whoosh_243_woosh-11.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "woosh_11",
+"dur": 0.331,
+"peak_t": 0.104,
+"rms300_db": -19.4,
+"source": "450 cinematic sound effects/Transition Sound Effects/woosh_11.mp3"
+},
+{
+"file": "whoosh/whoosh_244_woosh-5.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "woosh_5",
+"dur": 0.309,
+"peak_t": 0.083,
+"rms300_db": -26.2,
+"source": "450 cinematic sound effects/Transition Sound Effects/woosh_5.mp3"
+},
+{
+"file": "whoosh/whoosh_245_woosh-7.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "woosh_7",
+"dur": 0.375,
+"peak_t": 0.095,
+"rms300_db": -19.9,
+"source": "450 cinematic sound effects/Transition Sound Effects/woosh_7.mp3"
+},
+{
+"file": "whoosh/whoosh_246_woosh-9.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "woosh_9",
+"dur": 0.313,
+"peak_t": 0.096,
+"rms300_db": -23.4,
+"source": "450 cinematic sound effects/Transition Sound Effects/woosh_9.mp3"
+},
+{
+"file": "whoosh/whoosh_247_1-whoosh-swoosh-short.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "1 - whoosh swoosh - short",
+"dur": 0.271,
+"peak_t": 0.065,
+"rms300_db": -14.6,
+"source": "450 cinematic sound effects/Whoosh Swoosh Sounds - pack 4/1 - whoosh swoosh - short.wav"
+},
+{
+"file": "whoosh/whoosh_248_10-whoosh-swoosh-long.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "10 - whoosh swoosh - long",
+"dur": 2.257,
+"peak_t": 0.625,
+"rms300_db": -17.0,
+"source": "450 cinematic sound effects/Whoosh Swoosh Sounds - pack 4/10 - whoosh swoosh - long.wav"
+},
+{
+"file": "whoosh/whoosh_249_2-whoosh-swoosh-long.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "2 - whoosh swoosh - long",
+"dur": 1.948,
+"peak_t": 0.642,
+"rms300_db": -11.6,
+"source": "450 cinematic sound effects/Whoosh Swoosh Sounds - pack 4/2 - whoosh swoosh - long.wav"
+},
+{
+"file": "whoosh/whoosh_250_3-whoosh-swoosh-long.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "3 - whoosh swoosh - long",
+"dur": 1.907,
+"peak_t": 0.473,
+"rms300_db": -15.1,
+"source": "450 cinematic sound effects/Whoosh Swoosh Sounds - pack 4/3 - whoosh swoosh - long.wav"
+},
+{
+"file": "whoosh/whoosh_251_4-whoosh-swoosh-short.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "4 - whoosh swoosh - short",
+"dur": 0.253,
+"peak_t": 0.058,
+"rms300_db": -14.8,
+"source": "450 cinematic sound effects/Whoosh Swoosh Sounds - pack 4/4 - whoosh swoosh - short.wav"
+},
+{
+"file": "whoosh/whoosh_252_5-whoosh-swoosh-long.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "5 - whoosh swoosh - long",
+"dur": 1.913,
+"peak_t": 0.479,
+"rms300_db": -14.5,
+"source": "450 cinematic sound effects/Whoosh Swoosh Sounds - pack 4/5 - whoosh swoosh - long.wav"
+},
+{
+"file": "whoosh/whoosh_253_6-whoosh-swoosh-short.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "6 - whoosh swoosh - short",
+"dur": 0.26,
+"peak_t": 0.059,
+"rms300_db": -14.6,
+"source": "450 cinematic sound effects/Whoosh Swoosh Sounds - pack 4/6 - whoosh swoosh - short.wav"
+},
+{
+"file": "whoosh/whoosh_254_7-whoosh-swoosh-long.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "7 - whoosh swoosh - long",
+"dur": 2.261,
+"peak_t": 0.742,
+"rms300_db": -17.5,
+"source": "450 cinematic sound effects/Whoosh Swoosh Sounds - pack 4/7 - whoosh swoosh - long.wav"
+},
+{
+"file": "whoosh/whoosh_255_8-whoosh-swoosh-long.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "8 - whoosh swoosh - long",
+"dur": 2.23,
+"peak_t": 0.417,
+"rms300_db": -15.7,
+"source": "450 cinematic sound effects/Whoosh Swoosh Sounds - pack 4/8 - whoosh swoosh - long.wav"
+},
+{
+"file": "whoosh/whoosh_256_9-whoosh-swoosh-long.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "9 - whoosh swoosh - long",
+"dur": 2.392,
+"peak_t": 0.363,
+"rms300_db": -11.5,
+"source": "450 cinematic sound effects/Whoosh Swoosh Sounds - pack 4/9 - whoosh swoosh - long.wav"
+},
+{
+"file": "whoosh/whoosh_257_1-whoosh-swoosh-long.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "1 - whoosh swoosh - long",
+"dur": 1.624,
+"peak_t": 0.357,
+"rms300_db": -17.3,
+"source": "450 cinematic sound effects/Whoosh Swoosh sounds - pack 5/1 - whoosh swoosh - long.wav"
+},
+{
+"file": "whoosh/whoosh_258_10-whoosh-swoosh-short.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "10 - whoosh swoosh - short",
+"dur": 0.32,
+"peak_t": 0.091,
+"rms300_db": -16.9,
+"source": "450 cinematic sound effects/Whoosh Swoosh sounds - pack 5/10 - whoosh swoosh - short.wav"
+},
+{
+"file": "whoosh/whoosh_259_2-whoosh-swoosh-long.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "2 - whoosh swoosh - long",
+"dur": 3.079,
+"peak_t": 0.465,
+"rms300_db": -14.7,
+"source": "450 cinematic sound effects/Whoosh Swoosh sounds - pack 5/2 - whoosh swoosh - long.wav"
+},
+{
+"file": "whoosh/whoosh_260_3-whoosh-swoosh-normal.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "3 - whoosh swoosh - normal",
+"dur": 0.689,
+"peak_t": 0.294,
+"rms300_db": -24.3,
+"source": "450 cinematic sound effects/Whoosh Swoosh sounds - pack 5/3 - whoosh swoosh - normal.wav"
+},
+{
+"file": "whoosh/whoosh_261_4-whoosh-swoosh-normal.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "4 - whoosh swoosh - normal",
+"dur": 0.789,
+"peak_t": 0.359,
+"rms300_db": -25.0,
+"source": "450 cinematic sound effects/Whoosh Swoosh sounds - pack 5/4 - whoosh swoosh - normal.wav"
+},
+{
+"file": "whoosh/whoosh_262_5-whoosh-swoosh-normal.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "5 - whoosh swoosh - normal",
+"dur": 0.791,
+"peak_t": 0.33,
+"rms300_db": -24.5,
+"source": "450 cinematic sound effects/Whoosh Swoosh sounds - pack 5/5 - whoosh swoosh - normal.wav"
+},
+{
+"file": "whoosh/whoosh_263_6-whoosh-swoosh-short.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "6 - whoosh swoosh - short",
+"dur": 0.709,
+"peak_t": 0.253,
+"rms300_db": -23.4,
+"source": "450 cinematic sound effects/Whoosh Swoosh sounds - pack 5/6 - whoosh swoosh - short.wav"
+},
+{
+"file": "whoosh/whoosh_264_7-whoosh-swoosh-normal.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "7 - whoosh swoosh - normal",
+"dur": 0.822,
+"peak_t": 0.362,
+"rms300_db": -23.6,
+"source": "450 cinematic sound effects/Whoosh Swoosh sounds - pack 5/7 - whoosh swoosh - normal.wav"
+},
+{
+"file": "whoosh/whoosh_265_8-whoosh-swoosh-short.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "8 - whoosh swoosh - short",
+"dur": 0.271,
+"peak_t": 0.06,
+"rms300_db": -15.2,
+"source": "450 cinematic sound effects/Whoosh Swoosh sounds - pack 5/8 - whoosh swoosh - short.wav"
+},
+{
+"file": "whoosh/whoosh_266_9-whoosh-swoosh-short.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "9 - whoosh swoosh - short",
+"dur": 0.326,
+"peak_t": 0.121,
+"rms300_db": -17.9,
+"source": "450 cinematic sound effects/Whoosh Swoosh sounds - pack 5/9 - whoosh swoosh - short.wav"
+},
+{
+"file": "whoosh/whoosh_267_4-classical-whoosh-soft-elements.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "4_Classical_Whoosh_Soft_Elements",
+"dur": 1.741,
+"peak_t": 0.569,
+"rms300_db": -8.4,
+"source": "450 cinematic sound effects/Whoosh Swoosh sounds - pack 6/4_Classical_Whoosh_Soft_Elements.wav"
+},
+{
+"file": "whoosh/whoosh_268_5-classical-whoosh-low-elements.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "5_Classical_Whoosh_Low_Elements",
+"dur": 8.565,
+"peak_t": 2.241,
+"rms300_db": -3.9,
+"source": "450 cinematic sound effects/Whoosh Swoosh sounds - pack 6/5_Classical_Whoosh_Low_Elements.wav"
+},
+{
+"file": "whoosh/whoosh_269_soft-whoosh-12.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Soft_Whoosh_12",
+"dur": 5.329,
+"peak_t": 1.855,
+"rms300_db": -11.2,
+"source": "450 cinematic sound effects/Whoosh Swoosh sounds - pack 6/Soft_Whoosh_12.wav"
+},
+{
+"file": "whoosh/whoosh_270_soft-whoosh-22.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Soft_Whoosh_22",
+"dur": 3.176,
+"peak_t": 0.327,
+"rms300_db": -11.7,
+"source": "450 cinematic sound effects/Whoosh Swoosh sounds - pack 6/Soft_Whoosh_22.wav"
+},
+{
+"file": "whoosh/whoosh_271_soft-whoosh-33.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Soft_Whoosh_33",
+"dur": 3.674,
+"peak_t": 1.808,
+"rms300_db": -15.9,
+"source": "450 cinematic sound effects/Whoosh Swoosh sounds - pack 6/Soft_Whoosh_33.wav"
+},
+{
+"file": "whoosh/whoosh_272_whoosh-15.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Whoosh_15",
+"dur": 4.023,
+"peak_t": 1.87,
+"rms300_db": -3.7,
+"source": "450 cinematic sound effects/Whoosh Swoosh sounds - pack 6/Whoosh_15.wav"
+},
+{
+"file": "whoosh/whoosh_273_whoosh-16.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Whoosh_16",
+"dur": 3.093,
+"peak_t": 0.795,
+"rms300_db": -4.1,
+"source": "450 cinematic sound effects/Whoosh Swoosh sounds - pack 6/Whoosh_16.wav"
+},
+{
+"file": "whoosh/whoosh_274_whoosh-17.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Whoosh_17",
+"dur": 3.799,
+"peak_t": 0.707,
+"rms300_db": -5.7,
+"source": "450 cinematic sound effects/Whoosh Swoosh sounds - pack 6/Whoosh_17.wav"
+},
+{
+"file": "whoosh/whoosh_275_whoosh-18.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Whoosh_18",
+"dur": 2.472,
+"peak_t": 0.246,
+"rms300_db": -9.7,
+"source": "450 cinematic sound effects/Whoosh Swoosh sounds - pack 6/Whoosh_18.wav"
+},
+{
+"file": "whoosh/whoosh_276_whoosh-19.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Whoosh_19",
+"dur": 3.022,
+"peak_t": 0.351,
+"rms300_db": -5.0,
+"source": "450 cinematic sound effects/Whoosh Swoosh sounds - pack 6/Whoosh_19.wav"
+},
+{
+"file": "whoosh/whoosh_277_whoosh-20.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Whoosh_20",
+"dur": 4.352,
+"peak_t": 0.455,
+"rms300_db": -4.8,
+"source": "450 cinematic sound effects/Whoosh Swoosh sounds - pack 6/Whoosh_20.wav"
+},
+{
+"file": "whoosh/whoosh_278_whoosh-panoramed-1.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Whoosh_Panoramed_1",
+"dur": 2.349,
+"peak_t": 0.444,
+"rms300_db": -6.6,
+"source": "450 cinematic sound effects/Whoosh Swoosh sounds - pack 6/Whoosh_Panoramed_1.wav"
+},
+{
+"file": "whoosh/whoosh_279_whoosh-panoramed-10.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Whoosh_Panoramed_10",
+"dur": 1.706,
+"peak_t": 0.685,
+"rms300_db": -3.4,
+"source": "450 cinematic sound effects/Whoosh Swoosh sounds - pack 6/Whoosh_Panoramed_10.wav"
+},
+{
+"file": "whoosh/whoosh_280_whoosh-panoramed-12.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Whoosh_Panoramed_12",
+"dur": 2.297,
+"peak_t": 0.408,
+"rms300_db": -2.8,
+"source": "450 cinematic sound effects/Whoosh Swoosh sounds - pack 6/Whoosh_Panoramed_12.wav"
+},
+{
+"file": "whoosh/whoosh_281_whooshe-modern-12.mp3",
+"cat": "whoosh",
+"sub": "",
+"name": "Whooshe_Modern_12",
+"dur": 1.066,
+"peak_t": 0.521,
+"rms300_db": -5.2,
+"source": "450 cinematic sound effects/Whoosh Swoosh sounds - pack 6/Whooshe_Modern_12.wav"
+},
+{
+"file": "tension/tension_007_alesiadavina-horror-sound-lurking-horror.mp3",
+"cat": "tension",
+"sub": "",
+"name": "alesiadavina-horror-sound-lurking-horror-monster-189948",
+"dur": 15.473,
+"peak_t": 3.977,
+"rms300_db": -11.8,
+"source": "450 cinematic sound effects/horror & tension/alesiadavina-horror-sound-lurking-horror-monster-189948.mp3"
+},
+{
+"file": "tension/tension_008_bryansantosbreton-critical-tension-cinem.mp3",
+"cat": "tension",
+"sub": "",
+"name": "bryansantosbreton-critical-tension-cinematic-braam-impact-184273",
+"dur": 4.343,
+"peak_t": 0.877,
+"rms300_db": -9.4,
+"source": "450 cinematic sound effects/horror & tension/bryansantosbreton-critical-tension-cinematic-braam-impact-184273.mp3"
+},
+{
+"file": "tension/tension_009_freesound-community-tension-build-6035.mp3",
+"cat": "tension",
+"sub": "",
+"name": "freesound_community-tension-build-6035",
+"dur": 14.664,
+"peak_t": 14.526,
+"rms300_db": -11.7,
+"source": "450 cinematic sound effects/horror & tension/freesound_community-tension-build-6035.mp3"
+},
+{
+"file": "tension/tension_010_gd-salman-tension-stinger-ambience-35538.mp3",
+"cat": "tension",
+"sub": "",
+"name": "gd_salman-tension-stinger-ambience-355381",
+"dur": 3.718,
+"peak_t": 0.848,
+"rms300_db": -14.3,
+"source": "450 cinematic sound effects/horror & tension/gd_salman-tension-stinger-ambience-355381.mp3"
+},
+{
+"file": "tension/tension_011_preshkeyzmusic-tension-effects-297613.mp3",
+"cat": "tension",
+"sub": "",
+"name": "preshkeyzmusic-tension-effects-297613",
+"dur": 20.0,
+"peak_t": 3.381,
+"rms300_db": -11.7,
+"source": "450 cinematic sound effects/horror & tension/preshkeyzmusic-tension-effects-297613.mp3"
+},
+{
+"file": "tension/tension_012_sounds-ykt-time-freeze-tension-327055.mp3",
+"cat": "tension",
+"sub": "",
+"name": "sounds_ykt-time-freeze-tension-327055",
+"dur": 3.453,
+"peak_t": 0.313,
+"rms300_db": -14.5,
+"source": "450 cinematic sound effects/horror & tension/sounds_ykt-time-freeze-tension-327055.mp3"
+},
+{
+"file": "tension/tension_013_the-vampires-monster-horror-orchestra-wa.mp3",
+"cat": "tension",
+"sub": "",
+"name": "the-vampires-monster-horror-orchestra-warning-338415",
+"dur": 3.927,
+"peak_t": 0.429,
+"rms300_db": -6.6,
+"source": "450 cinematic sound effects/horror & tension/the-vampires-monster-horror-orchestra-warning-338415.mp3"
+},
+{
+"file": "tension/tension_014_thefealdoproject-tension-booster-01-2504.mp3",
+"cat": "tension",
+"sub": "",
+"name": "thefealdoproject-tension-booster-01-250483",
+"dur": 12.875,
+"peak_t": 4.585,
+"rms300_db": -15.5,
+"source": "450 cinematic sound effects/horror & tension/thefealdoproject-tension-booster-01-250483.mp3"
+},
+{
+"file": "tension/tension_015_u-mx4xkr2bzy-slow-cinematic-clock-tickin.mp3",
+"cat": "tension",
+"sub": "",
+"name": "u_mx4xkr2bzy-slow-cinematic-clock-ticking-tension-323080",
+"dur": 8.054,
+"peak_t": 7.018,
+"rms300_db": -21.2,
+"source": "450 cinematic sound effects/horror & tension/u_mx4xkr2bzy-slow-cinematic-clock-ticking-tension-323080.mp3"
+},
+{
+"file": "tension/tension_016_universfield-creepy-tension-background-3.mp3",
+"cat": "tension",
+"sub": "",
+"name": "universfield-creepy-tension-background-30-352872",
+"dur": 20.0,
+"peak_t": 13.897,
+"rms300_db": -18.1,
+"source": "450 cinematic sound effects/horror & tension/universfield-creepy-tension-background-30-352872.mp3"
+},
+{
+"file": "tension/tension_017_universfield-scary-string-tension-454849.mp3",
+"cat": "tension",
+"sub": "",
+"name": "universfield-scary-string-tension-454849",
+"dur": 2.231,
+"peak_t": 0.562,
+"rms300_db": -15.9,
+"source": "450 cinematic sound effects/horror & tension/universfield-scary-string-tension-454849.mp3"
+},
+{
+"file": "tension/tension_018_universfield-tense-paranormal-horror-15s.mp3",
+"cat": "tension",
+"sub": "",
+"name": "universfield-tense-paranormal-horror-15s-498138",
+"dur": 14.151,
+"peak_t": 10.293,
+"rms300_db": -10.4,
+"source": "450 cinematic sound effects/horror & tension/universfield-tense-paranormal-horror-15s-498138.mp3"
+},
+{
+"file": "ui/ui_056_47313572-ui-sounds-pack-2-sound-1-358893.mp3",
+"cat": "ui",
+"sub": "",
+"name": "47313572-ui-sounds-pack-2-sound-1-358893",
+"dur": 0.758,
+"peak_t": 0.178,
+"rms300_db": -29.9,
+"source": "450 cinematic sound effects/mix/47313572-ui-sounds-pack-2-sound-1-358893.mp3"
+},
+{
+"file": "ui/ui_057_47313572-ui-sounds-pack-2-sound-2-358896.mp3",
+"cat": "ui",
+"sub": "",
+"name": "47313572-ui-sounds-pack-2-sound-2-358896",
+"dur": 1.084,
+"peak_t": 0.235,
+"rms300_db": -26.5,
+"source": "450 cinematic sound effects/mix/47313572-ui-sounds-pack-2-sound-2-358896.mp3"
+},
+{
+"file": "ui/ui_058_47313572-ui-sounds-pack-2-sound-4-358895.mp3",
+"cat": "ui",
+"sub": "",
+"name": "47313572-ui-sounds-pack-2-sound-4-358895",
+"dur": 0.385,
+"peak_t": 0.222,
+"rms300_db": -29.2,
+"source": "450 cinematic sound effects/mix/47313572-ui-sounds-pack-2-sound-4-358895.mp3"
+},
+{
+"file": "riser/riser_047_audiopapkin-long-riser-hit-ps-001-336716.mp3",
+"cat": "riser",
+"sub": "",
+"name": "audiopapkin-long-riser-hit-ps-001-336716",
+"dur": 12.0,
+"peak_t": 10.826,
+"rms300_db": -27.5,
+"source": "450 cinematic sound effects/mix/audiopapkin-long-riser-hit-ps-001-336716.mp3"
+},
+{
+"file": "misc/misc_023_dragon-studio-cash-register-kaching-3768.mp3",
+"cat": "misc",
+"sub": "",
+"name": "dragon-studio-cash-register-kaching-376867",
+"dur": 1.021,
+"peak_t": 0.379,
+"rms300_db": -15.0,
+"source": "450 cinematic sound effects/mix/dragon-studio-cash-register-kaching-376867.mp3"
+},
+{
+"file": "tension/tension_019_dragon-studio-clock-ticking-down-376897.mp3",
+"cat": "tension",
+"sub": "",
+"name": "dragon-studio-clock-ticking-down-376897",
+"dur": 8.756,
+"peak_t": 8.688,
+"rms300_db": -34.5,
+"source": "450 cinematic sound effects/mix/dragon-studio-clock-ticking-down-376897.mp3"
+},
+{
+"file": "ui/ui_059_floraphonic-ui-pop-up-5-197889.mp3",
+"cat": "ui",
+"sub": "",
+"name": "floraphonic-ui-pop-up-5-197889",
+"dur": 0.312,
+"peak_t": 0.069,
+"rms300_db": -16.0,
+"source": "450 cinematic sound effects/mix/floraphonic-ui-pop-up-5-197889.mp3"
+},
+{
+"file": "misc/misc_024_freesound-community-cash-register-purcha.mp3",
+"cat": "misc",
+"sub": "",
+"name": "freesound_community-cash-register-purchase-87313",
+"dur": 1.826,
+"peak_t": 0.19,
+"rms300_db": -17.0,
+"source": "450 cinematic sound effects/mix/freesound_community-cash-register-purchase-87313.mp3"
+},
+{
+"file": "misc/misc_025_freesound-community-cha-ching-7053.mp3",
+"cat": "misc",
+"sub": "",
+"name": "freesound_community-cha-ching-7053",
+"dur": 3.463,
+"peak_t": 0.61,
+"rms300_db": -16.1,
+"source": "450 cinematic sound effects/mix/freesound_community-cha-ching-7053.mp3"
+},
+{
+"file": "misc/misc_026_freesound-community-chain-drag-floor-565.mp3",
+"cat": "misc",
+"sub": "",
+"name": "freesound_community-chain-drag-floor-56575",
+"dur": 12.0,
+"peak_t": 6.645,
+"rms300_db": -25.0,
+"source": "450 cinematic sound effects/mix/freesound_community-chain-drag-floor-56575.mp3"
+},
+{
+"file": "misc/misc_027_freesound-community-object-slide-on-tabl.mp3",
+"cat": "misc",
+"sub": "",
+"name": "freesound_community-object-slide-on-table-65701",
+"dur": 12.0,
+"peak_t": 9.729,
+"rms300_db": -30.4,
+"source": "450 cinematic sound effects/mix/freesound_community-object-slide-on-table-65701.mp3"
+},
+{
+"file": "misc/misc_028_giridharani-knife-drag-on-wood-soft-scra.mp3",
+"cat": "misc",
+"sub": "",
+"name": "giridharani-knife-drag-on-wood-soft-scrape-asmr-428875",
+"dur": 12.0,
+"peak_t": 11.34,
+"rms300_db": -34.8,
+"source": "450 cinematic sound effects/mix/giridharani-knife-drag-on-wood-soft-scrape-asmr-428875.mp3"
+},
+{
+"file": "misc/misc_029_liecio-magic-sparkle-190030.mp3",
+"cat": "misc",
+"sub": "",
+"name": "liecio-magic-sparkle-190030",
+"dur": 12.0,
+"peak_t": 8.632,
+"rms300_db": -21.7,
+"source": "450 cinematic sound effects/mix/liecio-magic-sparkle-190030.mp3"
+},
+{
+"file": "ui/ui_060_miraclei-sample-confirm-accept02-kofi-by.mp3",
+"cat": "ui",
+"sub": "",
+"name": "miraclei-sample_confirm_accept02_kofi_by_miraclei-364180",
+"dur": 2.03,
+"peak_t": 0.215,
+"rms300_db": -14.8,
+"source": "450 cinematic sound effects/mix/miraclei-sample_confirm_accept02_kofi_by_miraclei-364180.mp3"
+},
+{
+"file": "ui/ui_061_soundreality-ui-tuping-391160.mp3",
+"cat": "ui",
+"sub": "",
+"name": "soundreality-ui-tuping-391160",
+"dur": 1.178,
+"peak_t": 0.056,
+"rms300_db": -14.9,
+"source": "450 cinematic sound effects/mix/soundreality-ui-tuping-391160.mp3"
+},
+{
+"file": "riser/riser_048_trading-nation-long-riser-185557.mp3",
+"cat": "riser",
+"sub": "",
+"name": "trading_nation-long-riser-185557",
+"dur": 11.629,
+"peak_t": 10.425,
+"rms300_db": -16.1,
+"source": "450 cinematic sound effects/mix/trading_nation-long-riser-185557.mp3"
+},
+{
+"file": "misc/misc_030_universfield-magic-244951.mp3",
+"cat": "misc",
+"sub": "",
+"name": "universfield-magic-244951",
+"dur": 2.039,
+"peak_t": 0.58,
+"rms300_db": -23.9,
+"source": "450 cinematic sound effects/mix/universfield-magic-244951.mp3"
+},
+{
+"file": "misc/misc_031_yodguard-healing-magic-1-378665.mp3",
+"cat": "misc",
+"sub": "",
+"name": "yodguard-healing-magic-1-378665",
+"dur": 1.476,
+"peak_t": 0.303,
+"rms300_db": -16.9,
+"source": "450 cinematic sound effects/mix/yodguard-healing-magic-1-378665.mp3"
+}
+]
+}
