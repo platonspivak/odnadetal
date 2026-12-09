@@ -1,0 +1,83 @@
+{
+ "version": 1,
+ "note": "Pick by mood; mix.py --music music/<file> --video-hit <twist time>. Track must satisfy climax_t >= video_hit (else music starts late) and dur - (climax_t - video_hit) >= video dur.",
+ "items": [
+  {
+   "file": "alex-morgan-tense-suspense-rising-dread-573934.mp3",
+   "mood": "tension",
+   "dur": 69.1,
+   "climax_t": 53.5,
+   "lufs": -9.8
+  },
+  {
+   "file": "apalonbeats-tense-tension-tension-music-tension-549416.mp3",
+   "mood": "tension",
+   "dur": 123.7,
+   "climax_t": 101.0,
+   "lufs": -13.1
+  },
+  {
+   "file": "arctsound-epic-no-copyright-epic-music-110450.mp3",
+   "mood": "epic",
+   "dur": 62.2,
+   "climax_t": 40.0,
+   "lufs": -11.7
+  },
+  {
+   "file": "arctsound-epic-trailer-no-copyright-music-121089.mp3",
+   "mood": "epic",
+   "dur": 93.4,
+   "climax_t": 72.75,
+   "lufs": -13.5
+  },
+  {
+   "file": "atlasaudio-corporate-epic-639618.mp3",
+   "mood": "epic",
+   "dur": 101.3,
+   "climax_t": 61.25,
+   "lufs": -11.0
+  },
+  {
+   "file": "atlasaudio-epic-631200.mp3",
+   "mood": "epic",
+   "dur": 115.6,
+   "climax_t": 35.25,
+   "lufs": -14.0
+  },
+  {
+   "file": "leberch-asylum-tension-609125.mp3",
+   "mood": "tension",
+   "dur": 224.0,
+   "climax_t": 195.0,
+   "lufs": -15.3
+  },
+  {
+   "file": "leberch-tension-510483.mp3",
+   "mood": "tension",
+   "dur": 96.0,
+   "climax_t": 76.0,
+   "lufs": -16.4
+  },
+  {
+   "file": "lnplusmusic-epic-epic-cinematic-607826.mp3",
+   "mood": "epic",
+   "dur": 95.6,
+   "climax_t": 68.5,
+   "lufs": -9.6
+  },
+  {
+   "file": "yevhenastafiev-suspense-suspense-music-639289.mp3",
+   "mood": "tension",
+   "dur": 145.8,
+   "climax_t": 81.75,
+   "lufs": -9.2
+  },
+  {
+   "file": "yevhenastafiev-tension-tension-music-639294.mp3",
+   "mood": "tension",
+   "dur": 150.6,
+   "climax_t": 120.0,
+   "lufs": -10.0
+  }
+ ]
+}
